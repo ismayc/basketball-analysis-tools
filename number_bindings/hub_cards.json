@@ -770,6 +770,75 @@
     "column": "length",
     "repo": "kills-study"
    }
+  },
+  {
+   "card": "fouls study",
+   "token": "35,492",
+   "table": "output/validation.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/validation.csv",
+    "column": "games",
+    "repo": "fouls-study",
+    "where": {
+     "league": "nba"
+    }
+   }
+  },
+  {
+   "card": "fouls study",
+   "token": "6,469",
+   "table": "output/validation.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/validation.csv",
+    "column": "games",
+    "repo": "fouls-study",
+    "where": {
+     "league": "wnba"
+    }
+   }
+  },
+  {
+   "card": "fouls study",
+   "token": "2000",
+   "reason": "names the 2000-01 season, the first of the NBA's unbroken run of Shooting as the most called foul (output/season_top.csv)"
+  },
+  {
+   "card": "fouls study",
+   "token": "01",
+   "reason": "names the 2000-01 season"
+  },
+  {
+   "card": "fouls study",
+   "token": "6.5",
+   "table": "output/ref_summary.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "op": "sqrt",
+    "args": [
+     {
+      "table": "output/ref_summary.csv",
+      "where": {
+       "grain": "career",
+       "measure": "total"
+      },
+      "column": "tau2",
+      "repo": "fouls-study"
+     }
+    ]
+   }
   }
  ]
 }

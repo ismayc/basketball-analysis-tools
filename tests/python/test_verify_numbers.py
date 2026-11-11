@@ -226,6 +226,18 @@ def test_expression_binding(nbm, tmp_path):
     assert "cell gives" in nbm.check(tmp_path, {**ratio, "token": "1.8"}, {})
 
 
+def test_sqrt_binding(nbm, tmp_path):
+    # an sd published as a variance: sqrt(0.0042) = 0.0648 -> "6.5" at scale 100
+    (tmp_path / "output").mkdir()
+    (tmp_path / "output" / "s.csv").write_text("measure,tau2\ntotal,0.0042\nneg,-1\n")
+    cell = lambda m: {"table": "output/s.csv", "where": {"measure": m}, "column": "tau2"}
+    sd = {"token": "6.5", "sign": "", "before": "x", "scale": 100, "abs": False,
+          "expr": {"op": "sqrt", "args": [cell("total")]}}
+    assert nbm.check(tmp_path, sd, {}) is None
+    assert nbm.check(tmp_path, {**sd, "token": "6.4"}, {}) is not None
+    assert nbm.check(tmp_path, {**sd, "expr": {"op": "sqrt", "args": [cell("neg")]}}, {}) is not None
+
+
 def test_template_percent_format_keeps_its_sign(vn, tmp_path):
     gen = tmp_path / "gen.py"
     gen.write_text('def build():\n    return f"""falls from {p1:.1%} at pick 1 and on."""\n')

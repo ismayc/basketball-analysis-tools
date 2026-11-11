@@ -351,6 +351,13 @@ NEW_CARDS = {
             "does not, but the count still has a record book: 22 straight "
             "scoreless possessions, twice."),
     },
+    "fouls-study": {
+        "kicker": "35,492 NBA and 6,469 WNBA games",
+        "headline": (
+            "Shooting fouls have been the NBA's most called foul every season "
+            "since 2000-01, and officials in the same games differ by 6.5% in "
+            "how many fouls they call."),
+    },
 }
 
 # The hub groups every study by the kind of question it answers, in this
@@ -377,6 +384,10 @@ HUB_CATEGORIES = [
      "data moved instead of the game: a rule change behind a famous trend, "
      "and a clock latency in raw tracking.",
      ["kills-study", "jersey-height-study", "tracking-study"]),
+    ("Officiating",
+     "Which fouls and violations officials call most, and how officials "
+     "working the same games differ.",
+     ["fouls-study"]),
 ]
 
 
@@ -388,6 +399,7 @@ HUB_NAV_LABELS = {
     "Player value and contracts": "Player value",
     "The draft": "Draft",
     "Measurement and data quality": "Measurement",
+    "Officiating": "Officiating",
     "The layers on top": "Layers",
     "Also live": "Also live",
     "Standards & references": "References",

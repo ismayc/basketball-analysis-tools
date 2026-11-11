@@ -208,6 +208,7 @@ DOCS: dict[str, str] = {
     "heliocentrism-study/README.md": HUB_GLOSSARY_URL,
     "safe-lead-study/README.md": HUB_GLOSSARY_URL,
     "kills-study/README.md": HUB_GLOSSARY_URL,
+    "fouls-study/README.md": HUB_GLOSSARY_URL,
     "basketball-sql-layer/README.md": HUB_GLOSSARY_URL,
     "nba-scouting-onepagers/README.md": HUB_GLOSSARY_URL,
 }

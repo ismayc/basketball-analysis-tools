@@ -151,7 +151,7 @@ def eval_expr(e, load) -> float | str:
     """An expression over cells: a number, a cell reference {"table",
     "where", "column"} (column may be __rows__ or __columns__), an
     aggregate {"agg": "median" | "mean", ...}, or {"op": "-" | "/" | "*" | "abs"
-    | "1-" | "round" | "floor" | "min" | "max", "args": [...]}. "2.3 times the next-largest drop" is
+    | "1-" | "sqrt" | "round" | "floor" | "min" | "max", "args": [...]}. "2.3 times the next-largest drop" is
     abs(step) / abs(next drop); "a maximum over ~40,000 frames" is
     round(median frames, -4)."""
     if isinstance(e, (int, float)):
@@ -215,6 +215,10 @@ def eval_expr(e, load) -> float | str:
         return abs(vals[0])
     if op == "1-":
         return 1 - vals[0]
+    if op == "sqrt":
+        # a standard deviation published as a variance: "officials differ
+        # by 6.5%" is sqrt(tau2) in the fouls study's ref_summary.csv
+        return "sqrt of a negative" if vals[0] < 0 else math.sqrt(vals[0])
     return f"unknown op {op}"
 
 
