@@ -47,11 +47,70 @@
   {
    "token": "62,658",
    "sign": "",
-   "before": "tment upgrade is now wired in:",
+   "before": "now wired in for both seasons:",
    "nth": 0,
    "table": "output/2023-24/stint_scale.csv",
    "where": {},
    "column": "stints_parsed",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "69,688",
+   "sign": "",
+   "before": "s-on-court filled offline) and",
+   "nth": 0,
+   "table": "output/2025-26/stint_scale.csv",
+   "where": {},
+   "column": "stints_parsed",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "476",
+   "sign": "",
+   "before": "s (season plus-minus exact for",
+   "nth": 0,
+   "table": "output/2025-26/stint_checks.csv",
+   "where": {
+    "metric": "season_pm_exact_players"
+   },
+   "column": "value",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "582",
+   "sign": "",
+   "before": "ason plus-minus exact for # of",
+   "nth": 0,
+   "table": "output/2025-26/stint_checks.csv",
+   "where": {
+    "metric": "players_checked"
+   },
+   "column": "value",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "2",
+   "sign": "",
+   "before": " against the NBA's totals; the",
+   "nth": 0,
+   "table": "output/2025-26/stint_inference_summary.csv",
+   "where": {},
+   "column": "team_periods_override",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "4",
+   "sign": "",
+   "before": "he # overtime team-periods and",
+   "nth": 0,
+   "table": "output/2025-26/stint_inference_summary.csv",
+   "where": {},
+   "column": "sub_in_overrides",
    "scale": 1,
    "abs": false
   },
@@ -65,6 +124,45 @@
     "check": "home-court advantage in plausible range (pts/100)"
    },
    "column": "value",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.8",
+   "sign": "+",
+   "before": "ourt advantage at #/# (##) and",
+   "nth": 0,
+   "table": "output/2025-26/stint_intervals.csv",
+   "where": {
+    "quantity": "home_court_per_100"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.97",
+   "sign": "",
+   "before": "inus now catch both.) Spearman",
+   "nth": 0,
+   "table": "output/2023-24/stint_validation.csv",
+   "where": {
+    "check": "Spearman vs lineup-aggregate model"
+   },
+   "column": "value",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.96",
+   "sign": "",
+   "before": "tch both.) Spearman # (##) and",
+   "nth": 0,
+   "table": "output/2025-26/stint_intervals.csv",
+   "where": {
+    "quantity": "spearman_vs_lineup_model"
+   },
+   "column": "estimate",
    "scale": 1,
    "abs": false
   },
@@ -89,19 +187,6 @@
    "table": "output/2023-24/validation.csv",
    "where": {
     "check": "Spearman(RAPM, raw plus-minus per minute)"
-   },
-   "column": "value",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.97",
-   "sign": "",
-   "before": "inus now catch both.) Spearman",
-   "nth": 0,
-   "table": "output/2023-24/stint_validation.csv",
-   "where": {
-    "check": "Spearman vs lineup-aggregate model"
    },
    "column": "value",
    "scale": 1,

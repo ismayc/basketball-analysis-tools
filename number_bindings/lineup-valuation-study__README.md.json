@@ -172,13 +172,26 @@
   {
    "token": "0.97",
    "sign": "",
-   "before": "d lands within Spearman</abbr>",
+   "before": "egate model at Spearman</abbr>",
    "nth": 0,
-   "table": "output/2023-24/stint_validation.csv",
+   "table": "output/2023-24/stint_intervals.csv",
    "where": {
-    "check": "Spearman vs lineup-aggregate model"
+    "quantity": "spearman_vs_lineup_model"
    },
-   "column": "value",
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.96",
+   "sign": "",
+   "before": " at Spearman</abbr> # (##) and",
+   "nth": 0,
+   "table": "output/2025-26/stint_intervals.csv",
+   "where": {
+    "quantity": "spearman_vs_lineup_model"
+   },
+   "column": "estimate",
    "scale": 1,
    "abs": false
   }

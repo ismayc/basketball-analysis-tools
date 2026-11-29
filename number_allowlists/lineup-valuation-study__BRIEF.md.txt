@@ -1,11 +1,11 @@
 1,230  # games in a 30-team, 82-game season (30 x 82 / 2), a schedule fact
 1e-6  # a reconciliation or convergence tolerance, a setting not a result
-2  # UNVERIFIED: "±2-3" is a stated rough bracket of the per-season median CI half-widths, 2.5 (2023-24) and 2.6 (2025-26); kept as a range by decision (2026-10-18)
+2 @ down to about  # UNVERIFIED: "±2-3" is a stated rough bracket of the per-season median CI half-widths, 2.5 (2023-24) and 2.6 (2025-26); kept as a range by decision (2026-10-18)
+2 @ honest uncertainty (  # UNVERIFIED: the same "±2-3" bracket; scoped November 29, 2026 so a real count "2" in the BRIEF needs a binding
 3  # UNVERIFIED: "±2-3" is a stated rough bracket of the per-season median CI half-widths, 2.5 (2023-24) and 2.6 (2025-26); kept as a range by decision (2026-10-18)
 2,000  # the LeagueDashLineups row cap, an outside fact about the API
 5  # cross-validation folds, a setting
 500  # bootstrap resamples, a setting
 1  # the +1/-1 design encoding, a label
-82  # games in a season, a schedule fact
 100  # the per-100-possessions unit in "+2.2/100", a label
 19 @ (Corrected October  # a date (the stint correction, October 19, 2026)

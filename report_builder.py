@@ -280,7 +280,7 @@ HUB_CARDS = {
     "lineup-valuation-study": (
         "Every five-man lineup, two seasons",
         "Player and lineup value from a teammates-only lineup ridge, "
-        "checked against an opponent-adjusted stint model for 2023-24, "
+        "checked against an opponent-adjusted stint model in both seasons, "
         "with intervals that show how little one season can separate."),
     "shot-quality-study": (
         "218,701 shots (+ G League, + WNBA)",
@@ -381,8 +381,9 @@ R_SCOPE_NOTES = {
         "R starts from the de-duplicated frames (<code>data/moments/</code>), "
         "because the raw feed is not kept on disk. "),
     "lineup-valuation-study": (
-        "the stint builder runs in Python only (it uses the nba-on-court "
-        "package), and R starts from the built stints. "),
+        "the stint builders run in Python only (2023-24 uses the nba-on-court "
+        "package, 2025-26 its own PlayByPlayV3 builder), and R starts from "
+        "the built stints. "),
     "shot-quality-study": "the source check runs in Python only. ",
     "playbyplay-study": (
         "the bulk-archive decision table in the correction note has no R "

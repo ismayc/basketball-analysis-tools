@@ -18,3 +18,5 @@
 50  # possession floor for the POSS identity check and the small-lineup bin in 11_poss_gap.py, a setting
 0 @ used exactly once carry  # a bin label ("0 or 1 extra possession"), a literal in 04_findings.py
 19 @ pre-specified (decided October  # a date (the POSS decision, October 19, 2026)
+10 @ **Opponent-adjusted top  # a table label ("top 10"), a literal in 04_findings.py
+10 @ the order inside the top  # a label ("the top 10"), a literal in 04_findings.py
