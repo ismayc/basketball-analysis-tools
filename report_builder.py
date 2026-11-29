@@ -258,32 +258,40 @@ def section_nav(body: str, short: dict[str, str] | None = None) -> tuple[str, st
 HUB_CARDS = {
     "jersey-height-study": (
         "46 seasons of rosters",
-        "The “players are getting shorter” trend is ~75% a 2019 "
-        "measurement-rule change. The jersey numbers really did shrink: "
-        "the median nearly halved. The WNBA never had the big-number "
-        "habit to lose."),
+        "Most of the “players are getting shorter” trend is one 2019-20 "
+        "step that the same returning players show: ~75% of the net "
+        "decline (95% interval 42% to 169%), timed with a league "
+        "measurement rule. The jersey numbers really did shrink: the "
+        "median nearly halved. The WNBA never had the big-number habit "
+        "to lose."),
     "playbyplay-study": (
         "Play-by-play, three NBA and three WNBA seasons",
-        "The 2-for-1 adds a real possession at no shot-quality cost, "
-        "and ~+0.2 net points a quarter-end, clearly above zero over "
-        "three NBA seasons."),
+        "The 2-for-1 adds a real possession at a small shot-quality "
+        "cost, and ~+0.2 net points a quarter-end over three NBA "
+        "seasons, an association rather than a controlled effect. "
+        "Holding for the last shot does not measurably lose once the "
+        "possession start is held fixed."),
     "tracking-study": (
-        "7.5M frames of raw SportVU",
-        "A 2.5–6s scorer's-table latency fabricates findings if "
-        "unhandled; the possession join is validated at 97.6%."),
+        "686,381 frames of raw SportVU",
+        "A 2.5–6 s per-game clock offset between tracking and "
+        "play-by-play fabricates findings if unhandled. After "
+        "calibration the possession join agrees on 97.6% of shots "
+        "in-sample and 95.9% held out by game."),
     "lineup-valuation-study": (
         "Every five-man lineup, two seasons",
-        "RAPM-family player and lineup value with exact team-total "
-        "reconstruction and honest error bars."),
+        "Player and lineup value from a teammates-only lineup ridge, "
+        "checked against an opponent-adjusted stint model for 2023-24, "
+        "with intervals that show how little one season can separate."),
     "shot-quality-study": (
         "218,701 shots (+ G League, + WNBA)",
         "Shot selection repeats (r ≈ .9); shot-making half-repeats "
         "(r ≈ .6). The EB projection built on that beats naive "
-        "carry-forward by ~10%."),
+        "carry-forward by ~10%, though plain shrinkage of raw points "
+        "per shot ties it."),
     "draft-study": (
         "56,781 college player-seasons",
-        "On held-out drafts, college box scores add nothing beyond the "
-        "pick: the scouts already priced them in."),
+        "On held-out drafts, college box scores show no detectable gain "
+        "over the pick."),
 }
 
 # Later analyses. A repo added here also needs a place in HUB_CATEGORIES, or
@@ -294,48 +302,54 @@ NEW_CARDS = {
     "mebounds": {
         "kicker": "2M play-by-play events, WNBA × NBA",
         "headline": (
-            "Angel Reese's “mebound” is measurably earned: she recovers "
-            "18-23% of her own missed shots, 3.6-4.5x the WNBA rate, while "
-            "ranking second in the league in rebounds every season."),
+            "Angel Reese's “mebound” holds up over her career: 132 "
+            "mebounds, 11.9% of her rebounds (95% interval 9.9% to 13.8%), "
+            "about three times the WNBA rate on missed twos. Her "
+            "single-season leads are less certain."),
     },
     "draft-potential-by-team": {
         "kicker": "27 draft classes, priced by slot",
         "headline": (
-            "OKC leads at +489 Win Shares above slot, but 27 of 30 "
-            "franchise intervals cross zero: provable draft skill is rare. "
-            "The era's biggest steal went first overall."),
+            "Oklahoma City, with its Seattle years, leads at +489 Win "
+            "Shares above slot, but 25 of 30 franchise intervals cross "
+            "zero and none clears it after a multiplicity adjustment: "
+            "provable draft skill is rare. The era's biggest steal went "
+            "first overall."),
         "href": f"{PAGES}/draft-potential-by-team/analysis/",
         "extra": (f'<a href="{PAGES}/draft-potential-by-team/">'
                   "interactive viewer</a>"),
     },
     "contract-year-study": {
-        "kicker": "27 seasons of NBA free agency",
+        "kicker": "NBA contract years, 1999-00 to 2025-26",
         "headline": (
-            "Role players do a little better in contract years (+0.21 Box "
-            "Plus/Minus); stars do not (−0.25). The analysis plan was fixed "
-            "before any outcome was looked at."),
+            "Role players do a little better in contract years in the main "
+            "comparison (+0.21 Box Plus/Minus), but not among veteran "
+            "contracts; stars do not (−0.25)."),
     },
     "playoff-series-study": {
         "kicker": "Every NBA and WNBA playoff series",
         "headline": (
             "Game 1 three-point accuracy is not worse than the rest of the "
-            "series (NBA −0.03 points). NBA teams just take fewer threes in "
-            "Game 1, and the share climbs through Game 7."),
+            "series (NBA −0.03 points). NBA teams take a smaller share of "
+            "their shots from three in Game 1, and part of that gap comes "
+            "from Game 1's lower free-throw rate."),
     },
     "elam-ending-study": {
         "kicker": "4,866 games under a target-score ending",
         "headline": (
-            "The Elam Ending would change the winner of about 3% of games "
-            "and barely move the leader's odds, while cutting the slowest "
-            "minutes in basketball: a close game's last two minutes take "
-            "10.2 real minutes."),
+            "Under TBT settings the Elam Ending barely moves the odds of "
+            "the team ahead, and the clock-driven endings go away: a close NBA "
+            "game's last two minutes take a median of 10.2 real minutes. "
+            "How many winners it would change (about 3% in a replay), this "
+            "data cannot pin down."),
     },
     "heliocentrism-study": {
         "kicker": "35,492 NBA and 6,469 WNBA games",
         "headline": (
             "NBA offenses did not become solar systems: the top creator's "
-            "per-game share slipped from 31.5% to 30.5% over 30 seasons. "
-            "By 2026 the WNBA was the more concentrated league."),
+            "per-game share went from 31.5% to 30.5% over 30 seasons, a "
+            "fall not distinguishable from zero. The WNBA was the more "
+            "concentrated league in 2026 alone."),
     },
     "safe-lead-study": {
         "kicker": "35,492 NBA and 6,469 WNBA games",
@@ -347,7 +361,7 @@ NEW_CARDS = {
     "kills-study": {
         "kicker": "31,197 NBA and 3,880 WNBA games",
         "headline": (
-            "Three straight stops tell you nothing that a defense's stop rate "
+            "Three straight stops tell you little that a defense's stop rate "
             "does not, but the count still has a record book: 22 straight "
             "scoreless possessions, twice."),
     },
@@ -355,9 +369,27 @@ NEW_CARDS = {
         "kicker": "35,492 NBA and 6,469 WNBA games",
         "headline": (
             "Shooting fouls have been the NBA's most called foul every season "
-            "since 2000-01, and officials in the same games differ by 6.5% in "
-            "how many fouls they call."),
+            "since 2000-01, and officials differ from their crewmates in the "
+            "same games by 9.8% (sd) in how many fouls they call."),
     },
+}
+
+# Study-page footer: the steps that run in Python only, as each study's
+# README states them (November 28, 2026 review). Each note ends with a space.
+R_SCOPE_NOTES = {
+    "tracking-study": (
+        "R starts from the de-duplicated frames (<code>data/moments/</code>), "
+        "because the raw feed is not kept on disk. "),
+    "lineup-valuation-study": (
+        "the stint builder runs in Python only (it uses the nba-on-court "
+        "package), and R starts from the built stints. "),
+    "shot-quality-study": "the source check runs in Python only. ",
+    "playbyplay-study": (
+        "the bulk-archive decision table in the correction note has no R "
+        "version. "),
+    "jersey-height-study": (
+        "the number explorer tile runs in Python only, with its own replay "
+        "gate. "),
 }
 
 # The hub groups every study by the kind of question it answers, in this
@@ -1147,7 +1179,8 @@ def build_study(repo: str) -> None:
                  f'specification, validation gates, and stated limitations) '
                  f'is the <a href="{GH}/{repo}#readme">README</a>. The '
                  f'analysis is implemented independently in R and Python and '
-                 f'reconciled to numeric tolerance; <code>run_checks.sh</code> '
+                 f'reconciled to numeric tolerance; '
+                 f'{R_SCOPE_NOTES.get(repo, "")}<code>run_checks.sh</code> '
                  f'replays every gate.</p>')
         html += key_terms_section(own_terms)
     else:
@@ -1249,7 +1282,10 @@ twice, in R and in Python, and the two must reconcile to numeric tolerance
 before any finding is written. That gate is not ceremony. It caught a
 text-versus-numeric sort that corrupted every scoreboard number in the
 play-by-play study, and a dplyr masking bug that silently degraded a
-standard-error column while every sum still matched. Results are validated
+standard-error column while every sum still matched. A few steps run in
+Python only, and each study's README names them: the tracking study's R
+starts from the de-duplicated frames, the lineup study builds its stints in
+Python, and a few source and cross-feed checks have no R version. Results are validated
 against independent external data before being believed, no analysis
 number in any README is typed by hand (findings scripts
 write them from committed outputs, with drift gates), numbers in the
@@ -1313,7 +1349,7 @@ repeats year over year) and shot <em>making</em> (the part that is half
 noise), and the making numbers are shrunk by empirical Bayes before any
 bullet is allowed to call someone a shot-maker, so a hot month cannot
 drive a game plan. Lineups come from the per-team files, player impact
-from the opponent-adjusted RAPM model, and every claim in the keys traces
+from the 2025-26 lineup ridge model (teammates only, not opponent-adjusted), and every claim in the keys traces
 to a number in a table below it.</p>
 <p>The reports cannot silently drift: the pipeline regenerates the Phoenix
 report in memory on every family check run and fails unless the committed

@@ -85,9 +85,9 @@
    "abs": false
   },
   {
-   "token": "2%",
+   "token": "3%",
    "sign": "",
-   "before": ". In a typical offseason about",
+   "before": " offseason from ## to ## about",
    "nth": 0,
    "table": "output/results_python.csv",
    "where": {},
@@ -101,8 +101,11 @@
       "agg": "median",
       "table": "output/within_player_python.csv",
       "column": "share_same",
-      "where_not": {
-       "pair_start": 2018
+      "range": {
+       "pair_start": [
+        1993,
+        2017
+       ]
       }
      }
     ]
@@ -227,14 +230,14 @@
    "abs": false
   },
   {
-   "token": "0.12",
+   "token": "0.17",
    "sign": "+",
    "before": "ey/height correlation fell # →",
    "nth": 0,
    "table": "output/results_python.csv",
    "where": {
     "metric": "jersey_height_cor",
-    "season_start": 2024
+    "season_start": 2025
    },
    "column": "value",
    "scale": 1,
@@ -243,7 +246,7 @@
   {
    "token": "0.30",
    "sign": "-",
-   "before": "ve vs last-five season change:",
+   "before": " vs last-five season change is",
    "nth": 0,
    "table": "output/bootstrap_python.csv",
    "where": {},
@@ -252,9 +255,9 @@
    "abs": false
   },
   {
-   "token": "0.35",
+   "token": "0.40",
    "sign": "-",
-   "before": "s last-five season change: # [",
+   "before": "last-five season change is # [",
    "nth": 0,
    "table": "output/bootstrap_python.csv",
    "where": {},
@@ -263,9 +266,9 @@
    "abs": false
   },
   {
-   "token": "0.25",
+   "token": "0.20",
    "sign": "-",
-   "before": " last-five season change: # [#",
+   "before": "ast-five season change is # [#",
    "nth": 0,
    "table": "output/bootstrap_python.csv",
    "where": {},
@@ -378,16 +381,55 @@
    "abs": false
   },
   {
-   "token": "0.12",
+   "token": "0.17",
    "sign": "+",
    "before": " since the #s (correlation # →",
    "nth": 0,
    "table": "output/results_python.csv",
    "where": {
     "metric": "jersey_height_cor",
-    "season_start": 2024
+    "season_start": 2025
    },
    "column": "value",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.57",
+   "sign": "-",
+   "before": "hin-player (composition-free):",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.64",
+   "sign": "-",
+   "before": "): # in per returning player [",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.49",
+   "sign": "-",
+   "before": ": # in per returning player [#",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "ci_hi",
    "scale": 1,
    "abs": false
   }

@@ -46,7 +46,7 @@
   {
    "token": "45",
    "sign": "",
-   "before": "est year-over-year move in the",
+   "before": "div class=\"sub\">Largest of the",
    "nth": 0,
    "table": "output/within_player_python.csv",
    "where": {},
@@ -69,14 +69,14 @@
    "abs": false
   },
   {
-   "token": ".12",
+   "token": ".17",
    "sign": "",
    "before": "> <div class=\"value\">.# &rarr;",
    "nth": 0,
    "table": "output/results_python.csv",
    "where": {
     "metric": "jersey_height_cor",
-    "season_start": 2024
+    "season_start": 2025
    },
    "column": "value",
    "scale": 1,
@@ -122,7 +122,7 @@
   {
    "token": "46",
    "sign": "",
-   "before": "ss=\"sub\">Player-seasons across",
+   "before": "class=\"sub\">Roster rows across",
    "nth": 0,
    "table": "output/number_by_season.csv",
    "where": {},
@@ -179,7 +179,7 @@
   {
    "token": "45",
    "sign": "",
-   "before": "r-over-year move in the entire",
+   "before": "n ## and ## the largest of the",
    "nth": 0,
    "table": "output/within_player_python.csv",
    "where": {},
@@ -190,7 +190,7 @@
   {
    "token": "2.3",
    "sign": "",
-   "before": "the entire #-season record and",
+   "before": "r-year moves in the record and",
    "nth": 0,
    "table": "output/results_python.csv",
    "where": {},
@@ -258,7 +258,7 @@
   {
    "token": "0.62",
    "sign": "-",
-   "before": "imates the rule-change step at",
+   "before": "mp at #) gives a similar step,",
    "nth": 0,
    "table": "output/models_python.csv",
    "where": {
@@ -270,37 +270,9 @@
    "abs": false
   },
   {
-   "token": "0.79",
-   "sign": "-",
-   "before": "ange step at # inches (#% CI [",
-   "nth": 0,
-   "table": "output/models_python.csv",
-   "where": {
-    "model": "height_regime",
-    "term": "shift2019"
-   },
-   "column": "conf.low",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.46",
-   "sign": "-",
-   "before": "nge step at # inches (#% CI [#",
-   "nth": 0,
-   "table": "output/models_python.csv",
-   "where": {
-    "model": "height_regime",
-    "term": "shift2019"
-   },
-   "column": "conf.high",
-   "scale": 1,
-   "abs": false
-  },
-  {
    "token": "388",
    "sign": "",
-   "before": " on either side. And among the",
+   "before": "hin the same people: among the",
    "nth": 0,
    "table": "output/within_player_python.csv",
    "where": {
@@ -325,14 +297,14 @@
    "abs": false
   },
   {
-   "token": "0.12",
+   "token": "0.17",
    "sign": "+",
-   "before": "d height, by season: from # to",
+   "before": "ht, by season: from # in ## to",
    "nth": 0,
    "table": "output/results_python.csv",
    "where": {
     "metric": "jersey_height_cor",
-    "season_start": 2024
+    "season_start": 2025
    },
    "column": "value",
    "scale": 1,
@@ -383,7 +355,7 @@
   {
    "token": "46",
    "sign": "",
-   "before": "be. <div class=\"eyebrow beat\">",
+   "before": "te. <div class=\"eyebrow beat\">",
    "nth": 0,
    "table": "output/number_by_season.csv",
    "where": {},
@@ -544,7 +516,7 @@
    "abs": false
   },
   {
-   "token": "0.10",
+   "token": "0.17",
    "sign": "-",
    "before": " change of about zero (#% CI [",
    "nth": 0,
@@ -557,7 +529,7 @@
    "abs": false
   },
   {
-   "token": "0.09",
+   "token": "0.16",
    "sign": "+",
    "before": "change of about zero (#% CI [#",
    "nth": 0,
@@ -793,6 +765,97 @@
    "column": "n",
    "scale": 1,
    "abs": false
+  },
+  {
+   "token": "0.57",
+   "sign": "",
+   "before": "# and ## listed height fell by",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": true
+  },
+  {
+   "token": "0.49",
+   "sign": "",
+   "before": "s per player on average (#% CI",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": true
+  },
+  {
+   "token": "0.64",
+   "sign": "",
+   "before": " player on average (#% CI # to",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": true
+  },
+  {
+   "token": "0.30",
+   "sign": "-",
+   "before": "to the last five the change is",
+   "nth": 0,
+   "table": "output/bootstrap_python.csv",
+   "where": {
+    "quantity": "cor_diff_last5_minus_first5"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.40",
+   "sign": "-",
+   "before": "st five the change is # (#% CI",
+   "nth": 0,
+   "table": "output/bootstrap_python.csv",
+   "where": {
+    "quantity": "cor_diff_last5_minus_first5"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.20",
+   "sign": "-",
+   "before": "ve the change is # (#% CI # to",
+   "nth": 0,
+   "table": "output/bootstrap_python.csv",
+   "where": {
+    "quantity": "cor_diff_last5_minus_first5"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.20",
+   "sign": "",
+   "before": "calendar years the NBA fell by",
+   "nth": 0,
+   "table": "output/wnba/era_bootstrap_python.csv",
+   "where": {
+    "league": "nba"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": true
   }
  ]
 }

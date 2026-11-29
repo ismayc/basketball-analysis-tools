@@ -2,8 +2,17 @@
 33 @ shots pile up right at the #–  # a clock threshold, band, or window that defines the comparison, a setting
 32 @ Teams that get a shot up with  # a clock threshold, band, or window that defines the comparison, a setting
 32 @ t time their first shot to the  # a clock threshold, band, or window that defines the comparison, a setting
-40 @ has the ball at the  # a clock threshold, band, or window that defines the comparison, a setting
 1,230  # games in a 30-team, 82-game season (30 x 82 / 2), a schedule fact
 20 @ dom, so we report a restricted  # a clock threshold, band, or window that defines the comparison, a setting
 19 @ originals). Corrected October  # a date (the correction, October 19, 2026)
 19 @ bers were corrected on October  # a date (the correction, October 19, 2026)
+28 @ hot costs a little.** Shots at  # a clock threshold, band, or window that defines the comparison, a setting
+35 @ osts a little.** Shots at # to  # a clock threshold, band, or window that defines the comparison, a setting
+25 @ ession in six that starts with  # a clock threshold, band, or window that defines the comparison, a setting
+38 @ n in six that starts with # to  # a clock threshold, band, or window that defines the comparison, a setting
+5 @ conds left is held to the last  # the hold arm's edge (5 s or less left), a definition
+36 @ split inside the treated arm (  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ inside the treated arm (## vs  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ ize and tighter windows around  # a clock threshold, band, or window that defines the comparison, a setting
+15 @ ublished as "hold"; it reaches  # the shot-clock edge of the full-clock arm (15 s left), a definition
+25 @ d on possessions that start at  # a clock threshold, band, or window that defines the comparison, a setting

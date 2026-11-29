@@ -8,7 +8,6 @@
 2 @ by the margin with  # 2:00, the final-two-minutes window
 6 @ the third quarter from  # 6:00 to 4:00, the neutral comparison window
 4 @ third quarter from #:# to  # 6:00 to 4:00, the neutral comparison window
-5 @ of an NBA game within  # close-game threshold (5 points at 2:00), a definition
 0 @ how often possessions score  # the possible points of one possession
 1 @ possessions score #  # the possible points of one possession
 2 @ possessions score # #  # the possible points of one possession
@@ -16,7 +15,6 @@
 4 @ # # # # or  # the possible points of one possession
 15 @ lead of more than  # bin edge (16+ points at the trigger); the claim is the 0 flips there
 15 @ led by more than  # bin edge (16+ points at the trigger); the claim is the 0 flips there
-16 @ NBA games led by  # bin label 16+
 11 @ NBA teams up  # bin label 11-15
 15 @ NBA teams up # to  # bin label 11-15
 11 @ NBA leads of  # bin label 11-15
@@ -24,3 +22,12 @@
 20 @ separated by more than  # bin label 21+ (margin at 2:00)
 0 @ game. Each possession scores  # the possible points of one possession (dg3 caption)
 4 @ Each possession scores # to  # the possible points of one possession (dg3 caption)
+5 @ NBA regular-season game within  # close-game threshold (5 points at 2:00), a definition
+16 @ and playoffs) led by  # bin label 16+
+3 @ the trigger under  # 3:00, an alternative trigger in output/sensitivity.csv
+5 @ games and under  # 5:00, an alternative trigger in output/sensitivity.csv
+3 @ With the trigger under  # 3:00, an alternative trigger in output/sensitivity.csv
+5 @ under the clock; under  # 5:00, an alternative trigger in output/sensitivity.csv
+4 @ TBT pairing of  # 4:00, the Elam trigger window
+9 @ all NBA leads of  # big-lead threshold (9 or more points), BIG_LEAD in python/11_intervals.py
+4 @ and overtime (last  # 4:00, the Elam trigger window

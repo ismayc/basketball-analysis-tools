@@ -127,6 +127,22 @@
    "abs": false
   },
   {
+   "token": "686,381",
+   "sign": "",
+   "before": "ed out. ## For analytics peers",
+   "nth": 0,
+   "table": "output/frame_counts.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/frame_counts.csv",
+    "column": "frames"
+   }
+  },
+  {
    "token": "2.02",
    "sign": "",
    "before": "l validation against medians (",
@@ -194,7 +210,7 @@
   {
    "token": "97.6%",
    "sign": "",
-   "before": "th turnovers held out gives **",
+   "before": " per-game calibration gives **",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -218,9 +234,22 @@
    }
   },
   {
+   "token": "95.9%",
+   "sign": "",
+   "before": " **#%** on shots in-sample, **",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "shot_agreement_held_out_game"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
    "token": "94.0%",
    "sign": "",
-   "before": "urnovers held out gives **#% /",
+   "before": "n the other nine games, and **",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -242,6 +271,32 @@
      }
     ]
    }
+  },
+  {
+   "token": "91.0%",
+   "sign": "",
+   "before": "on held-out turnovers, against",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "baseline_shot_agreement"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "81.5%",
+   "sign": "",
+   "before": "ld-out turnovers, against #% /",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "baseline_turnover_agreement"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
   },
   {
    "token": "42",
@@ -270,6 +325,45 @@
    "abs": false
   },
   {
+   "token": "2.8",
+   "sign": "-",
+   "before": "radient (widest minus tightest",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "efg_widest_minus_tightest"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "9.2",
+   "sign": "-",
+   "before": " #% interval by game bootstrap",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "efg_widest_minus_tightest"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "5.0",
+   "sign": "+",
+   "before": "nterval by game bootstrap # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "efg_widest_minus_tightest"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
    "token": "10",
    "sign": "",
    "before": "ata (nothing newer is public),",
@@ -281,56 +375,56 @@
    "abs": false
   },
   {
-   "token": "94",
+   "token": "94%",
    "sign": "",
-   "before": "m raw coordinates validated at",
+   "before": "tes agree with play-by-play on",
    "nth": 0,
-   "table": "output/possession_validation.csv",
-   "where": {},
-   "column": "expr",
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "turnover_agreement"
+   },
+   "column": "estimate",
    "scale": 100,
-   "abs": false,
-   "expr": {
-    "op": "/",
-    "args": [
-     {
-      "agg": "sum",
-      "table": "output/possession_validation.csv",
-      "column": "to_agree"
-     },
-     {
-      "agg": "sum",
-      "table": "output/possession_validation.csv",
-      "column": "to_checked"
-     }
-    ]
-   }
+   "abs": false
   },
   {
-   "token": "98%",
+   "token": "96%",
    "sign": "",
-   "before": "aw coordinates validated at #–",
+   "before": "ree with play-by-play on #% to",
    "nth": 0,
-   "table": "output/possession_validation.csv",
-   "where": {},
-   "column": "expr",
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "shot_agreement_held_out_game"
+   },
+   "column": "estimate",
    "scale": 100,
-   "abs": false,
-   "expr": {
-    "op": "/",
-    "args": [
-     {
-      "agg": "sum",
-      "table": "output/possession_validation.csv",
-      "column": "fga_agree"
-     },
-     {
-      "agg": "sum",
-      "table": "output/possession_validation.csv",
-      "column": "fga_checked"
-     }
-    ]
-   }
+   "abs": false
+  },
+  {
+   "token": "81%",
+   "sign": "",
+   "before": "urnovers in ten games, against",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "baseline_turnover_agreement"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "91%",
+   "sign": "",
+   "before": "rs in ten games, against #% to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "baseline_shot_agreement"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
   }
  ]
 }

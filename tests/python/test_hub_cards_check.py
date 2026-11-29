@@ -40,7 +40,7 @@ def test_built_hub_passes(page, entries):
 
 @pytest.mark.parametrize("right,wrong", [
     ("4,866 games", "4,860 games"),
-    ("recovers 18-23%", "recovers 18-24%"),
+    ("2.5–6 s", "2.5–7 s"),
     ("5.8% of the time", "5.9% of the time"),
     ("from 31.5%", "from 31.6%"),
     ("(+0.21", "(+0.22"),

@@ -12,18 +12,18 @@
    "abs": false
   },
   {
-   "token": "3.0%",
+   "token": "10.2",
    "sign": "",
-   "before": "nged</div> <div class=\"value\">",
+   "before": "lose NBA game take a median of",
    "nth": 0,
-   "table": "output/replay_summary.csv",
+   "table": "output/endgame_summary.csv",
    "where": {
     "league": "nba",
     "season": "pooled",
     "season_type": "regular"
    },
-   "column": "flip_rate",
-   "scale": 100,
+   "column": "median_real_min_q4_last2_close",
+   "scale": 1,
    "abs": false
   },
   {
@@ -87,6 +87,21 @@
    "abs": false
   },
   {
+   "token": "1.0",
+   "sign": "-",
+   "before": "fference # points, #% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "league": "nba",
+    "metric": "leader_elam_minus_clock",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
    "token": "9,092",
    "sign": "",
    "before": "heck</div> <div class=\"value\">",
@@ -136,21 +151,6 @@
    "abs": false
   },
   {
-   "token": "4.6",
-   "sign": "",
-   "before": " game within # points, against",
-   "nth": 0,
-   "table": "output/endgame_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "median_real_min_q4_last2_not_close",
-   "scale": 1,
-   "abs": false
-  },
-  {
    "token": "4,866",
    "sign": "",
    "before": "st the league's game logs (all",
@@ -159,36 +159,6 @@
    "where": {},
    "column": "__rows__",
    "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "3.0%",
-   "sign": "",
-   "before": "ish.}} Under a literal replay,",
-   "nth": 0,
-   "table": "output/replay_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "flip_rate",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "3.0%",
-   "sign": "",
-   "before": "f NBA regular-season games and",
-   "nth": 0,
-   "table": "output/replay_summary.csv",
-   "where": {
-    "league": "wnba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "flip_rate",
-   "scale": 100,
    "abs": false
   },
   {
@@ -403,46 +373,17 @@
    "abs": false
   },
   {
-   "token": "90.0%",
-   "sign": "",
-   "before": " the clock, #% under Elam, and",
+   "token": "1.0",
+   "sign": "-",
+   "before": "# points with a #% interval of",
    "nth": 0,
-   "table": "output/race_summary.csv",
-   "where": {
-    "league": "wnba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "leader_win_rate_clock",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "89.3%",
-   "sign": "",
-   "before": " #% under Elam, and #% against",
-   "nth": 0,
-   "table": "output/race_summary.csv",
-   "where": {
-    "league": "wnba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "leader_win_rate_elam_league",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "99.7%",
-   "sign": "",
-   "before": "leads. NBA teams up # to # won",
-   "nth": 0,
-   "table": "output/race_by_margin.csv",
+   "table": "output/intervals.csv",
    "where": {
     "league": "nba",
-    "margin": "11-15"
+    "metric": "leader_elam_minus_clock",
+    "season_type": "regular"
    },
-   "column": "clock",
+   "column": "lo",
    "scale": 100,
    "abs": false
   },
@@ -553,7 +494,7 @@
    "abs": false
   },
   {
-   "token": "14%",
+   "token": "17%",
    "sign": "",
    "before": "NBA regular season | #% | #% (",
    "nth": 0,
@@ -563,7 +504,7 @@
     "season": "pooled",
     "season_type": "regular"
    },
-   "column": "q1_q3_ft_share",
+   "column": "q1_q3_last4_ft_share",
    "scale": 100,
    "abs": false
   },
@@ -643,21 +584,6 @@
    "abs": false
   },
   {
-   "token": "17%",
-   "sign": "",
-   "before": "NBA regular season | #% | #% (",
-   "nth": 0,
-   "table": "output/endgame_summary.csv",
-   "where": {
-    "league": "wnba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "q1_q3_ft_share",
-   "scale": 100,
-   "abs": false
-  },
-  {
    "token": "25%",
    "sign": "",
    "before": "egular season | #% | #% (#%) |",
@@ -733,51 +659,6 @@
    "abs": false
   },
   {
-   "token": "26%",
-   "sign": "",
-   "before": "ck, in the last two minutes of",
-   "nth": 0,
-   "table": "output/endgame_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "games_with_trailing_take",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "10.2",
-   "sign": "",
-   "before": "lose NBA game take a median of",
-   "nth": 0,
-   "table": "output/endgame_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "median_real_min_q4_last2_close",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "4.6",
-   "sign": "",
-   "before": "l minutes, more than twice the",
-   "nth": 0,
-   "table": "output/endgame_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "pooled",
-    "season_type": "regular"
-   },
-   "column": "median_real_min_q4_last2_not_close",
-   "scale": 1,
-   "abs": false
-  },
-  {
    "token": "3.5",
    "sign": "",
    "before": "ted by more than # at #:# take",
@@ -788,6 +669,1032 @@
     "margin": "21+"
    },
    "column": "median_real_min",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "3.0%",
+   "sign": "",
+   "before": " the real play-by-play changes",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "14.5%",
+   "sign": "",
+   "before": "endent of the real one changes",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "expected_flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "3.0%",
+   "sign": "",
+   "before": "play</div> <div class=\"value\">",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "2.5%",
+   "sign": "",
+   "before": "ther team (# of #; #% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "3.6%",
+   "sign": "",
+   "before": "eam (# of #; #% interval #% to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "38%",
+   "sign": "",
+   "before": " #%). The replay cannot decide",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "unresolved_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "4.8%",
+   "sign": "",
+   "before": "e #% of games; among the rest,",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate_decided",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.2",
+   "sign": "-",
+   "before": "nst the race model. Difference",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "leader_elam_minus_clock",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.7",
+   "sign": "+",
+   "before": "nce # points, #% interval # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "leader_elam_minus_clock",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "6",
+   "sign": "",
+   "before": " every bin, though above it in",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "calibration_bins_over",
+    "league": "all",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "6",
+   "sign": "",
+   "before": "y bin, though above it in # of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "calibration_bins_over",
+    "league": "all",
+    "season_type": "regular"
+   },
+   "column": "n",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "9.9",
+   "sign": "",
+   "before": "e within # points (#% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "median_min_close",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "10.4",
+   "sign": "",
+   "before": "hin # points (#% interval # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "median_min_close",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "4.6",
+   "sign": "",
+   "before": " (#% interval # to #), against",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "median_min_not_close",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "3.0%",
+   "sign": "",
+   "before": "est.}} Under a literal replay,",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "2.5%",
+   "sign": "",
+   "before": "ular-season games (#% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "3.6%",
+   "sign": "",
+   "before": "eason games (#% interval #% to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "3.0%",
+   "sign": "",
+   "before": "mes (#% interval #% to #%) and",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate",
+    "league": "wnba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "4.8%",
+   "sign": "",
+   "before": " games the replay does decide,",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate_decided",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "4.0%",
+   "sign": "",
+   "before": "mes change winner (#% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate_decided",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "5.8%",
+   "sign": "",
+   "before": "ange winner (#% interval #% to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "flip_rate_decided",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "14.5%",
+   "sign": "",
+   "before": "ger, the race model below says",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "expected_flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "13.8%",
+   "sign": "",
+   "before": "uld change winner (#% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "expected_flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "15.2%",
+   "sign": "",
+   "before": "ange winner (#% interval #% to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "expected_flip_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "1.7%",
+   "sign": "",
+   "before": "e trigger under #:# it changes",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 180.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "flip_rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "4.5%",
+   "sign": "",
+   "before": "lar-season games and under #:#",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 300.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "flip_rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "66%",
+   "sign": "",
+   "before": "r fewer games time to finish (",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 180.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "unresolved_rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "19%",
+   "sign": "",
+   "before": "r games time to finish (#% and",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 300.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "unresolved_rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "4.7%",
+   "sign": "",
+   "before": "decided games it stays between",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 240.0,
+    "margin": 9,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "flip_rate_decided",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "5.6%",
+   "sign": "",
+   "before": " games it stays between #% and",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 300.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "flip_rate_decided",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "6",
+   "sign": "",
+   "before": "its above the observed rate in",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "calibration_bins_over",
+    "league": "all",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "6",
+   "sign": "",
+   "before": "bove the observed rate in # of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "calibration_bins_over",
+    "league": "all",
+    "season_type": "regular"
+   },
+   "column": "n",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.03",
+   "sign": "",
+   "before": " # bins (a sign test gives p =",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "calibration_sign_test_p",
+    "league": "all",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.6",
+   "sign": "",
+   "before": "even though the overall gap of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "calibration_gap",
+    "league": "all",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.1",
+   "sign": "-",
+   "before": " # points has a #% interval of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "calibration_gap",
+    "league": "all",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "1.2",
+   "sign": "+",
+   "before": "ints has a #% interval of # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "calibration_gap",
+    "league": "all",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.2",
+   "sign": "-",
+   "before": "#% under Elam, a difference of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "leader_elam_minus_clock",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.7",
+   "sign": "+",
+   "before": "nts with a #% interval of # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "leader_elam_minus_clock",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "90.0%",
+   "sign": "",
+   "before": "al of # to # In the WNBA it is",
+   "nth": 0,
+   "table": "output/race_summary.csv",
+   "where": {
+    "league": "wnba",
+    "season": "pooled",
+    "season_type": "regular"
+   },
+   "column": "leader_win_rate_clock",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "89.3%",
+   "sign": "",
+   "before": "# In the WNBA it is #% against",
+   "nth": 0,
+   "table": "output/race_summary.csv",
+   "where": {
+    "league": "wnba",
+    "season": "pooled",
+    "season_type": "regular"
+   },
+   "column": "leader_win_rate_elam_league",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.8",
+   "sign": "-",
+   "before": "#% against #%, a difference of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "leader_elam_minus_clock",
+    "league": "wnba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "2.6",
+   "sign": "-",
+   "before": "#%, a difference of # points (",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "leader_elam_minus_clock",
+    "league": "wnba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "1.1",
+   "sign": "+",
+   "before": "a difference of # points (# to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "leader_elam_minus_clock",
+    "league": "wnba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "90.5%",
+   "sign": "",
+   "before": "ves NBA regular-season leaders",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 180.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "leader_win_rate_elam_league",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "92.6%",
+   "sign": "",
+   "before": "ular-season leaders #% against",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 180.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "leader_win_rate_clock",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "90.8%",
+   "sign": "",
+   "before": " #% under the clock; under #:#",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 300.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "leader_win_rate_elam_league",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "89.6%",
+   "sign": "",
+   "before": "he clock; under #:# #% against",
+   "nth": 0,
+   "table": "output/sensitivity.csv",
+   "where": {
+    "trigger_secs": 300.0,
+    "margin": 8,
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "leader_win_rate_clock",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "99.7%",
+   "sign": "",
+   "before": "gular season and playoffs) won",
+   "nth": 0,
+   "table": "output/race_by_margin.csv",
+   "where": {
+    "league": "nba",
+    "margin": "11-15"
+   },
+   "column": "clock",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "20",
+   "sign": "",
+   "before": "%. That is the only one of the",
+   "nth": 0,
+   "table": "output/race_by_margin.csv",
+   "where": {},
+   "column": "__rows__",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "20",
+   "sign": "",
+   "before": "chance alone would give across",
+   "nth": 0,
+   "table": "output/race_by_margin.csv",
+   "where": {},
+   "column": "__rows__",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "20",
+   "sign": "",
+   "before": " and the interval adjusted for",
+   "nth": 0,
+   "table": "output/race_by_margin.csv",
+   "where": {},
+   "column": "__rows__",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "98.1%",
+   "sign": "",
+   "before": "interval adjusted for # bins (",
+   "nth": 0,
+   "table": "output/race_by_margin.csv",
+   "where": {
+    "league": "nba",
+    "margin": "11-15"
+   },
+   "column": "clock_lo_adj",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "99.95%",
+   "sign": "",
+   "before": "val adjusted for # bins (#% to",
+   "nth": 0,
+   "table": "output/race_by_margin.csv",
+   "where": {
+    "league": "nba",
+    "margin": "11-15"
+   },
+   "column": "clock_hi_adj",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.5",
+   "sign": "",
+   "before": "ads of # or more, the model is",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "big_lead_elam_minus_clock",
+    "league": "nba",
+    "season_type": "all"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": true
+  },
+  {
+   "token": "0.8",
+   "sign": "-",
+   "before": "low the real rate (#% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "big_lead_elam_minus_clock",
+    "league": "nba",
+    "season_type": "all"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.2",
+   "sign": "-",
+   "before": "he real rate (#% interval # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "big_lead_elam_minus_clock",
+    "league": "nba",
+    "season_type": "all"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "20",
+   "sign": "",
+   "before": "chance alone would give across",
+   "nth": 1,
+   "table": "output/race_by_margin.csv",
+   "where": {},
+   "column": "__rows__",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "20%",
+   "sign": "",
+   "before": "NBA regular season | #% | #% (",
+   "nth": 0,
+   "table": "output/endgame_summary.csv",
+   "where": {
+    "league": "wnba",
+    "season": "pooled",
+    "season_type": "regular"
+   },
+   "column": "q1_q3_last4_ft_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "17%",
+   "sign": "",
+   "before": " three quarters as a whole and",
+   "nth": 0,
+   "table": "output/endgame_summary.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "season_type": "regular"
+   },
+   "column": "q1_q3_last4_ft_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "5.4",
+   "sign": "",
+   "before": " as it would be under Elam. So",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "endgame_minus_last4_ft_share",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "4.9",
+   "sign": "",
+   "before": "ints of the share (#% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "endgame_minus_last4_ft_share",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "5.9",
+   "sign": "",
+   "before": "of the share (#% interval # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "endgame_minus_last4_ft_share",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "26%",
+   "sign": "",
+   "before": "ul, in the last two minutes of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "trailing_take_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "24.7%",
+   "sign": "",
+   "before": "ular-season games (#% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "trailing_take_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "27.5%",
+   "sign": "",
+   "before": "eason games (#% interval #% to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "trailing_take_rate",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "10.2",
+   "sign": "",
+   "before": "r-season game take a median of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "median_min_close",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "9.9",
+   "sign": "",
+   "before": "of # real minutes (#% interval",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "median_min_close",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "10.4",
+   "sign": "",
+   "before": "real minutes (#% interval # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "median_min_close",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "4.6",
+   "sign": "",
+   "before": "l # to #), more than twice the",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "metric": "median_min_not_close",
+    "league": "nba",
+    "season_type": "regular"
+   },
+   "column": "estimate",
    "scale": 1,
    "abs": false
   }

@@ -85,14 +85,17 @@
    "sign": "+",
    "before": " the comparable-sample edge is",
    "nth": 0,
-   "table": "output/bootstrap_net_restricted.csv",
+   "table": "output/seasons_pooled.csv",
    "where": {},
    "column": "expr",
    "scale": 1,
    "abs": false,
    "expr": {
-    "table": "output/bootstrap_net_restricted.csv",
-    "where": {},
+    "table": "output/seasons_pooled.csv",
+    "where": {
+     "league": "nba",
+     "quantity": "net_restricted"
+    },
     "column": "estimate",
     "repo": "playbyplay-study"
    }
@@ -100,7 +103,7 @@
   {
    "token": "4,866",
    "sign": "",
-   "before": "# #) | | [elam-ending-study] |",
+   "before": "lose | | [elam-ending-study] |",
    "nth": 0,
    "table": "output/games.csv",
    "where": {},
@@ -117,7 +120,7 @@
   {
    "token": "3%",
    "sign": "",
-   "before": "uld change the winner of about",
+   "before": "winners it would change (about",
    "nth": 0,
    "table": "output/replay_summary.csv",
    "where": {},
@@ -138,7 +141,7 @@
   {
    "token": "10.2",
    "sign": "",
-   "before": "A game's last two minutes take",
+   "before": "t two minutes take a median of",
    "nth": 0,
    "table": "output/endgame_summary.csv",
    "where": {},
@@ -300,7 +303,7 @@
   {
    "token": "31.5%",
    "sign": "",
-   "before": "'s per-game share slipped from",
+   "before": "tor's per-game share went from",
    "nth": 0,
    "table": "output/era_change.csv",
    "where": {},
@@ -320,7 +323,7 @@
   {
    "token": "30.5%",
    "sign": "",
-   "before": "-game share slipped from #% to",
+   "before": "per-game share went from #% to",
    "nth": 0,
    "table": "output/era_change.csv",
    "where": {},
@@ -378,7 +381,7 @@
   {
    "token": "0.21",
    "sign": "+",
-   "before": "tle better in contract years (",
+   "before": "years in the main comparison (",
    "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {},
@@ -399,7 +402,7 @@
   {
    "token": "0.25",
    "sign": "-",
-   "before": "Plus/Minus) and stars do not (",
+   "before": "-scale seasons; stars do not (",
    "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {},
@@ -420,7 +423,7 @@
   {
    "token": "132",
    "sign": "",
-   "before": "mebound\" is measurably earned:",
+   "before": "und\" holds up over her career:",
    "nth": 0,
    "table": "output/angel_reese_mebounds.csv",
    "where": {},
@@ -437,7 +440,7 @@
   {
    "token": "11.9%",
    "sign": "",
-   "before": "bly earned: # career mebounds,",
+   "before": "her career: # career mebounds,",
    "nth": 0,
    "table": "output/angel_reese_mebounds.csv",
    "where": {},
@@ -516,7 +519,7 @@
   {
    "token": "489",
    "sign": "+",
-   "before": " priced by slot | OKC leads at",
+   "before": "th its Seattle years, leads at",
    "nth": 0,
    "table": "output/teams.csv",
    "where": {},
@@ -533,7 +536,7 @@
    }
   },
   {
-   "token": "27",
+   "token": "25",
    "sign": "",
    "before": "t # Win Shares above slot, but",
    "nth": 0,
@@ -545,7 +548,7 @@
    "expr": {
     "table": "output/summary_counts.csv",
     "where": {
-     "metric": "franchises_crossing_zero"
+     "metric": "franchises_crossing_zero_class_bootstrap"
     },
     "column": "value",
     "repo": "draft-potential-by-team"
@@ -571,7 +574,7 @@
   {
    "token": "75%",
    "sign": "",
-   "before": " are getting shorter\" trend is",
+   "before": "ith a league measurement rule:",
    "nth": 0,
    "table": "output/results_python.csv",
    "where": {},
@@ -633,7 +636,7 @@
   {
    "token": "97.6%",
    "sign": "",
-   "before": "session heuristic validated at",
+   "before": "ic agrees with play-by-play on",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -661,7 +664,7 @@
   {
    "token": "94.0%",
    "sign": "",
-   "before": "ion heuristic validated at #%/",
+   "before": "from the other nine games, and",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -689,7 +692,7 @@
   {
    "token": "2.5",
    "sign": "",
-   "before": "d at #%/#% after discovering a",
+   "before": "/abbr> + play-by-play join | A",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -706,7 +709,7 @@
   {
    "token": "6",
    "sign": "",
-   "before": "t #%/#% after discovering a #–",
+   "before": "br> + play-by-play join | A #–",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -738,6 +741,139 @@
      "check": "05 stint summary: max relative |diff| vs polars re-derivation"
     },
     "repo": "basketball-sql-layer"
+   }
+  },
+  {
+   "token": "9.9%",
+   "sign": "",
+   "before": "% of her rebounds (#% interval",
+   "nth": 0,
+   "table": "output/reese_intervals.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/reese_intervals.csv",
+    "where": {
+     "measure": "share_reb",
+     "season": "career"
+    },
+    "column": "lo",
+    "repo": "mebounds"
+   }
+  },
+  {
+   "token": "13.8%",
+   "sign": "",
+   "before": "er rebounds (#% interval #% to",
+   "nth": 0,
+   "table": "output/reese_intervals.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/reese_intervals.csv",
+    "where": {
+     "measure": "share_reb",
+     "season": "career"
+    },
+    "column": "hi",
+    "repo": "mebounds"
+   }
+  },
+  {
+   "token": "42%",
+   "sign": "",
+   "before": "f the net decline (#% interval",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/decomposition_bootstrap_python.csv",
+    "where": {
+     "quantity": "step_share"
+    },
+    "column": "ci_lo",
+    "repo": "jersey-height-study"
+   }
+  },
+  {
+   "token": "169%",
+   "sign": "",
+   "before": "net decline (#% interval #% to",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/decomposition_bootstrap_python.csv",
+    "where": {
+     "quantity": "step_share"
+    },
+    "column": "ci_hi",
+    "repo": "jersey-height-study"
+   }
+  },
+  {
+   "token": "686,381",
+   "sign": "",
+   "before": "BA lost | | [tracking-study] |",
+   "nth": 0,
+   "table": "output/frame_counts.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/frame_counts.csv",
+    "column": "frames",
+    "repo": "tracking-study",
+    "where": {}
+   }
+  },
+  {
+   "token": "7.5",
+   "sign": "",
+   "before": " [tracking-study] | # frames (",
+   "nth": 0,
+   "table": "output/frame_counts.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1e-06,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/frame_counts.csv",
+    "column": "position_rows",
+    "repo": "tracking-study",
+    "where": {}
+   }
+  },
+  {
+   "token": "95.9%",
+   "sign": "",
+   "before": "play on #% of shots in-sample,",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/intervals.csv",
+    "where": {
+     "quantity": "shot_agreement_held_out_game"
+    },
+    "column": "estimate",
+    "repo": "tracking-study"
    }
   }
  ]

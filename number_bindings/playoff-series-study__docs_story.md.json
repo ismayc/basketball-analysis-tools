@@ -314,22 +314,6 @@
    "abs": false
   },
   {
-   "token": "1.07",
-   "sign": "-",
-   "before": "ame number. NBA Game # sits at",
-   "nth": 0,
-   "table": "output/profile_summary.csv",
-   "where": {
-    "LEAGUE": 0,
-    "PANEL": "all",
-    "GAME_NO": 1,
-    "METRIC": "FG3A_RATE"
-   },
-   "column": "MEAN",
-   "scale": 100,
-   "abs": false
-  },
-  {
    "token": "1.01",
    "sign": "+",
    "before": "sits at # points and Game # at",
@@ -992,21 +976,6 @@
    "abs": false
   },
   {
-   "token": "0.00",
-   "sign": "+",
-   "before": "o the second. Game # crews run",
-   "nth": 0,
-   "table": "output/officials_profile.csv",
-   "where": {
-    "LEAGUE": 0,
-    "PART": "crew",
-    "GAME_NO": 1
-   },
-   "column": "MEAN",
-   "scale": 1,
-   "abs": false
-  },
-  {
    "token": "0.03",
    "sign": "-",
    "before": "rews by their usual tendency (",
@@ -1052,32 +1021,6 @@
    "abs": false
   },
   {
-   "token": "1.15",
-   "sign": "",
-   "before": "ut the same NBA officials call",
-   "nth": 0,
-   "table": "output/officials_within.csv",
-   "where": {
-    "LEAGUE": 0
-   },
-   "column": "MEAN",
-   "scale": 1,
-   "abs": true
-  },
-  {
-   "token": "63",
-   "sign": "",
-   "before": "n in their later games, across",
-   "nth": 0,
-   "table": "output/officials_within.csv",
-   "where": {
-    "LEAGUE": 0
-   },
-   "column": "N",
-   "scale": 1,
-   "abs": false
-  },
-  {
    "token": "0.50",
    "sign": "+",
    "before": "heir level in odd ones, at r =",
@@ -1104,19 +1047,6 @@
    "column": "MEAN",
    "scale": 1,
    "abs": false
-  },
-  {
-   "token": "1.15",
-   "sign": "",
-   "before": " while the same officials call",
-   "nth": 0,
-   "table": "output/officials_within.csv",
-   "where": {
-    "LEAGUE": 0
-   },
-   "column": "MEAN",
-   "scale": 1,
-   "abs": true
   },
   {
    "token": "0.18",
@@ -1261,6 +1191,183 @@
    "column": "HI",
    "scale": 1,
    "abs": false
+  },
+  {
+   "token": "0.97",
+   "sign": "-",
+   "before": "ing free-throw trips as shots:",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "all",
+    "METRIC": "D_TRATE"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.87",
+   "sign": "",
+   "before": " an NBA Game # dip larger than",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "all",
+    "METRIC": "D_PCT"
+   },
+   "column": "LO",
+   "scale": 100,
+   "abs": true
+  },
+  {
+   "token": "109",
+   "sign": "",
+   "before": "the volume change sits. In the",
+   "nth": 0,
+   "table": "output/profile_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "full_bo7",
+    "GAME_NO": 1,
+    "METRIC": "FG3A_RATE"
+   },
+   "column": "N",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.19",
+   "sign": "",
+   "before": "e share of shots from three is",
+   "nth": 0,
+   "table": "output/profile_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "full_bo7",
+    "GAME_NO": 1,
+    "METRIC": "FG3A_RATE"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": true
+  },
+  {
+   "token": "1.07",
+   "sign": "-",
+   "before": " by a line. NBA Game # sits at",
+   "nth": 0,
+   "table": "output/profile_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "all",
+    "GAME_NO": 1,
+    "METRIC": "FG3A_RATE"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.55",
+   "sign": "-",
+   "before": "ond round is the exception, at",
+   "nth": 0,
+   "table": "output/stakes_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "STAGE": 2,
+    "METRIC": "D_RATE"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "1.16",
+   "sign": "-",
+   "before": "round is the exception, at # (",
+   "nth": 0,
+   "table": "output/stakes_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "STAGE": 2,
+    "METRIC": "D_RATE"
+   },
+   "column": "LO",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.06",
+   "sign": "+",
+   "before": "d is the exception, at # (# to",
+   "nth": 0,
+   "table": "output/stakes_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "STAGE": 2,
+    "METRIC": "D_RATE"
+   },
+   "column": "HI",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.00",
+   "sign": "+",
+   "before": "ut the first. Game # crews run",
+   "nth": 0,
+   "table": "output/officials_profile.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PART": "crew",
+    "GAME_NO": 1
+   },
+   "column": "MEAN",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.15",
+   "sign": "",
+   "before": "me NBA officials' Game #s have",
+   "nth": 0,
+   "table": "output/officials_within.csv",
+   "where": {
+    "LEAGUE": 0
+   },
+   "column": "MEAN",
+   "scale": 1,
+   "abs": true
+  },
+  {
+   "token": "63",
+   "sign": "",
+   "before": "than their later games, across",
+   "nth": 0,
+   "table": "output/officials_within.csv",
+   "where": {
+    "LEAGUE": 0
+   },
+   "column": "N",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.15",
+   "sign": "",
+   "before": "me officials' own Game #s have",
+   "nth": 0,
+   "table": "output/officials_within.csv",
+   "where": {
+    "LEAGUE": 0
+   },
+   "column": "MEAN",
+   "scale": 1,
+   "abs": true
   }
  ]
 }

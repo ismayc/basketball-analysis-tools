@@ -83,14 +83,17 @@
   {
    "card": "playbyplay study",
    "token": "0.2",
-   "table": "output/bootstrap_net_restricted.csv",
+   "table": "output/seasons_pooled.csv",
    "where": {},
    "column": "expr",
    "scale": 1,
    "abs": false,
    "expr": {
-    "table": "output/bootstrap_net_restricted.csv",
-    "where": {},
+    "table": "output/seasons_pooled.csv",
+    "where": {
+     "league": "nba",
+     "quantity": "net_restricted"
+    },
     "column": "estimate",
     "repo": "playbyplay-study"
    }
@@ -160,11 +163,6 @@
      }
     ]
    }
-  },
-  {
-   "card": "tracking study",
-   "token": "7.5",
-   "reason": "UNVERIFIED: de-duplicated frame total, stated in the tracking-study README and BRIEF; no committed output holds the total"
   },
   {
    "card": "shot quality study",
@@ -280,38 +278,6 @@
    "reason": "UNVERIFIED: 2,038,513 events, recomputed from local parquet files on November 3, 2026; no committed output holds the total"
   },
   {
-   "card": "mebounds",
-   "token": "18",
-   "repo": "mebounds",
-   "json": "output/story_data.json",
-   "key": [
-    "facts",
-    "recov_2026"
-   ],
-   "abs": false
-  },
-  {
-   "card": "mebounds",
-   "token": "23",
-   "repo": "mebounds",
-   "json": "output/story_data.json",
-   "key": [
-    "facts",
-    "recov_2025"
-   ],
-   "abs": false
-  },
-  {
-   "card": "mebounds",
-   "token": "3.6",
-   "reason": "UNVERIFIED: 3.62 in 2026, recomputed from local parquet files on November 3, 2026; the WNBA season rates are not in a committed output"
-  },
-  {
-   "card": "mebounds",
-   "token": "4.5",
-   "reason": "UNVERIFIED: 4.48 in 2025, recomputed from local parquet files on November 3, 2026; the WNBA season rates are not in a committed output"
-  },
-  {
    "card": "draft potential by team",
    "token": "27",
    "table": "output/pick_curve.csv",
@@ -347,7 +313,7 @@
   },
   {
    "card": "draft potential by team",
-   "token": "27",
+   "token": "25",
    "table": "output/summary_counts.csv",
    "where": {},
    "column": "expr",
@@ -356,7 +322,7 @@
    "expr": {
     "table": "output/summary_counts.csv",
     "where": {
-     "metric": "franchises_crossing_zero"
+     "metric": "franchises_crossing_zero_class_bootstrap"
     },
     "column": "value",
     "repo": "draft-potential-by-team"
@@ -376,11 +342,6 @@
     "column": "__rows__",
     "repo": "draft-potential-by-team"
    }
-  },
-  {
-   "card": "contract year study",
-   "token": "27",
-   "reason": "the analysis era, 2000 to 2026, fixed in the study design"
   },
   {
    "card": "contract year study",
@@ -448,11 +409,6 @@
    "card": "playoff series study",
    "token": "1",
    "reason": "names Game 1"
-  },
-  {
-   "card": "playoff series study",
-   "token": "7",
-   "reason": "names Game 7"
   },
   {
    "card": "elam ending study",
@@ -818,26 +774,210 @@
    "reason": "names the 2000-01 season"
   },
   {
+   "card": "playoff series study",
+   "token": "1",
+   "reason": "names Game 1"
+  },
+  {
+   "card": "lineup valuation study",
+   "token": "2023",
+   "reason": "names the 2023-24 season"
+  },
+  {
+   "card": "lineup valuation study",
+   "token": "24",
+   "reason": "names the 2023-24 season"
+  },
+  {
+   "card": "contract year study",
+   "token": "1999",
+   "reason": "names the first season of the analysis era, 1999-00, fixed in the study design"
+  },
+  {
+   "card": "contract year study",
+   "token": "00",
+   "reason": "names the 1999-00 season"
+  },
+  {
+   "card": "contract year study",
+   "token": "2025",
+   "reason": "names the last season of the analysis era, 2025-26"
+  },
+  {
+   "card": "contract year study",
+   "token": "26",
+   "reason": "names the 2025-26 season"
+  },
+  {
+   "card": "mebounds",
+   "token": "132",
+   "table": "output/reese_intervals.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "table": "output/reese_intervals.csv",
+    "where": {
+     "measure": "share_reb",
+     "season": "career"
+    },
+    "column": "num",
+    "repo": "mebounds"
+   }
+  },
+  {
+   "card": "mebounds",
+   "token": "11.9",
+   "table": "output/reese_intervals.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/reese_intervals.csv",
+    "where": {
+     "measure": "share_reb",
+     "season": "career"
+    },
+    "column": "estimate",
+    "repo": "mebounds"
+   }
+  },
+  {
+   "card": "mebounds",
+   "token": "95",
+   "reason": "the interval level (95%), a design choice"
+  },
+  {
+   "card": "mebounds",
+   "token": "9.9",
+   "table": "output/reese_intervals.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/reese_intervals.csv",
+    "where": {
+     "measure": "share_reb",
+     "season": "career"
+    },
+    "column": "lo",
+    "repo": "mebounds"
+   }
+  },
+  {
+   "card": "mebounds",
+   "token": "13.8",
+   "table": "output/reese_intervals.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/reese_intervals.csv",
+    "where": {
+     "measure": "share_reb",
+     "season": "career"
+    },
+    "column": "hi",
+    "repo": "mebounds"
+   }
+  },
+  {
+   "card": "jersey height study",
+   "token": "20",
+   "reason": "names the 2019-20 season"
+  },
+  {
+   "card": "jersey height study",
+   "token": "95",
+   "reason": "the interval level (95%), a design choice"
+  },
+  {
+   "card": "jersey height study",
+   "token": "42",
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/decomposition_bootstrap_python.csv",
+    "where": {
+     "quantity": "step_share"
+    },
+    "column": "ci_lo",
+    "repo": "jersey-height-study"
+   }
+  },
+  {
+   "card": "jersey height study",
+   "token": "169",
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/decomposition_bootstrap_python.csv",
+    "where": {
+     "quantity": "step_share"
+    },
+    "column": "ci_hi",
+    "repo": "jersey-height-study"
+   }
+  },
+  {
+   "card": "tracking study",
+   "token": "686,381",
+   "table": "output/frame_counts.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/frame_counts.csv",
+    "column": "frames",
+    "repo": "tracking-study",
+    "where": {}
+   }
+  },
+  {
+   "card": "tracking study",
+   "token": "95.9",
+   "table": "output/intervals.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "table": "output/intervals.csv",
+    "where": {
+     "quantity": "shot_agreement_held_out_game"
+    },
+    "column": "estimate",
+    "repo": "tracking-study"
+   }
+  },
+  {
    "card": "fouls study",
-   "token": "6.5",
+   "token": "9.8",
    "table": "output/ref_summary.csv",
    "where": {},
    "column": "expr",
    "scale": 100,
    "abs": false,
    "expr": {
-    "op": "sqrt",
-    "args": [
-     {
-      "table": "output/ref_summary.csv",
-      "where": {
-       "grain": "career",
-       "measure": "total"
-      },
-      "column": "tau2",
-      "repo": "fouls-study"
-     }
-    ]
+    "table": "output/ref_summary.csv",
+    "where": {
+     "grain": "career",
+     "measure": "total"
+    },
+    "column": "spread_sd",
+    "repo": "fouls-study"
    }
   }
  ]

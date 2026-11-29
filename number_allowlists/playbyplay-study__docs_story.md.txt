@@ -10,14 +10,11 @@
 40 @ per second, versus # in the #–  # a clock threshold, band, or window that defines the comparison, a setting
 31 @ oral fingerprint: the spike at  # a clock threshold, band, or window that defines the comparison, a setting
 33 @ l fingerprint: the spike at #–  # a clock threshold, band, or window that defines the comparison, a setting
-25 @ figure shows efficiency in the  # a clock threshold, band, or window that defines the comparison, a setting
-36 @ ure shows efficiency in the #–  # a clock threshold, band, or window that defines the comparison, a setting
 70% @ #%, and every team sits above  # a round floor under every team's rate (the lowest is Chicago's 73%), a bound not a cell
 100 @ ent numbers as text, putting "  # an example of text sorting ("100" before "2"), not a result
 2 @ as text, putting "#" before "  # an example of text sorting ("100" before "2"), not a result
 19 @ lass="label">Corrected October  # a date (the correction, October 19, 2026)
 40 @  team that has the ball at the  # a clock threshold, band, or window that defines the comparison, a setting
-32 @ o seasons. The bunching at the  # a clock threshold, band, or window that defines the comparison, a setting
 36 @ #× to #× the rate in the  # a clock threshold, band, or window that defines the comparison, a setting
 40 @ #× to #× the rate in the #–  # a clock threshold, band, or window that defines the comparison, a setting
 10 @ ess on schedule The WNBA plays  # quarter length in minutes, a rule fact
@@ -30,3 +27,31 @@
 40 @ eaches even the rate of the #–  # a clock threshold, band, or window that defines the comparison, a setting
 20 @ n restricted to first shots at  # a clock threshold, band, or window that defines the comparison, a setting
 45 @ estricted to first shots at #–  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ ints per window, first shot at  # a clock threshold, band, or window that defines the comparison, a setting
+45 @ window, first shot at #&ndash;  # a clock threshold, band, or window that defines the comparison, a setting
+20 @ st shot at #&ndash;# s against  # a clock threshold, band, or window that defines the comparison, a setting
+31 @ t #&ndash;# s against #&ndash;  # a clock threshold, band, or window that defines the comparison, a setting
+15 @ clock possessions, which reach  # the shot-clock edge of the full-clock arm (15 s left), a definition
+32 @ of the final minute came with  # a clock threshold, band, or window that defines the comparison, a setting
+40 @ roup took that first shot with  # a clock threshold, band, or window that defines the comparison, a setting
+36 @ ting the early group itself at  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ as the window tightens around  # a clock threshold, band, or window that defines the comparison, a setting
+28 @ worse shot. Efficiency in the  # a clock threshold, band, or window that defines the comparison, a setting
+35 @ rse shot. Efficiency in the #–  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ ot rising. The bunching at the  # a clock threshold, band, or window that defines the comparison, a setting
+40 @ lready holding the ball at the  # a clock threshold, band, or window that defines the comparison, a setting
+15 @ ose shot clock runs out before  # a clock threshold, band, or window that defines the comparison, a setting
+25 @ that gets the ball with about  # a clock threshold, band, or window that defines the comparison, a setting
+38 @ gets the ball with about # to  # a clock threshold, band, or window that defines the comparison, a setting
+5 @ n ## # of # of them ended with  # a clock threshold, band, or window that defines the comparison, a setting
+25 @ of possessions that start with  # a clock threshold, band, or window that defines the comparison, a setting
+38 @ ssessions that start with # to  # a clock threshold, band, or window that defines the comparison, a setting
+5 @ to # seconds left and end with  # a clock threshold, band, or window that defines the comparison, a setting
+20 @ s that shot early (ending with  # a clock threshold, band, or window that defines the comparison, a setting
+25 @ mmon: after a made basket with  # a clock threshold, band, or window that defines the comparison, a setting
+27 @ after a made basket with # to  # a clock threshold, band, or window that defines the comparison, a setting
+40 @ the team with the ball at the  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ net-points gap (first shot at  # a clock threshold, band, or window that defines the comparison, a setting
+45 @ t-points gap (first shot at #–  # a clock threshold, band, or window that defines the comparison, a setting
+20 @ st shot at #–# seconds against  # a clock threshold, band, or window that defines the comparison, a setting
+31 @ shot at #–# seconds against #–  # a clock threshold, band, or window that defines the comparison, a setting

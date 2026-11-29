@@ -1,11 +1,27 @@
 {
  "bindings": [
   {
-   "token": "7.5",
+   "token": "686,381",
    "sign": "",
    "before": "with the raw ## SportVU feed (",
    "nth": 0,
-   "table": "output/player_workload.csv",
+   "table": "output/frame_counts.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/frame_counts.csv",
+    "column": "frames"
+   }
+  },
+  {
+   "token": "7.5",
+   "sign": "",
+   "before": "cated frames across ten games,",
+   "nth": 0,
+   "table": "output/frame_counts.csv",
    "where": {},
    "column": "expr",
    "scale": 1,
@@ -14,15 +30,9 @@
     "op": "/",
     "args": [
      {
-      "op": "*",
-      "args": [
-       {
-        "agg": "sum",
-        "table": "output/player_workload.csv",
-        "column": "frames"
-       },
-       1.1
-      ]
+      "agg": "sum",
+      "table": "output/frame_counts.csv",
+      "column": "position_rows"
      },
      1000000.0
     ]
@@ -31,7 +41,7 @@
   {
    "token": "4",
    "sign": "",
-   "before": " lag</div> <div class=\"value\">",
+   "before": "fset</div> <div class=\"value\">",
    "nth": 0,
    "table": "output/lead_pooled.csv",
    "where": {
@@ -84,46 +94,17 @@
    }
   },
   {
-   "token": "97.6%",
+   "token": "97%",
    "sign": "",
    "before": "> <div class=\"value\">#% &rarr;",
    "nth": 0,
-   "table": "output/possession_validation.csv",
-   "where": {},
-   "column": "expr",
+   "table": "output/lead_bands.csv",
+   "where": {
+    "game": "01.01.2016.PHI.at.LAL"
+   },
+   "column": "best_rate",
    "scale": 100,
-   "abs": false,
-   "expr": {
-    "op": "/",
-    "args": [
-     {
-      "agg": "sum",
-      "table": "output/possession_validation.csv",
-      "column": "fga_agree"
-     },
-     {
-      "agg": "sum",
-      "table": "output/possession_validation.csv",
-      "column": "fga_checked"
-     }
-    ]
-   }
-  },
-  {
-   "token": "1,621",
-   "sign": "",
-   "before": " versus the calibrated join on",
-   "nth": 0,
-   "table": "output/possession_validation.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 1,
-   "abs": false,
-   "expr": {
-    "agg": "sum",
-    "table": "output/possession_validation.csv",
-    "column": "fga_checked"
-   }
+   "abs": false
   },
   {
    "token": "42%",
@@ -152,11 +133,11 @@
    "abs": false
   },
   {
-   "token": "7.5",
+   "token": "686",
    "sign": "",
    "before": "mple</div> <div class=\"value\">",
    "nth": 0,
-   "table": "output/player_workload.csv",
+   "table": "output/frame_counts.csv",
    "where": {},
    "column": "expr",
    "scale": 1,
@@ -165,15 +146,31 @@
     "op": "/",
     "args": [
      {
-      "op": "*",
-      "args": [
-       {
-        "agg": "sum",
-        "table": "output/player_workload.csv",
-        "column": "frames"
-       },
-       1.1
-      ]
+      "agg": "sum",
+      "table": "output/frame_counts.csv",
+      "column": "frames"
+     },
+     1000.0
+    ]
+   }
+  },
+  {
+   "token": "7.5",
+   "sign": "",
+   "before": "cross ten games, # per second:",
+   "nth": 0,
+   "table": "output/frame_counts.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "/",
+    "args": [
+     {
+      "agg": "sum",
+      "table": "output/frame_counts.csv",
+      "column": "position_rows"
      },
      1000000.0
     ]
@@ -246,7 +243,7 @@
   {
    "token": "97.6%",
    "sign": "",
-   "before": "s as a held-out check, reaches",
+   "before": "ffset on its own shots reaches",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -272,7 +269,7 @@
   {
    "token": "1,621",
    "sign": "",
-   "before": " held-out check, reaches #% on",
+   "before": "on its own shots reaches #% on",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -286,9 +283,38 @@
    }
   },
   {
+   "token": "95.9%",
+   "sign": "",
+   "before": "other nine games instead gives",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "shot_agreement_held_out_game"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "232",
+   "sign": "",
+   "before": "ames instead gives #%, and the",
+   "nth": 0,
+   "table": "output/possession_validation.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/possession_validation.csv",
+    "column": "to_checked"
+   }
+  },
+  {
    "token": "94.0%",
    "sign": "",
-   "before": "eaches #% on # shot events and",
+   "before": "h never chose an offset, agree",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -312,25 +338,61 @@
    }
   },
   {
-   "token": "232",
+   "token": "91.0%",
    "sign": "",
-   "before": "on # shot events and #% on the",
+   "before": "f of the court it is in scores",
    "nth": 0,
-   "table": "output/possession_validation.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 1,
-   "abs": false,
-   "expr": {
-    "agg": "sum",
-    "table": "output/possession_validation.csv",
-    "column": "to_checked"
-   }
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "baseline_shot_agreement"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "81.5%",
+   "sign": "",
+   "before": "t is in scores #% on shots and",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "baseline_turnover_agreement"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "6.6",
+   "sign": "",
+   "before": " nearest-player heuristic adds",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "heuristic_minus_baseline_shots"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "12.5",
+   "sign": "",
+   "before": "tic adds # points on shots and",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "heuristic_minus_baseline_turnovers"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
   },
   {
    "token": "2.5",
    "sign": "",
-   "before": "overs. Those per-game offsets,",
+   "before": "ested. Those per-game offsets,",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -378,7 +440,7 @@
   {
    "token": "50.0%",
    "sign": "",
-   "before": "ing quartiles is nearly flat (",
+   "before": " floor-spacing quartiles reads",
    "nth": 0,
    "table": "output/spacing_efg_quartiles.csv",
    "where": {
@@ -391,7 +453,7 @@
   {
    "token": "45.0%",
    "sign": "",
-   "before": " quartiles is nearly flat (#%,",
+   "before": "or-spacing quartiles reads #%,",
    "nth": 0,
    "table": "output/spacing_efg_quartiles.csv",
    "where": {
@@ -404,7 +466,7 @@
   {
    "token": "45.7%",
    "sign": "",
-   "before": "rtiles is nearly flat (#%, #%,",
+   "before": "pacing quartiles reads #%, #%,",
    "nth": 0,
    "table": "output/spacing_efg_quartiles.csv",
    "where": {
@@ -417,13 +479,52 @@
   {
    "token": "47.2%",
    "sign": "",
-   "before": "es is nearly flat (#%, #%, #%,",
+   "before": "uartiles reads #%, #%, #%, and",
    "nth": 0,
    "table": "output/spacing_efg_quartiles.csv",
    "where": {
     "quartile": "Q4 (widest)"
    },
    "column": "efg",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "2.8",
+   "sign": "-",
+   "before": " quarter minus the tightest is",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "efg_widest_minus_tightest"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "9.2",
+   "sign": "-",
+   "before": " points, with a #% interval of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "efg_widest_minus_tightest"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "5.0",
+   "sign": "+",
+   "before": "ts, with a #% interval of # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "efg_widest_minus_tightest"
+   },
+   "column": "hi",
    "scale": 100,
    "abs": false
   },
@@ -450,6 +551,45 @@
     "quartile": "Q4 (widest)"
    },
    "column": "share_3pt",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "6.3",
+   "sign": "+",
+   "before": "s steadily (#% to #%, a gap of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "share3_widest_minus_tightest"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.1",
+   "sign": "+",
+   "before": "f # points with an interval of",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "share3_widest_minus_tightest"
+   },
+   "column": "lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "12.2",
+   "sign": "+",
+   "before": "oints with an interval of # to",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "share3_widest_minus_tightest"
+   },
+   "column": "hi",
    "scale": 100,
    "abs": false
   },
