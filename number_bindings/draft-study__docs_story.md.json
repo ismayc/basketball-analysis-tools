@@ -1,75 +1,6 @@
 {
  "bindings": [
   {
-   "token": "0.000",
-   "sign": "",
-   "before": " add</div> <div class=\"value\">",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_plus_college"
-   },
-   "column": "test_auc",
-   "scale": 1,
-   "abs": true,
-   "minus": {
-    "where": {
-     "model": "pick_only"
-    },
-    "column": "test_auc"
-   }
-  },
-  {
-   "token": "0.829",
-   "sign": "",
-   "before": "lone</div> <div class=\"value\">",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_only"
-   },
-   "column": "test_auc",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.844",
-   "sign": "",
-   "before": "tery</div> <div class=\"value\">",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_only"
-   },
-   "column": "train_auc",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.862",
-   "sign": "",
-   "before": "v> <div class=\"value\"># &rarr;",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_plus_college"
-   },
-   "column": "train_auc",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "569",
-   "sign": "",
-   "before": "mple</div> <div class=\"value\">",
-   "nth": 0,
-   "table": "output/model_frame.csv",
-   "where": {},
-   "column": "__rows__",
-   "scale": 1,
-   "abs": false
-  },
-  {
    "token": "569",
    "sign": "",
    "before": "worthy rather than flattering.",
@@ -94,25 +25,6 @@
    "abs": false
   },
   {
-   "token": "0.000",
-   "sign": "",
-   "before": "iv> ## The college numbers add",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_plus_college"
-   },
-   "column": "test_auc",
-   "scale": 1,
-   "abs": true,
-   "minus": {
-    "where": {
-     "model": "pick_only"
-    },
-    "column": "test_auc"
-   }
-  },
-  {
    "token": "0.829",
    "sign": "",
    "before": " predicts rotation outcomes at",
@@ -122,64 +34,6 @@
     "model": "pick_only"
    },
    "column": "test_auc",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.829",
-   "sign": "",
-   "before": "rks) and the test AUC moves to",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_plus_college"
-   },
-   "column": "test_auc",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.000",
-   "sign": "",
-   "before": "to # **The college numbers add",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_plus_college"
-   },
-   "column": "test_auc",
-   "scale": 1,
-   "abs": true,
-   "minus": {
-    "where": {
-     "model": "pick_only"
-    },
-    "column": "test_auc"
-   }
-  },
-  {
-   "token": "0.844",
-   "sign": "",
-   "before": " add #** In-sample they help (",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_only"
-   },
-   "column": "train_auc",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.862",
-   "sign": "",
-   "before": "d #** In-sample they help (# →",
-   "nth": 0,
-   "table": "output/metrics.csv",
-   "where": {
-    "model": "pick_plus_college"
-   },
-   "column": "train_auc",
    "scale": 1,
    "abs": false
   },

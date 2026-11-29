@@ -11,7 +11,6 @@
 200  # possession filter for the NET_RATING correlation check and the regression, a setting
 100  # "per 100 possessions" in table headers, a unit label
 1.0  # a perfect correlation as the reference point, a label
-82  # games in a season, a schedule fact
 19 @ **Correction, October  # a date (the stint correction, October 19, 2026)
 19 @ of the same lineups (October  # a date (the pbpstats check, October 19, 2026)
 19 @ One more gate, added October  # a date (the pbpstats check, October 19, 2026)

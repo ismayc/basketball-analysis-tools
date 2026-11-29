@@ -3,4 +3,3 @@
 1e-10  # a reconciliation or convergence tolerance, a setting not a result
 1  # spline knot positions (1-26 ft), a setting
 100  # the per-100 unit in "/100", a label
-300  # qualifying threshold (300+ FGA), a setting

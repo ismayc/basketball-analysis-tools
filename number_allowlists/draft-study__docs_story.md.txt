@@ -1,6 +1,4 @@
-1e-13  # observed R-vs-Python reconciliation magnitude; verified live by 03_reconcile's gate, not stored as a CSV cell
 2,000  # the rotation outcome's minutes threshold (2,000+ NBA minutes within three seasons), a setting
 3 @ difference between pick  # an illustrative pick number in an argument about the curve, not a result
 12 @ between pick # and pick  # an illustrative pick number in an argument about the curve, not a result
-27 @ trading up at pick  # an illustrative pick number in an argument about the curve, not a result
 19 @ **Corrected October  # a date (the draft join correction, October 19, 2026)
