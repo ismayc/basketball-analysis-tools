@@ -24,6 +24,8 @@ done
 
 echo "=================== nba-scouting-onepagers"
 $PY ../nba-scouting-onepagers/build_onepager.py --check | tail -1
+# Unit tests: no gate ran them, so a missing fixture hid two stale tests.
+$PY -m pytest -q ../nba-scouting-onepagers/tests/python | tail -1
 echo
 
 echo "=================== basketball-analysis-tools"
