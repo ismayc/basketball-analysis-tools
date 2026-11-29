@@ -115,7 +115,7 @@
    "abs": false
   },
   {
-   "token": "2.2",
+   "token": "2.1",
    "sign": "+",
    "before": "imates home-court advantage at",
    "nth": 0,
@@ -128,7 +128,7 @@
    "abs": false
   },
   {
-   "token": "1.8",
+   "token": "1.7",
    "sign": "+",
    "before": "ourt advantage at #/# (##) and",
    "nth": 0,
@@ -154,7 +154,7 @@
    "abs": false
   },
   {
-   "token": "0.96",
+   "token": "0.97",
    "sign": "",
    "before": "tch both.) Spearman # (##) and",
    "nth": 0,

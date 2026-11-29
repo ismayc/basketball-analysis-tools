@@ -48,7 +48,7 @@
    "abs": false
   },
   {
-   "token": "2.2",
+   "token": "2.1",
    "sign": "+",
    "before": "tage</div> <div class=\"value\">",
    "nth": 0,
@@ -127,7 +127,7 @@
    }
   },
   {
-   "token": "2.2",
+   "token": "2.1",
    "sign": "+",
    "before": "unpenalized intercept lands at",
    "nth": 0,
@@ -231,7 +231,7 @@
    "abs": false
   },
   {
-   "token": "0.96",
+   "token": "0.97",
    "sign": "",
    "before": " models on the same ## games (",
    "nth": 0,
@@ -255,7 +255,7 @@
    "abs": false
   },
   {
-   "token": "1.8",
+   "token": "1.7",
    "sign": "+",
    "before": " ## stint model, not assumed (",
    "nth": 0,

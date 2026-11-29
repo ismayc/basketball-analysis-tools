@@ -20,3 +20,4 @@
 19 @ pre-specified (decided October  # a date (the POSS decision, October 19, 2026)
 10 @ **Opponent-adjusted top  # a table label ("top 10"), a literal in 04_findings.py
 10 @ the order inside the top  # a label ("the top 10"), a literal in 04_findings.py
+29 @ **Correction, November  # a date (the possession correction, November 29, 2026)
