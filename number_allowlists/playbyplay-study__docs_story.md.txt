@@ -48,8 +48,6 @@
 38 @ ssessions that start with # to  # a clock threshold, band, or window that defines the comparison, a setting
 5 @ to # seconds left and end with  # a clock threshold, band, or window that defines the comparison, a setting
 20 @ s that shot early (ending with  # a clock threshold, band, or window that defines the comparison, a setting
-25 @ mmon: after a made basket with  # a clock threshold, band, or window that defines the comparison, a setting
-27 @ after a made basket with # to  # a clock threshold, band, or window that defines the comparison, a setting
 40 @ the team with the ball at the  # a clock threshold, band, or window that defines the comparison, a setting
 32 @ net-points gap (first shot at  # a clock threshold, band, or window that defines the comparison, a setting
 45 @ t-points gap (first shot at #–  # a clock threshold, band, or window that defines the comparison, a setting

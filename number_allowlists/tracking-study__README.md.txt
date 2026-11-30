@@ -1,5 +1,4 @@
-3.07×  # UNVERIFIED: the duplication factor 02_parse_moments.py prints; no committed output keeps it
-3×  # UNVERIFIED: the duplication factor (3.07x) rounded; 02_parse_moments.py prints it, no committed output keeps it
+3.07×  # UNVERIFIED: the duplication factor 02_parse_moments.py printed when the raw JSON was parsed; the raw files are not on disk or committed and no output keeps it, and the prose says it is not reproducible from committed files
 25  # SportVU frame rate (25 Hz), the 25 ft/s glitch filter, and the subsample check, properties of the source or settings
 11  # tracked entities per frame (ten players and the ball), a property of the source
 29  # Hawk-Eye pose point count, an outside fact about a vendor feed

@@ -27,7 +27,7 @@
   {
    "token": "4.2",
    "sign": "",
-   "before": "an average moving speed around",
+   "before": "**, at an average speed around",
    "nth": 0,
    "table": "output/validation_vs_official.csv",
    "where": {
@@ -62,6 +62,54 @@
       }
      },
      -4
+    ]
+   }
+  },
+  {
+   "token": "76%",
+   "sign": "",
+   "before": "the glitch filter (it does for",
+   "nth": 0,
+   "table": "output/player_workload.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "op": "/",
+    "args": [
+     {
+      "agg": "sum",
+      "table": "output/player_workload.csv",
+      "column": "in_workload",
+      "where": {
+       "in_workload": "true"
+      },
+      "range": {
+       "live_minutes": [
+        20,
+        1000000000.0
+       ],
+       "max_speed": [
+        24.5,
+        1000000000.0
+       ]
+      }
+     },
+     {
+      "agg": "sum",
+      "table": "output/player_workload.csv",
+      "column": "in_workload",
+      "where": {
+       "in_workload": "true"
+      },
+      "range": {
+       "live_minutes": [
+        20,
+        1000000000.0
+       ]
+      }
+     }
     ]
    }
   },
@@ -118,7 +166,7 @@
   {
    "token": "10",
    "sign": "",
-   "before": "ot mix toward threes; in these",
+   "before": "re more often threes; in these",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},
@@ -171,7 +219,7 @@
   {
    "token": "67%",
    "sign": "",
-   "before": "seconds**; naive joining gives",
+   "before": " before the logged clock gives",
    "nth": 0,
    "table": "output/lead_pooled.csv",
    "where": {
@@ -301,7 +349,7 @@
   {
    "token": "42",
    "sign": "",
-   "before": "purious spacing→eFG gradient (",
+   "before": " strong spacing→eFG gradient (",
    "nth": 0,
    "table": "output/spacing_efg_quartiles_naive.csv",
    "where": {
@@ -314,7 +362,7 @@
   {
    "token": "53%",
    "sign": "",
-   "before": "rious spacing→eFG gradient (#→",
+   "before": "trong spacing→eFG gradient (#→",
    "nth": 0,
    "table": "output/spacing_efg_quartiles_naive.csv",
    "where": {

@@ -142,6 +142,20 @@
    }
   },
   {
+   "token": "0.22",
+   "sign": "+",
+   "before": "mple</div> <div class=\"value\">",
+   "nth": 0,
+   "table": "output/seasons_pooled.csv",
+   "where": {
+    "league": "nba",
+    "quantity": "net_restricted"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "15%",
    "sign": "",
    "before": " # #</div> <div class=\"value\">",
@@ -361,366 +375,6 @@
    }
   },
   {
-   "token": "0.94",
-   "sign": "+",
-   "before": "up where it should, as roughly",
-   "nth": 0,
-   "table": "output/two_for_one_summary.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 1,
-   "abs": false,
-   "expr": {
-    "op": "-",
-    "args": [
-     {
-      "table": "output/two_for_one_summary.csv",
-      "where": {
-       "two_for_one": "true"
-      },
-      "column": "mean_fga"
-     },
-     {
-      "table": "output/two_for_one_summary.csv",
-      "where": {
-       "two_for_one": "false"
-      },
-      "column": "mean_fga"
-     }
-    ]
-   }
-  },
-  {
-   "token": "85%",
-   "sign": "",
-   "before": "ut modest: Sacramento leads at",
-   "nth": 0,
-   "table": "output/team_2for1.csv",
-   "where": {
-    "teamTricode": "SAC"
-   },
-   "column": "rate",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "73%",
-   "sign": "",
-   "before": "ute windows, Chicago trails at",
-   "nth": 0,
-   "table": "output/team_2for1.csv",
-   "where": {
-    "teamTricode": "CHI"
-   },
-   "column": "rate",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "85%",
-   "sign": "",
-   "before": ": the spread from Sacramento (",
-   "nth": 0,
-   "table": "output/team_2for1.csv",
-   "where": {
-    "teamTricode": "SAC"
-   },
-   "column": "rate",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "73%",
-   "sign": "",
-   "before": "m Sacramento (#%) to Chicago (",
-   "nth": 0,
-   "table": "output/team_2for1.csv",
-   "where": {
-    "teamTricode": "CHI"
-   },
-   "column": "rate",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "12",
-   "sign": "",
-   "before": " (#%) to Chicago (#%) is about",
-   "nth": 0,
-   "table": "output/two_for_one_summary.csv",
-   "where": {},
-   "column": "mean_points",
-   "scale": 100,
-   "abs": false,
-   "expr": {
-    "op": "-",
-    "args": [
-     {
-      "table": "output/team_2for1.csv",
-      "where": {
-       "teamTricode": "SAC"
-      },
-      "column": "rate"
-     },
-     {
-      "table": "output/team_2for1.csv",
-      "where": {
-       "teamTricode": "CHI"
-      },
-      "column": "rate"
-     }
-    ]
-   }
-  },
-  {
-   "token": "78.4%",
-   "sign": "",
-   "before": "not at all. The #-for# rate is",
-   "nth": 0,
-   "table": "output/quarter_2for1.csv",
-   "where": {
-    "period": 1
-   },
-   "column": "rate",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "78.0%",
-   "sign": "",
-   "before": "te is #% in the first quarter,",
-   "nth": 0,
-   "table": "output/quarter_2for1.csv",
-   "where": {
-    "period": 2
-   },
-   "column": "rate",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "76.8%",
-   "sign": "",
-   "before": "quarter, #% in the second, and",
-   "nth": 0,
-   "table": "output/quarter_2for1.csv",
-   "where": {
-    "period": 3
-   },
-   "column": "rate",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "84.5%",
-   "sign": "",
-   "before": " share that goes quick sits at",
-   "nth": 0,
-   "table": "output/seasons_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "2023-24"
-   },
-   "column": "quick_share",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "82.4%",
-   "sign": "",
-   "before": "re that goes quick sits at #%,",
-   "nth": 0,
-   "table": "output/seasons_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "2024-25"
-   },
-   "column": "quick_share",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "1.37×",
-   "sign": "",
-   "before": " threshold also softened, from",
-   "nth": 0,
-   "table": "output/seasons_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "2023-24"
-   },
-   "column": "spike_ratio",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "1.19×",
-   "sign": "",
-   "before": "hold also softened, from #× to",
-   "nth": 0,
-   "table": "output/seasons_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "2025-26"
-   },
-   "column": "spike_ratio",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "4,508",
-   "sign": "",
-   "before": " those possessions. In ## # of",
-   "nth": 0,
-   "table": "output/hold_decision_counts.csv",
-   "where": {
-    "league": "nba",
-    "season": "2023-24"
-   },
-   "column": "possessions",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "794",
-   "sign": "",
-   "before": "sket with # to # seconds left,",
-   "nth": 0,
-   "table": "output/hold_decision_cells.csv",
-   "where": {
-    "season": "pooled",
-    "league": "nba",
-    "band": "25-27",
-    "start_type": "dead"
-   },
-   "column": "n_hold",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "76%",
-   "sign": "",
-   "before": " the ball at the mark go quick",
-   "nth": 0,
-   "table": "output/two_for_one_summary.csv",
-   "where": {},
-   "column": "mean_points",
-   "scale": 100,
-   "abs": false,
-   "expr": {
-    "agg": "min",
-    "table": "output/seasons_summary.csv",
-    "column": "quick_share",
-    "where": {
-     "league": "wnba"
-    }
-   }
-  },
-  {
-   "token": "78%",
-   "sign": "",
-   "before": "all at the mark go quick #% to",
-   "nth": 0,
-   "table": "output/two_for_one_summary.csv",
-   "where": {},
-   "column": "mean_points",
-   "scale": 100,
-   "abs": false,
-   "expr": {
-    "agg": "max",
-    "table": "output/seasons_summary.csv",
-    "column": "quick_share",
-    "where": {
-     "league": "wnba"
-    }
-   }
-  },
-  {
-   "token": "1.18",
-   "sign": "+",
-   "before": "oints pooled over ## (#% CI [#",
-   "nth": 0,
-   "table": "output/seasons_pooled.csv",
-   "where": {
-    "league": "wnba",
-    "quantity": "decision_quick_minus_full_clock"
-   },
-   "column": "ci_hi",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "15%",
-   "sign": "",
-   "before": "or shrank the window points of",
-   "nth": 0,
-   "table": "output/two_for_one_summary.csv",
-   "where": {},
-   "column": "mean_points",
-   "scale": 100,
-   "abs": false,
-   "expr": {
-    "op": "/",
-    "args": [
-     {
-      "table": "output/correction_2026-10-19.csv",
-      "where": {
-       "quantity": "team_periods_points_changed"
-      },
-      "column": "corrected"
-     },
-     {
-      "table": "output/correction_2026-10-19.csv",
-      "where": {
-       "quantity": "team_periods"
-      },
-      "column": "corrected"
-     }
-    ]
-   }
-  },
-  {
-   "token": "100.0%",
-   "sign": "",
-   "before": "ees with the corrected ones on",
-   "nth": 0,
-   "table": "output/source_check.csv",
-   "where": {
-    "league": "nba",
-    "season": "2023-24"
-   },
-   "column": "agree_share",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "28",
-   "sign": "",
-   "before": "rrive out of order. It changed",
-   "nth": 0,
-   "table": "output/correction_2026-10-19.csv",
-   "where": {
-    "quantity": "second_pass_points_changed"
-   },
-   "column": "corrected",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.22",
-   "sign": "+",
-   "before": "mple</div> <div class=\"value\">",
-   "nth": 0,
-   "table": "output/seasons_pooled.csv",
-   "where": {
-    "league": "nba",
-    "quantity": "net_restricted"
-   },
-   "column": "estimate",
-   "scale": 1,
-   "abs": false
-  },
-  {
    "token": "0.78",
    "sign": "+",
    "before": " # or more seconds left scored",
@@ -752,6 +406,36 @@
    "column": "ci_hi",
    "scale": 1,
    "abs": false
+  },
+  {
+   "token": "0.94",
+   "sign": "+",
+   "before": "up where it should, as roughly",
+   "nth": 0,
+   "table": "output/two_for_one_summary.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "-",
+    "args": [
+     {
+      "table": "output/two_for_one_summary.csv",
+      "where": {
+       "two_for_one": "true"
+      },
+      "column": "mean_fga"
+     },
+     {
+      "table": "output/two_for_one_summary.csv",
+      "where": {
+       "two_for_one": "false"
+      },
+      "column": "mean_fga"
+     }
+    ]
+   }
   },
   {
    "token": "76%",
@@ -1057,6 +741,181 @@
    }
   },
   {
+   "token": "85%",
+   "sign": "",
+   "before": "team does. Sacramento leads at",
+   "nth": 0,
+   "table": "output/team_2for1.csv",
+   "where": {
+    "teamTricode": "SAC"
+   },
+   "column": "rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "73%",
+   "sign": "",
+   "before": "ute windows, Chicago trails at",
+   "nth": 0,
+   "table": "output/team_2for1.csv",
+   "where": {
+    "teamTricode": "CHI"
+   },
+   "column": "rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "30",
+   "sign": "",
+   "before": "sits above #%. A test that all",
+   "nth": 0,
+   "table": "output/team_rate_test.csv",
+   "where": {
+    "group": "nba 2023-24"
+   },
+   "column": "teams",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.096",
+   "sign": "",
+   "before": "one rate cannot reject it (p =",
+   "nth": 0,
+   "table": "output/team_rate_test.csv",
+   "where": {
+    "group": "nba 2023-24"
+   },
+   "column": "p_value",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "85%",
+   "sign": "",
+   "before": ". The spread from Sacramento (",
+   "nth": 0,
+   "table": "output/team_2for1.csv",
+   "where": {
+    "teamTricode": "SAC"
+   },
+   "column": "rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "73%",
+   "sign": "",
+   "before": "m Sacramento (#%) to Chicago (",
+   "nth": 0,
+   "table": "output/team_2for1.csv",
+   "where": {
+    "teamTricode": "CHI"
+   },
+   "column": "rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "12",
+   "sign": "",
+   "before": " (#%) to Chicago (#%) is about",
+   "nth": 0,
+   "table": "output/two_for_one_summary.csv",
+   "where": {},
+   "column": "mean_points",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "op": "-",
+    "args": [
+     {
+      "table": "output/team_2for1.csv",
+      "where": {
+       "teamTricode": "SAC"
+      },
+      "column": "rate"
+     },
+     {
+      "table": "output/team_2for1.csv",
+      "where": {
+       "teamTricode": "CHI"
+      },
+      "column": "rate"
+     }
+    ]
+   }
+  },
+  {
+   "token": "78.4%",
+   "sign": "",
+   "before": "not at all. The #-for# rate is",
+   "nth": 0,
+   "table": "output/quarter_2for1.csv",
+   "where": {
+    "period": 1
+   },
+   "column": "rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "78.0%",
+   "sign": "",
+   "before": "te is #% in the first quarter,",
+   "nth": 0,
+   "table": "output/quarter_2for1.csv",
+   "where": {
+    "period": 2
+   },
+   "column": "rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "76.8%",
+   "sign": "",
+   "before": "quarter, #% in the second, and",
+   "nth": 0,
+   "table": "output/quarter_2for1.csv",
+   "where": {
+    "period": 3
+   },
+   "column": "rate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "84.5%",
+   "sign": "",
+   "before": " share that goes quick sits at",
+   "nth": 0,
+   "table": "output/seasons_summary.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24"
+   },
+   "column": "quick_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "82.4%",
+   "sign": "",
+   "before": "re that goes quick sits at #%,",
+   "nth": 0,
+   "table": "output/seasons_summary.csv",
+   "where": {
+    "league": "nba",
+    "season": "2024-25"
+   },
+   "column": "quick_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
    "token": "83.0%",
    "sign": "",
    "before": "goes quick sits at #%, #%, and",
@@ -1071,6 +930,34 @@
    "abs": false
   },
   {
+   "token": "1.37×",
+   "sign": "",
+   "before": "e #-second threshold went from",
+   "nth": 0,
+   "table": "output/seasons_summary.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24"
+   },
+   "column": "spike_ratio",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.19×",
+   "sign": "",
+   "before": "cond threshold went from #× to",
+   "nth": 0,
+   "table": "output/seasons_summary.csv",
+   "where": {
+    "league": "nba",
+    "season": "2025-26"
+   },
+   "column": "spike_ratio",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "736",
    "sign": "",
    "before": "actly those possessions. In ##",
@@ -1081,6 +968,20 @@
     "season": "2023-24"
    },
    "column": "hold",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "4,508",
+   "sign": "",
+   "before": " those possessions. In ## # of",
+   "nth": 0,
+   "table": "output/hold_decision_counts.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24"
+   },
+   "column": "possessions",
    "scale": 1,
    "abs": false
   },
@@ -1229,9 +1130,25 @@
    "abs": false
   },
   {
+   "token": "794",
+   "sign": "",
+   "before": "e throw, or another stoppage),",
+   "nth": 0,
+   "table": "output/hold_decision_cells.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "band": "25-27",
+    "start_type": "dead"
+   },
+   "column": "n_hold",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "27",
    "sign": "",
-   "before": "t, # possessions held and only",
+   "before": "her stoppage), # held and only",
    "nth": 0,
    "table": "output/hold_decision_cells.csv",
    "where": {
@@ -1243,6 +1160,156 @@
    "column": "n_early",
    "scale": 1,
    "abs": false
+  },
+  {
+   "token": "5",
+   "sign": "",
+   "before": "# held and only # shot early (",
+   "nth": 0,
+   "table": "output/hold_decision_cells.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24",
+    "band": "25-27",
+    "start_type": "dead"
+   },
+   "column": "n_early",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "10",
+   "sign": "",
+   "before": " held and only # shot early (#",
+   "nth": 0,
+   "table": "output/hold_decision_cells.csv",
+   "where": {
+    "league": "nba",
+    "season": "2024-25",
+    "band": "25-27",
+    "start_type": "dead"
+   },
+   "column": "n_early",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "12",
+   "sign": "",
+   "before": "and only # shot early (# # and",
+   "nth": 0,
+   "table": "output/hold_decision_cells.csv",
+   "where": {
+    "league": "nba",
+    "season": "2025-26",
+    "band": "25-27",
+    "start_type": "dead"
+   },
+   "column": "n_early",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.22",
+   "sign": "+",
+   "before": ", the pooled NBA difference is",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.07",
+   "sign": "+",
+   "before": "e pooled NBA difference is # [",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.37",
+   "sign": "+",
+   "before": " pooled NBA difference is # [#",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "5",
+   "sign": "",
+   "before": "y, leaves it out, because only",
+   "nth": 0,
+   "table": "output/hold_decision_cells.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24",
+    "band": "25-27",
+    "start_type": "dead"
+   },
+   "column": "n_early",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "76%",
+   "sign": "",
+   "before": " the ball at the mark go quick",
+   "nth": 0,
+   "table": "output/two_for_one_summary.csv",
+   "where": {},
+   "column": "mean_points",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "agg": "min",
+    "table": "output/seasons_summary.csv",
+    "column": "quick_share",
+    "where": {
+     "league": "wnba"
+    }
+   }
+  },
+  {
+   "token": "78%",
+   "sign": "",
+   "before": "all at the mark go quick #% to",
+   "nth": 0,
+   "table": "output/two_for_one_summary.csv",
+   "where": {},
+   "column": "mean_points",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "agg": "max",
+    "table": "output/seasons_summary.csv",
+    "column": "quick_share",
+    "where": {
+     "league": "wnba"
+    }
+   }
   },
   {
    "token": "0.71",
@@ -1269,6 +1336,20 @@
     "quantity": "decision_quick_minus_full_clock"
    },
    "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.18",
+   "sign": "+",
+   "before": "oints pooled over ## (#% CI [#",
+   "nth": 0,
+   "table": "output/seasons_pooled.csv",
+   "where": {
+    "league": "wnba",
+    "quantity": "decision_quick_minus_full_clock"
+   },
+   "column": "ci_hi",
    "scale": 1,
    "abs": false
   },
@@ -1311,6 +1392,63 @@
     "quantity": "net_restricted"
    },
    "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "15%",
+   "sign": "",
+   "before": "or shrank the window points of",
+   "nth": 0,
+   "table": "output/two_for_one_summary.csv",
+   "where": {},
+   "column": "mean_points",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "op": "/",
+    "args": [
+     {
+      "table": "output/correction_2026-10-19.csv",
+      "where": {
+       "quantity": "team_periods_points_changed"
+      },
+      "column": "corrected"
+     },
+     {
+      "table": "output/correction_2026-10-19.csv",
+      "where": {
+       "quantity": "team_periods"
+      },
+      "column": "corrected"
+     }
+    ]
+   }
+  },
+  {
+   "token": "100.0%",
+   "sign": "",
+   "before": "ees with the corrected ones on",
+   "nth": 0,
+   "table": "output/source_check.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24"
+   },
+   "column": "agree_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "28",
+   "sign": "",
+   "before": "rrive out of order. It changed",
+   "nth": 0,
+   "table": "output/correction_2026-10-19.csv",
+   "where": {
+    "quantity": "second_pass_points_changed"
+   },
+   "column": "corrected",
    "scale": 1,
    "abs": false
   }

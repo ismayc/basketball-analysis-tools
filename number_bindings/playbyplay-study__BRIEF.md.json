@@ -1,6 +1,20 @@
 {
  "bindings": [
   {
+   "token": "0.2",
+   "sign": "+",
+   "before": "ns, is an association of about",
+   "nth": 0,
+   "table": "output/seasons_pooled.csv",
+   "where": {
+    "league": "nba",
+    "quantity": "net_restricted"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "0.8",
    "sign": "+",
    "before": " in the final minute (about **",
@@ -42,6 +56,32 @@
    }
   },
   {
+   "token": "0.036",
+   "sign": "",
+   "before": "ots at # to # seconds left run",
+   "nth": 0,
+   "table": "output/efg_cost.csv",
+   "where": {
+    "group": "nba 2023-24"
+   },
+   "column": "diff",
+   "scale": 1,
+   "abs": true
+  },
+  {
+   "token": "0.07",
+   "sign": "",
+   "before": "eFG below earlier shots (about",
+   "nth": 0,
+   "table": "output/efg_cost.csv",
+   "where": {
+    "group": "nba 2023-24"
+   },
+   "column": "points_per_shot_diff",
+   "scale": 1,
+   "abs": true
+  },
+  {
    "token": "35%",
    "sign": "",
    "before": "beater everyone takes anyway (",
@@ -66,6 +106,62 @@
    "abs": false
   },
   {
+   "token": "0.22",
+   "sign": "+",
+   "before": "ts interval stays above zero (",
+   "nth": 0,
+   "table": "output/seasons_pooled.csv",
+   "where": {
+    "league": "nba",
+    "quantity": "net_restricted"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.10",
+   "sign": "+",
+   "before": "interval stays above zero (# [",
+   "nth": 0,
+   "table": "output/seasons_pooled.csv",
+   "where": {
+    "league": "nba",
+    "quantity": "net_restricted"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.34",
+   "sign": "+",
+   "before": "nterval stays above zero (# [#",
+   "nth": 0,
+   "table": "output/seasons_pooled.csv",
+   "where": {
+    "league": "nba",
+    "quantity": "net_restricted"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "736",
+   "sign": "",
+   "before": "s held to the last # seconds (",
+   "nth": 0,
+   "table": "output/hold_decision_counts.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24"
+   },
+   "column": "hold",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "4,508",
    "sign": "",
    "before": "ld to the last # seconds (# of",
@@ -78,6 +174,121 @@
    "column": "possessions",
    "scale": 1,
    "abs": false
+  },
+  {
+   "token": "0.18",
+   "sign": "-",
+   "before": " shot early, the difference is",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.39",
+   "sign": "-",
+   "before": "t early, the difference is # [",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.04",
+   "sign": "+",
+   "before": " early, the difference is # [#",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.22",
+   "sign": "+",
+   "before": "band (a post hoc check), it is",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.07",
+   "sign": "+",
+   "before": " (a post hoc check), it is # [",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.37",
+   "sign": "+",
+   "before": "(a post hoc check), it is # [#",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "76%",
+   "sign": "",
+   "before": "** teams go quick less often (",
+   "nth": 0,
+   "table": "output/seasons_summary.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "agg": "min",
+    "table": "output/seasons_summary.csv",
+    "column": "quick_share",
+    "where": {
+     "league": "wnba"
+    }
+   }
   },
   {
    "token": "78%",
@@ -218,224 +429,6 @@
    "abs": false
   },
   {
-   "token": "84.5%",
-   "sign": "",
-   "before": "the ball at the #s mark: quick",
-   "nth": 0,
-   "table": "output/seasons_summary.csv",
-   "where": {
-    "league": "nba",
-    "season": "2023-24"
-   },
-   "column": "quick_share",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "1.18",
-   "sign": "+",
-   "before": "e (quick minus full clock # [#",
-   "nth": 0,
-   "table": "output/seasons_pooled.csv",
-   "where": {
-    "league": "wnba",
-    "quantity": "decision_quick_minus_full_clock"
-   },
-   "column": "ci_hi",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "15%",
-   "sign": "",
-   "before": " let late-inserted events zero",
-   "nth": 0,
-   "table": "output/two_for_one_summary.csv",
-   "where": {},
-   "column": "mean_points",
-   "scale": 100,
-   "abs": false,
-   "expr": {
-    "op": "/",
-    "args": [
-     {
-      "table": "output/correction_2026-10-19.csv",
-      "where": {
-       "quantity": "team_periods_points_changed"
-      },
-      "column": "corrected"
-     },
-     {
-      "table": "output/correction_2026-10-19.csv",
-      "where": {
-       "quantity": "team_periods"
-      },
-      "column": "corrected"
-     }
-    ]
-   }
-  },
-  {
-   "token": "0.2",
-   "sign": "+",
-   "before": " the value, and the net edge (",
-   "nth": 0,
-   "table": "output/bootstrap_net_restricted.csv",
-   "where": {},
-   "column": "estimate",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.036",
-   "sign": "",
-   "before": "ots at # to # seconds left run",
-   "nth": 0,
-   "table": "output/efg_cost.csv",
-   "where": {
-    "group": "nba 2023-24"
-   },
-   "column": "diff",
-   "scale": 1,
-   "abs": true
-  },
-  {
-   "token": "0.07",
-   "sign": "",
-   "before": "eFG below earlier shots (about",
-   "nth": 0,
-   "table": "output/efg_cost.csv",
-   "where": {
-    "group": "nba 2023-24"
-   },
-   "column": "points_per_shot_diff",
-   "scale": 1,
-   "abs": true
-  },
-  {
-   "token": "0.22",
-   "sign": "+",
-   "before": "ts interval stays above zero (",
-   "nth": 0,
-   "table": "output/seasons_pooled.csv",
-   "where": {
-    "league": "nba",
-    "quantity": "net_restricted"
-   },
-   "column": "estimate",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.10",
-   "sign": "+",
-   "before": "interval stays above zero (# [",
-   "nth": 0,
-   "table": "output/seasons_pooled.csv",
-   "where": {
-    "league": "nba",
-    "quantity": "net_restricted"
-   },
-   "column": "ci_lo",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.34",
-   "sign": "+",
-   "before": "nterval stays above zero (# [#",
-   "nth": 0,
-   "table": "output/seasons_pooled.csv",
-   "where": {
-    "league": "nba",
-    "quantity": "net_restricted"
-   },
-   "column": "ci_hi",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "736",
-   "sign": "",
-   "before": "s held to the last # seconds (",
-   "nth": 0,
-   "table": "output/hold_decision_counts.csv",
-   "where": {
-    "league": "nba",
-    "season": "2023-24"
-   },
-   "column": "hold",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.18",
-   "sign": "-",
-   "before": "ding does not measurably lose:",
-   "nth": 0,
-   "table": "output/hold_decision_estimates.csv",
-   "where": {
-    "league": "nba",
-    "season": "pooled",
-    "rule": "primary",
-    "estimator": "stratified"
-   },
-   "column": "estimate",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.39",
-   "sign": "-",
-   "before": " does not measurably lose: # [",
-   "nth": 0,
-   "table": "output/hold_decision_estimates.csv",
-   "where": {
-    "league": "nba",
-    "season": "pooled",
-    "rule": "primary",
-    "estimator": "stratified"
-   },
-   "column": "ci_lo",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.04",
-   "sign": "+",
-   "before": "does not measurably lose: # [#",
-   "nth": 0,
-   "table": "output/hold_decision_estimates.csv",
-   "where": {
-    "league": "nba",
-    "season": "pooled",
-    "rule": "primary",
-    "estimator": "stratified"
-   },
-   "column": "ci_hi",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "76%",
-   "sign": "",
-   "before": "** teams go quick less often (",
-   "nth": 0,
-   "table": "output/seasons_summary.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 100,
-   "abs": false,
-   "expr": {
-    "agg": "min",
-    "table": "output/seasons_summary.csv",
-    "column": "quick_share",
-    "where": {
-     "league": "wnba"
-    }
-   }
-  },
-  {
    "token": "0.036",
    "sign": "-",
    "before": ". The early shot's eFG cost is",
@@ -472,6 +465,20 @@
    },
    "column": "ci_hi",
    "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "84.5%",
+   "sign": "",
+   "before": "the ball at the #s mark: quick",
+   "nth": 0,
+   "table": "output/seasons_summary.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24"
+   },
+   "column": "quick_share",
+   "scale": 100,
    "abs": false
   },
   {
@@ -569,6 +576,102 @@
    "abs": false
   },
   {
+   "token": "5",
+   "sign": "",
+   "before": "s in the earliest start band (",
+   "nth": 0,
+   "table": "output/hold_decision_cells.csv",
+   "where": {
+    "league": "nba",
+    "season": "2023-24",
+    "band": "25-27",
+    "start_type": "dead"
+   },
+   "column": "n_early",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "10",
+   "sign": "",
+   "before": " in the earliest start band (#",
+   "nth": 0,
+   "table": "output/hold_decision_cells.csv",
+   "where": {
+    "league": "nba",
+    "season": "2024-25",
+    "band": "25-27",
+    "start_type": "dead"
+   },
+   "column": "n_early",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "12",
+   "sign": "",
+   "before": "e earliest start band (# # and",
+   "nth": 0,
+   "table": "output/hold_decision_cells.csv",
+   "where": {
+    "league": "nba",
+    "season": "2025-26",
+    "band": "25-27",
+    "start_type": "dead"
+   },
+   "column": "n_early",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.22",
+   "sign": "+",
+   "before": "st hoc) the pooled estimate is",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.07",
+   "sign": "+",
+   "before": "oc) the pooled estimate is # [",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.37",
+   "sign": "+",
+   "before": "c) the pooled estimate is # [#",
+   "nth": 0,
+   "table": "output/hold_decision_estimates.csv",
+   "where": {
+    "league": "nba",
+    "season": "pooled",
+    "rule": "primary",
+    "estimator": "stratified_post_hoc_without_dead_25_27"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "0.71",
    "sign": "+",
    "before": "sagree (quick minus full clock",
@@ -593,6 +696,20 @@
     "quantity": "decision_quick_minus_full_clock"
    },
    "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.18",
+   "sign": "+",
+   "before": "e (quick minus full clock # [#",
+   "nth": 0,
+   "table": "output/seasons_pooled.csv",
+   "where": {
+    "league": "wnba",
+    "quantity": "decision_quick_minus_full_clock"
+   },
+   "column": "ci_hi",
    "scale": 1,
    "abs": false
   },
@@ -635,6 +752,50 @@
     "quantity": "net_restricted"
    },
    "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "15%",
+   "sign": "",
+   "before": " let late-inserted events zero",
+   "nth": 0,
+   "table": "output/two_for_one_summary.csv",
+   "where": {},
+   "column": "mean_points",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "op": "/",
+    "args": [
+     {
+      "table": "output/correction_2026-10-19.csv",
+      "where": {
+       "quantity": "team_periods_points_changed"
+      },
+      "column": "corrected"
+     },
+     {
+      "table": "output/correction_2026-10-19.csv",
+      "where": {
+       "quantity": "team_periods"
+      },
+      "column": "corrected"
+     }
+    ]
+   }
+  },
+  {
+   "token": "0.2",
+   "sign": "+",
+   "before": " the value, and the net edge (",
+   "nth": 0,
+   "table": "output/seasons_pooled.csv",
+   "where": {
+    "league": "nba",
+    "quantity": "net_restricted"
+   },
+   "column": "estimate",
    "scale": 1,
    "abs": false
   }

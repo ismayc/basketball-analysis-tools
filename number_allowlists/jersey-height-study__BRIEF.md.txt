@@ -1,4 +1,2 @@
 1e-9  # the reconcile tolerance on season metrics (04_reconcile.py TOL_METRICS), a setting
 1e-6  # the reconcile tolerance on model coefficients (04_reconcile.py TOL_MODELS), a setting
-16 @ third of an inch across  # the span from 2002-03 to 2018-19 in seasons, a calendar fact
-16 @ the true drift is ~# in over  # the span from 2002-03 to 2018-19 in seasons, a calendar fact

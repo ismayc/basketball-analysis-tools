@@ -112,6 +112,64 @@
    }
   },
   {
+   "token": "16",
+   "sign": "",
+   "before": "t a third of an inch down over",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "pre_rule_drift"
+   },
+   "column": "end_season",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "-",
+    "args": [
+     {
+      "table": "output/decomposition_bootstrap_python.csv",
+      "where": {
+       "quantity": "pre_rule_drift"
+      },
+      "column": "end_season"
+     },
+     {
+      "table": "output/decomposition_bootstrap_python.csv",
+      "where": {
+       "quantity": "pre_rule_drift"
+      },
+      "column": "peak_season"
+     }
+    ]
+   }
+  },
+  {
+   "token": "0.79",
+   "sign": "-",
+   "before": "wn over # seasons (#% interval",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "pre_rule_drift"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.08",
+   "sign": "+",
+   "before": "er # seasons (#% interval # to",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "pre_rule_drift"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "2",
    "sign": "",
    "before": "ted pattern: a decline to just",
@@ -216,6 +274,45 @@
    "abs": false
   },
   {
+   "token": "0.57",
+   "sign": "-",
+   "before": "hin-player (composition-free):",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "estimate",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.64",
+   "sign": "-",
+   "before": "): # in per returning player [",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.49",
+   "sign": "-",
+   "before": ": # in per returning player [#",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "within_mean"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "0.44",
    "sign": "+",
    "before": "Jersey/height correlation fell",
@@ -279,89 +376,104 @@
   {
    "token": "75%",
    "sign": "",
-   "before": "ported post# height decline is",
+   "before": "red-heights rule, equals about",
    "nth": 0,
-   "table": "output/results_python.csv",
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "step_share"
+   },
+   "column": "estimate",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "42%",
+   "sign": "",
+   "before": "net post# decline (#% interval",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "step_share"
+   },
+   "column": "ci_lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "169%",
+   "sign": "",
+   "before": "st# decline (#% interval #% to",
+   "nth": 0,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "step_share"
+   },
+   "column": "ci_hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "51%",
+   "sign": "",
+   "before": "decline (#% interval #% to #%;",
+   "nth": 0,
+   "table": "output/step_share_python.csv",
    "where": {},
-   "column": "value",
+   "column": "step_share",
    "scale": 100,
    "abs": false,
    "expr": {
-    "op": "/",
-    "args": [
-     {
-      "op": "-",
-      "args": [
-       {
-        "table": "output/results_python.csv",
-        "where": {
-         "metric": "mean_height_in",
-         "season_start": 2019
-        },
-        "column": "value"
-       },
-       {
-        "table": "output/results_python.csv",
-        "where": {
-         "metric": "mean_height_in",
-         "season_start": 2018
-        },
-        "column": "value"
-       }
-      ]
-     },
-     {
-      "op": "-",
-      "args": [
-       {
-        "table": "output/results_python.csv",
-        "where": {
-         "metric": "mean_height_in",
-         "season_start": 2025
-        },
-        "column": "value"
-       },
-       {
-        "table": "output/results_python.csv",
-        "where": {
-         "metric": "mean_height_in",
-         "season_start": 2002
-        },
-        "column": "value"
-       }
-      ]
-     }
-    ]
+    "agg": "min",
+    "table": "output/step_share_python.csv",
+    "column": "step_share",
+    "where": {}
    }
   },
   {
-   "token": "0.35",
+   "token": "75%",
    "sign": "",
-   "before": " basketball; the true drift is",
+   "before": "e (#% interval #% to #%; #% to",
    "nth": 0,
-   "table": "output/results_python.csv",
+   "table": "output/step_share_python.csv",
    "where": {},
-   "column": "value",
+   "column": "step_share",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "agg": "max",
+    "table": "output/step_share_python.csv",
+    "column": "step_share",
+    "where": {}
+   }
+  },
+  {
+   "token": "16",
+   "sign": "",
+   "before": "t a third of an inch down over",
+   "nth": 1,
+   "table": "output/decomposition_bootstrap_python.csv",
+   "where": {
+    "quantity": "pre_rule_drift"
+   },
+   "column": "end_season",
    "scale": 1,
    "abs": false,
    "expr": {
     "op": "-",
     "args": [
      {
-      "table": "output/results_python.csv",
+      "table": "output/decomposition_bootstrap_python.csv",
       "where": {
-       "metric": "mean_height_in",
-       "season_start": 2002
+       "quantity": "pre_rule_drift"
       },
-      "column": "value"
+      "column": "end_season"
      },
      {
-      "table": "output/results_python.csv",
+      "table": "output/decomposition_bootstrap_python.csv",
       "where": {
-       "metric": "mean_height_in",
-       "season_start": 2018
+       "quantity": "pre_rule_drift"
       },
-      "column": "value"
+      "column": "peak_season"
      }
     ]
    }
@@ -391,45 +503,6 @@
     "season_start": 2025
    },
    "column": "value",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.57",
-   "sign": "-",
-   "before": "hin-player (composition-free):",
-   "nth": 0,
-   "table": "output/decomposition_bootstrap_python.csv",
-   "where": {
-    "quantity": "within_mean"
-   },
-   "column": "estimate",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.64",
-   "sign": "-",
-   "before": "): # in per returning player [",
-   "nth": 0,
-   "table": "output/decomposition_bootstrap_python.csv",
-   "where": {
-    "quantity": "within_mean"
-   },
-   "column": "ci_lo",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.49",
-   "sign": "-",
-   "before": ": # in per returning player [#",
-   "nth": 0,
-   "table": "output/decomposition_bootstrap_python.csv",
-   "where": {
-    "quantity": "within_mean"
-   },
-   "column": "ci_hi",
    "scale": 1,
    "abs": false
   }

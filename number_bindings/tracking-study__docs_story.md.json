@@ -422,9 +422,9 @@
    }
   },
   {
-   "token": "1.5",
+   "token": "1",
    "sign": "",
-   "before": "oss a band of offsets at least",
+   "before": "roken band of offsets at least",
    "nth": 0,
    "table": "output/lead_bands.csv",
    "where": {},
@@ -568,17 +568,34 @@
    "abs": false
   },
   {
-   "token": "0.1",
+   "token": "0.0",
    "sign": "+",
    "before": "f # points with an interval of",
    "nth": 0,
    "table": "output/intervals.csv",
-   "where": {
-    "quantity": "share3_widest_minus_tightest"
-   },
-   "column": "lo",
-   "scale": 100,
-   "abs": false
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "floor",
+    "args": [
+     {
+      "op": "*",
+      "args": [
+       {
+        "table": "output/intervals.csv",
+        "where": {
+         "quantity": "share3_widest_minus_tightest"
+        },
+        "column": "lo"
+       },
+       100
+      ]
+     },
+     1
+    ]
+   }
   },
   {
    "token": "12.2",
@@ -616,6 +633,19 @@
     "quartile": "Q4 (widest)"
    },
    "column": "efg",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "5",
+   "sign": "",
+   "before": "ted, any gain is at most about",
+   "nth": 0,
+   "table": "output/intervals.csv",
+   "where": {
+    "quantity": "efg_widest_minus_tightest"
+   },
+   "column": "hi",
    "scale": 100,
    "abs": false
   },

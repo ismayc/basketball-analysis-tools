@@ -1,4 +1,4 @@
-3.07×  # UNVERIFIED: the duplication factor 02_parse_moments.py prints; no committed output keeps it
-3×  # UNVERIFIED: the duplication factor (3.07x) rounded; 02_parse_moments.py prints it, no committed output keeps it
+3.07×  # UNVERIFIED: the duplication factor 02_parse_moments.py printed when the raw JSON was parsed; the raw files are not on disk or committed and no output keeps it, and the prose says it is not reproducible from committed files
+20 @ #% of player-games with  # MIN_LIVE_MINUTES, the 20+ live-minute workload cut, a setting
 25  # SportVU frame rate and the 25 ft/s glitch filter, a property of the source and a setting
 19 @ corrected October  # a date (the workload correction, October 19, 2026)
