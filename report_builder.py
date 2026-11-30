@@ -372,14 +372,6 @@ NEW_CARDS = {
             "since 2000-01, and officials differ from their crewmates in the "
             "same games by 9.8% (sd) in how many fouls they call."),
     },
-    "attendance-study": {
-        "kicker": "49,108 NBA and 6,494 WNBA games",
-        "headline": (
-            "Winning fills the arena: +10 points of record adds 3.2 points of "
-            "NBA capacity. Early in a season, last season's record counts "
-            "more; by the last third, this season's does. Caitlin Clark's "
-            "2024 Fever added 89% to WNBA road crowds."),
-    },
 }
 
 # Study-page footer: the steps that run in Python only, as each study's
@@ -429,10 +421,6 @@ HUB_CATEGORIES = [
      "Which fouls and violations officials call most, and how officials "
      "working the same games differ.",
      ["fouls-study"]),
-    ("Fans and the arena",
-     "What fills the seats: winning this season and last, the visiting "
-     "team, the calendar, and a new arena.",
-     ["attendance-study"]),
 ]
 
 
@@ -445,7 +433,6 @@ HUB_NAV_LABELS = {
     "The draft": "Draft",
     "Measurement and data quality": "Measurement",
     "Officiating": "Officiating",
-    "Fans and the arena": "Fans",
     "The layers on top": "Layers",
     "Also live": "Also live",
     "Standards & references": "References",
