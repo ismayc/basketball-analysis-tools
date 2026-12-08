@@ -31,3 +31,12 @@
 4 @ TBT pairing of  # 4:00, the Elam trigger window
 9 @ all NBA leads of  # big-lead threshold (9 or more points), BIG_LEAD in python/11_intervals.py
 4 @ and overtime (last  # 4:00, the Elam trigger window
+25% @ he guess going in was at least  # Chester's prior, the 25% guess (final-point section)
+25% @ eague's mid-game races and the  # the 25% guess, a reference line (fig6 caption)
+25% @ lock to stop at all, sit below  # the 25% guess, compared against
+25% @ with #% intervals, against the  # the 25% guess, a reference line (fig5 caption)
+100 @ Every race to the target as  # the waffle unit, 100 squares (dg4 caption)
+100 @ end on a free throw # times in  # the waffle unit, per 100 races (dg4 caption)
+25 @ dashed outline holds the first  # the 25% guess drawn as 25 of 100 squares (dg4 caption)
+30 @ and in the last  # clock bin edge, the last 30 seconds of Q4
+1 @ ns the target was reached with  # 1:00 of Q4, the window split (fig5 caption)
