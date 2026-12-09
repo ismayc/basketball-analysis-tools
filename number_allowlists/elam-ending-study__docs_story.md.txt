@@ -33,7 +33,10 @@
 4 @ and overtime (last  # 4:00, the Elam trigger window
 25% @ he guess going in was at least  # Chester's prior, the 25% guess (final-point section)
 25% @ eague's mid-game races and the  # the 25% guess, a reference line (fig6 caption)
-25% @ lock to stop at all, sit below  # the 25% guess, compared against
+25% @ . TBT's real endings sit below  # the 25% guess, compared against
+25% @ the all-years share and the  # the 25% guess, a reference line (fig7 caption)
+2026 @ TBT's catalogue, and the # to  # a year (TBT play-by-play years, fig5 caption)
+2026 @ play-by-play counts, and five  # a year (TBT 2026)
 25% @ with #% intervals, against the  # the 25% guess, a reference line (fig5 caption)
 100 @ Every race to the target as  # the waffle unit, 100 squares (dg4 caption)
 100 @ end on a free throw # times in  # the waffle unit, per 100 races (dg4 caption)

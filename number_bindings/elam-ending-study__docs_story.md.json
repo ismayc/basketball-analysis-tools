@@ -57,9 +57,37 @@
    "abs": false
   },
   {
-   "token": "18.0%",
+   "token": "18.4%",
    "sign": "",
    "before": " would seldom be a free throw:",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "ft_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "505",
+   "sign": "",
+   "before": "dom be a free throw: #% of the",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "18.0%",
+   "sign": "",
+   "before": "e # ended on one, close to the",
    "nth": 0,
    "table": "output/final_point_summary.csv",
    "where": {
@@ -1715,9 +1743,278 @@
    "abs": false
   },
   {
+   "token": "505",
+   "sign": "",
+   "before": "ared it for this study. Across",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "93",
+   "sign": "",
+   "before": "ning point was a free throw in",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "ft",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "18.4%",
+   "sign": "",
+   "before": "point was a free throw in # or",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "ft_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "15.3%",
+   "sign": "",
+   "before": " throw in # or #% (#% interval",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "ft_lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "22.0%",
+   "sign": "",
+   "before": " in # or #% (#% interval #% to",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "ft_hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "251",
+   "sign": "",
+   "before": "o #%). Two-point baskets ended",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "two",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "161",
+   "sign": "",
+   "before": "skets ended # games and threes",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "three",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "142",
+   "sign": "",
+   "before": "# checks the catalogue. In all",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt_pbp",
+    "scope": "all"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "15.5%",
+   "sign": "",
+   "before": "he catalogue. Those games give",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt_pbp",
+    "scope": "all"
+   },
+   "column": "ft_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "22",
+   "sign": "",
+   "before": "talogue. Those games give #% (",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt_pbp",
+    "scope": "all"
+   },
+   "column": "ft",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "142",
+   "sign": "",
+   "before": "gue. Those games give #% (# of",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt_pbp",
+    "scope": "all"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "10.5%",
+   "sign": "",
+   "before": ". Those games give #% (# of #;",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt_pbp",
+    "scope": "all"
+   },
+   "column": "ft_lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "22.3%",
+   "sign": "",
+   "before": "e games give #% (# of #; #% to",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt_pbp",
+    "scope": "all"
+   },
+   "column": "ft_hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "18",
+   "sign": "",
+   "before": "am endings end on a free throw",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "expr": {
+    "op": "round",
+    "args": [
+     {
+      "op": "*",
+      "args": [
+       {
+        "table": "output/tbt_final_point_summary.csv",
+        "where": {
+         "source": "tbt",
+         "scope": "all"
+        },
+        "column": "ft_share"
+       },
+       100
+      ]
+     },
+     0
+    ]
+   },
+   "abs": false
+  },
+  {
+   "token": "11.1%",
+   "sign": "",
+   "before": "rom year to year. It runs from",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2021"
+   },
+   "column": "ft_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "27.0%",
+   "sign": "",
+   "before": " year. It runs from #% in # to",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2019"
+   },
+   "column": "ft_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "11",
+   "sign": "",
+   "before": "d lines). # is TBT's Jamboree,",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2017"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "22",
+   "sign": "",
+   "before": "s Jamboree, # games, and # has",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2020"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "9,092",
    "sign": "",
-   "before": "ds of real race answer it. The",
+   "before": "es land in the same place. The",
    "nth": 0,
    "table": "output/final_point_summary.csv",
    "where": {
@@ -1891,39 +2188,6 @@
    "abs": false
   },
   {
-   "token": "18",
-   "sign": "",
-   "before": "k to stop, end on a free throw",
-   "nth": 0,
-   "table": "output/final_point_summary.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 1,
-   "abs": false,
-   "expr": {
-    "op": "round",
-    "args": [
-     {
-      "op": "*",
-      "args": [
-       {
-        "table": "output/final_point_summary.csv",
-        "where": {
-         "source": "mid_game",
-         "league": "both",
-         "season_type": "all",
-         "window": "all"
-        },
-        "column": "ft_share"
-       },
-       100
-      ]
-     },
-     0
-    ]
-   }
-  },
-  {
    "token": "21.2%",
    "sign": "",
    "before": "e level until the last minute:",
@@ -2066,15 +2330,209 @@
    "abs": false
   },
   {
+   "token": "11",
+   "sign": "",
+   "before": " throw. In TBT's play-by-play,",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {
+    "need": "1",
+    "finish": "ft"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "57",
+   "sign": "",
+   "before": "n TBT's play-by-play, # of the",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "expr": {
+    "agg": "sum",
+    "table": "output/tbt_final_point_need.csv",
+    "where": {
+     "need": "1"
+    },
+    "column": "races"
+   },
+   "abs": false
+  },
+  {
+   "token": "19.3%",
+   "sign": "",
+   "before": "e point finished at the line (",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "expr": {
+    "op": "/",
+    "args": [
+     {
+      "table": "output/tbt_final_point_need.csv",
+      "where": {
+       "need": "1",
+       "finish": "ft"
+      },
+      "column": "races"
+     },
+     {
+      "agg": "sum",
+      "table": "output/tbt_final_point_need.csv",
+      "where": {
+       "need": "1"
+      },
+      "column": "races"
+     }
+    ]
+   },
+   "abs": false
+  },
+  {
+   "token": "9",
+   "sign": "",
+   "before": "shed at the line (#%), against",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {
+    "need": "2",
+    "finish": "ft"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "55",
+   "sign": "",
+   "before": "at the line (#%), against # of",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "expr": {
+    "agg": "sum",
+    "table": "output/tbt_final_point_need.csv",
+    "where": {
+     "need": "2"
+    },
+    "column": "races"
+   },
+   "abs": false
+  },
+  {
+   "token": "16.4%",
+   "sign": "",
+   "before": "ainst # of # that needed two (",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "expr": {
+    "op": "/",
+    "args": [
+     {
+      "table": "output/tbt_final_point_need.csv",
+      "where": {
+       "need": "2",
+       "finish": "ft"
+      },
+      "column": "races"
+     },
+     {
+      "agg": "sum",
+      "table": "output/tbt_final_point_need.csv",
+      "where": {
+       "need": "2"
+      },
+      "column": "races"
+     }
+    ]
+   },
+   "abs": false
+  },
+  {
+   "token": "2",
+   "sign": "",
+   "before": " of # that needed two (#%) and",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {
+    "need": "3+",
+    "finish": "ft"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "30",
+   "sign": "",
+   "before": " that needed two (#%) and # of",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "expr": {
+    "agg": "sum",
+    "table": "output/tbt_final_point_need.csv",
+    "where": {
+     "need": "3+"
+    },
+    "column": "races"
+   },
+   "abs": false
+  },
+  {
+   "token": "6.7%",
+   "sign": "",
+   "before": " # that needed three or more (",
+   "nth": 0,
+   "table": "output/tbt_final_point_need.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "expr": {
+    "op": "/",
+    "args": [
+     {
+      "table": "output/tbt_final_point_need.csv",
+      "where": {
+       "need": "3+",
+       "finish": "ft"
+      },
+      "column": "races"
+     },
+     {
+      "agg": "sum",
+      "table": "output/tbt_final_point_need.csv",
+      "where": {
+       "need": "3+"
+      },
+      "column": "races"
+     }
+    ]
+   },
+   "abs": false
+  },
+  {
    "token": "21.7%",
    "sign": "",
-   "before": "row, and in the mid-game races",
+   "before": " same order on far more races:",
    "nth": 0,
    "table": "output/final_point_need.csv",
    "where": {},
    "column": "expr",
    "scale": 100,
-   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2099,18 +2557,18 @@
       "column": "races"
      }
     ]
-   }
+   },
+   "abs": false
   },
   {
    "token": "15.4%",
    "sign": "",
-   "before": "those finish that way, against",
+   "before": "e order on far more races: #%,",
    "nth": 0,
    "table": "output/final_point_need.csv",
    "where": {},
    "column": "expr",
    "scale": 100,
-   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2135,18 +2593,18 @@
       "column": "races"
      }
     ]
-   }
+   },
+   "abs": false
   },
   {
    "token": "14.2%",
    "sign": "",
-   "before": " #% of teams that need two and",
+   "before": "on far more races: #%, #%, and",
    "nth": 0,
    "table": "output/final_point_need.csv",
    "where": {},
    "column": "expr",
    "scale": 100,
-   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2171,7 +2629,8 @@
       "column": "races"
      }
     ]
-   }
+   },
+   "abs": false
   },
   {
    "token": "30.5%",
