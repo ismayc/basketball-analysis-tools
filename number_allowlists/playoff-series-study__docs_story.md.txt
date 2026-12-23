@@ -1,1 +1,7 @@
 19 @ and since October  # day of month in the dated note "since October 19, 2026", a calendar fact
+85 @ of the block's first season:  # a block label explained in a caption (85 is 1984-85 to 1990-91), not a result
+97 @ is ## to ## and  # a block label explained in a caption (97 is NBA 1996-97 to 2000-01, WNBA 1997 to 2001), not a result
+85 @ by five-season block (  # a block label explained in a caption, not a result
+23 @ calendar decades on December  # the date of the switch (December 23, 2026), docs/design.md Amendment 4
+20 @ season alone (  # the chart's x label for the 2020 season, explained in the caption, not a result
+17 @ also counted inside the  # the chart's x label for the 2016-17 to 2020-21 block, not a result

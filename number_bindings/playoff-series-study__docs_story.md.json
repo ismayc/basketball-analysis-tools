@@ -536,105 +536,15 @@
    "abs": false
   },
   {
-   "token": "6.55",
-   "sign": "-",
-   "before": "that clears zero is the #s, at",
-   "nth": 0,
-   "table": "output/game1_summary.csv",
-   "where": {
-    "LEAGUE": 10,
-    "PANEL": "1990s",
-    "METRIC": "D_PCT"
-   },
-   "column": "MEAN",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "6",
-   "sign": "",
-   "before": "points, but that rests on just",
-   "nth": 0,
-   "table": "output/game1_summary.csv",
-   "where": {
-    "LEAGUE": 10,
-    "PANEL": "1990s",
-    "METRIC": "D_PCT"
-   },
-   "column": "N",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "1.16",
-   "sign": "-",
-   "before": "NBA decade includes zero, from",
-   "nth": 0,
-   "table": "output/game1_summary.csv",
-   "where": {
-    "LEAGUE": 0,
-    "PANEL": "1980s",
-    "METRIC": "D_PCT"
-   },
-   "column": "MEAN",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "0.82",
+   "token": "3.68",
    "sign": "+",
-   "before": "udes zero, from # in the #s to",
-   "nth": 0,
-   "table": "output/game1_summary.csv",
-   "where": {
-    "LEAGUE": 0,
-    "PANEL": "2010s",
-    "METRIC": "D_PCT"
-   },
-   "column": "MEAN",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "6",
-   "sign": "",
-   "before": "The WNBA's #s point comes from",
+   "before": " that clears zero is # to # at",
    "nth": 0,
    "table": "output/game1_summary.csv",
    "where": {
     "LEAGUE": 10,
-    "PANEL": "1990s",
+    "PANEL": "2017-2021",
     "METRIC": "D_PCT"
-   },
-   "column": "N",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "1.43",
-   "sign": "-",
-   "before": "from ## through ## The gap was",
-   "nth": 0,
-   "table": "output/game1_summary.csv",
-   "where": {
-    "LEAGUE": 0,
-    "PANEL": "1990s",
-    "METRIC": "D_RATE"
-   },
-   "column": "MEAN",
-   "scale": 100,
-   "abs": false
-  },
-  {
-   "token": "1.79",
-   "sign": "-",
-   "before": "gap was # points in the #s and",
-   "nth": 0,
-   "table": "output/game1_summary.csv",
-   "where": {
-    "LEAGUE": 0,
-    "PANEL": "2000s",
-    "METRIC": "D_RATE"
    },
    "column": "MEAN",
    "scale": 100,
@@ -642,13 +552,103 @@
   },
   {
    "token": "0.30",
+   "sign": "+",
+   "before": "s zero is # to # at # points (",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 10,
+    "PANEL": "2017-2021",
+    "METRIC": "D_PCT"
+   },
+   "column": "LO",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "7.05",
+   "sign": "+",
+   "before": "ro is # to # at # points (# to",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 10,
+    "PANEL": "2017-2021",
+    "METRIC": "D_PCT"
+   },
+   "column": "HI",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "15",
+   "sign": "",
+   "before": "-site season. It rests on just",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 10,
+    "PANEL": "2017-2021",
+    "METRIC": "D_PCT"
+   },
+   "column": "N",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.11",
    "sign": "-",
-   "before": "he #s. In the #s it shrinks to",
+   "before": "k includes zero; the lowest is",
    "nth": 0,
    "table": "output/game1_summary.csv",
    "where": {
     "LEAGUE": 0,
-    "PANEL": "2020s",
+    "PANEL": "2007-2011",
+    "METRIC": "D_PCT"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.72",
+   "sign": "+",
+   "before": "s # (## to ##) and the highest",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "2012-2016",
+    "METRIC": "D_PCT"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "15",
+   "sign": "",
+   "before": "WNBA's # to # point comes from",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 10,
+    "PANEL": "2017-2021",
+    "METRIC": "D_PCT"
+   },
+   "column": "N",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "2.50",
+   "sign": "-",
+   "before": " the largest point estimate is",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "2007-2011",
     "METRIC": "D_RATE"
    },
    "column": "MEAN",
@@ -656,14 +656,14 @@
    "abs": false
   },
   {
-   "token": "1.14",
+   "token": "2.04",
    "sign": "-",
-   "before": "s. In the #s it shrinks to # (",
+   "before": "# to ## narrowly in that one (",
    "nth": 0,
    "table": "output/game1_summary.csv",
    "where": {
     "LEAGUE": 0,
-    "PANEL": "2020s",
+    "PANEL": "2017-2021",
     "METRIC": "D_RATE"
    },
    "column": "LO",
@@ -671,14 +671,14 @@
    "abs": false
   },
   {
-   "token": "0.54",
-   "sign": "+",
-   "before": "n the #s it shrinks to # (# to",
+   "token": "0.07",
+   "sign": "-",
+   "before": " ## narrowly in that one (# to",
    "nth": 0,
    "table": "output/game1_summary.csv",
    "where": {
     "LEAGUE": 0,
-    "PANEL": "2020s",
+    "PANEL": "2017-2021",
     "METRIC": "D_RATE"
    },
    "column": "HI",
@@ -686,14 +686,14 @@
    "abs": false
   },
   {
-   "token": "1.79",
+   "token": "0.43",
    "sign": "-",
-   "before": "h #% intervals. The NBA gap is",
+   "before": " #). In ## to ## it shrinks to",
    "nth": 0,
    "table": "output/game1_summary.csv",
    "where": {
     "LEAGUE": 0,
-    "PANEL": "2000s",
+    "PANEL": "2022-2026",
     "METRIC": "D_RATE"
    },
    "column": "MEAN",
@@ -701,14 +701,89 @@
    "abs": false
   },
   {
-   "token": "0.30",
+   "token": "1.39",
    "sign": "-",
-   "before": " # points in the #s and #s and",
+   "before": " In ## to ## it shrinks to # (",
    "nth": 0,
    "table": "output/game1_summary.csv",
    "where": {
     "LEAGUE": 0,
-    "PANEL": "2020s",
+    "PANEL": "2022-2026",
+    "METRIC": "D_RATE"
+   },
+   "column": "LO",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.52",
+   "sign": "+",
+   "before": "## to ## it shrinks to # (# to",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "2022-2026",
+    "METRIC": "D_RATE"
+   },
+   "column": "HI",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "1.53",
+   "sign": "-",
+   "before": "s zero in two blocks, # to # (",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 10,
+    "PANEL": "2007-2011",
+    "METRIC": "D_RATE"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "1.16",
+   "sign": "-",
+   "before": "locks, # to # (#) and # to # (",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 10,
+    "PANEL": "2012-2016",
+    "METRIC": "D_RATE"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "2.50",
+   "sign": "-",
+   "before": "accuracy chart. The NBA gap is",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "2007-2011",
+    "METRIC": "D_RATE"
+   },
+   "column": "MEAN",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.43",
+   "sign": "-",
+   "before": "ap is # points in ## to ## and",
+   "nth": 0,
+   "table": "output/game1_summary.csv",
+   "where": {
+    "LEAGUE": 0,
+    "PANEL": "2022-2026",
     "METRIC": "D_RATE"
    },
    "column": "MEAN",
@@ -1109,14 +1184,14 @@
    "abs": false
   },
   {
-   "token": "1.53",
+   "token": "1.55",
    "sign": "-",
-   "before": "ears in every NBA decade, from",
+   "before": "ry NBA five-season block, from",
    "nth": 0,
-   "table": "output/profile_decade.csv",
+   "table": "output/profile_block.csv",
    "where": {
     "LEAGUE": 0,
-    "DECADE": 1980,
+    "BLOCK": 1985,
     "GAME_NO": 1,
     "METRIC": "PF100"
    },
@@ -1125,14 +1200,14 @@
    "abs": false
   },
   {
-   "token": "0.64",
+   "token": "0.58",
    "sign": "-",
-   "before": "BA decade, from # in the #s to",
+   "before": "n block, from # in ## to ## to",
    "nth": 0,
-   "table": "output/profile_decade.csv",
+   "table": "output/profile_block.csv",
    "where": {
     "LEAGUE": 0,
-    "DECADE": 2010,
+    "BLOCK": 2017,
     "GAME_NO": 1,
     "METRIC": "PF100"
    },
