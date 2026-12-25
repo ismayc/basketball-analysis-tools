@@ -1,3 +1,8 @@
 1,230  # games in a 30-team, 82-game season (30 x 82 / 2), a schedule fact
 1,000 @ among five-man units with  # lineup volume filter (1,000+ possessions), a setting
 19 @ **Correction, October  # a date (the stint correction, October 19, 2026)
+5 @ lic season cannot separate the   # example ranks; checked December 25, 2026: rank 5 interval holds the rank 30 estimate in both seasons (output/*/player_values.csv)
+30 @ e the #th-best player from the   # example ranks; checked December 25, 2026: rank 5 interval holds the rank 30 estimate in both seasons (output/*/player_values.csv)
+5 @ ineup data cannot separate the   # example ranks; checked December 25, 2026: rank 5 interval holds the rank 30 estimate in both seasons (output/*/player_values.csv)
+5 @ above or below it. Bottom: the   # example ranks; checked December 25, 2026: rank 5 interval holds the rank 30 estimate in both seasons (output/*/player_values.csv)
+30 @ ng run of ranks, including the   # example ranks; checked December 25, 2026: rank 5 interval holds the rank 30 estimate in both seasons (output/*/player_values.csv)

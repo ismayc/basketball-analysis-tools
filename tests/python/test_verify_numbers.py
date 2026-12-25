@@ -154,6 +154,16 @@ def test_numbers_glued_to_letters_are_names(vn):
     assert vn.tokens_of("the 1990s and 2000s, 3PA rate, the 12th pick, and 35.1%") == ["35.1%"]
 
 
+def test_ordinals_are_checked_unless_they_name_a_period(vn):
+    # A rank written as an ordinal is a claim (skipped as a name until
+    # December 25, 2026, so a wrong rank passed).
+    assert vn.tokens_of("ranks 2nd, 3rd, and 14th of 30; drops from 21st to 23rd") == ["2", "3", "14", "30", "21", "23"]
+    assert vn.tokens_of("the 4th quarter, the 2nd half, a 1st-round pick, the 21st century, 3 OT") == ["3"]
+    assert vn.tokens_of("the 4th-quarter lead and the 3rd period") == []
+    # Thousands commas are fine; a decimal glued to letters stays a name.
+    assert vn.tokens_of("his 1,000th game and a 2.5th try") == ["1,000"]
+
+
 def test_scoped_allowlist_entry(vn):
     occ = vn.occurrences("falls from 99.9% at pick 1. | quintile | 1 | 39 |")
     allowed = {"1 @ at pick": "1 @ at pick  # an illustrative pick number"}

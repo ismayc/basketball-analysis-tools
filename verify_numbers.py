@@ -113,6 +113,14 @@ LABEL_BEFORE = re.compile(
     r"|\bper\s+$|#$", re.I)
 # A markdown list or heading number: "1. ", "### 2) " at the start of a line.
 LIST_PREFIX = re.compile(r"[#>*\s-]*")
+# A digit ordinal ("14th", "1st") is a rank or position claim and is checked
+# as its number (found December 25, 2026: ordinals had been skipped as names,
+# so a wrong rank passed). An ordinal that names a period of play or time
+# ("4th quarter", "2nd half", "1st-round pick", "21st century") or a draft
+# slot ("the 12th pick") is a label.
+ORDINAL = re.compile(r"(st|nd|rd|th)(?![A-Za-z])")
+ORDINAL_LABEL_AFTER = re.compile(r"[\s-]+(quarters?|halves|half|periods?|rounds?|century|centuries|overtimes?|OT|picks?)\b",
+                                 re.I)
 LEVEL_AFTER = re.compile(r"%?\s+(bootstrap\s+|percentile\s+)?(interval|CI|confidence|credible)", re.I)
 PERTURB_PER_TOKEN = 5
 
@@ -283,7 +291,9 @@ def occurrences_of_prose(prose: str) -> list[dict]:
         # A number glued to letters ("3PA", "12th") is part of a name. Checked
         # here, not in TOKEN: a regex lookahead backtracks "1990s" to "199".
         if not suffix and prose[m.end():m.end() + 1].isalpha():
-            continue
+            om = ORDINAL.match(prose, m.end())
+            if not (om and num.replace(",", "").isdigit()) or ORDINAL_LABEL_AFTER.match(prose, om.end()):
+                continue
         raw = num + suffix
         ctx = prose[max(0, m.start() - 1):m.end() + 3]
         if SEASON.match(ctx.strip()):

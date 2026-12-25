@@ -2,3 +2,4 @@
 20 @ #% of player-games with  # MIN_LIVE_MINUTES, the 20+ live-minute workload cut, a setting
 25  # SportVU frame rate and the 25 ft/s glitch filter, a property of the source and a setting
 19 @ corrected October  # a date (the workload correction, October 19, 2026)
+95 @ h #+ live minutes). We use the   # the speed summary's definition (95th-percentile speed), a setting
