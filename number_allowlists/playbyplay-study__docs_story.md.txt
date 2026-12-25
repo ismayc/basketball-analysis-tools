@@ -53,3 +53,6 @@
 45 @ t-points gap (first shot at #–  # a clock threshold, band, or window that defines the comparison, a setting
 20 @ st shot at #–# seconds against  # a clock threshold, band, or window that defines the comparison, a setting
 31 @ shot at #–# seconds against #–  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ y had the first shot come with  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ windows with the first shot at  # a clock threshold, band, or window that defines the comparison, a setting
+32 @ l. The share of first shots at  # a clock threshold, band, or window that defines the comparison, a setting

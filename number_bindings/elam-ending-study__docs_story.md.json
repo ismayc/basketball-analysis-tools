@@ -236,14 +236,14 @@
    "abs": false
   },
   {
-   "token": "0.2",
+   "token": "0.16",
    "sign": "-",
    "before": "nst the race model. Difference",
    "nth": 0,
    "table": "output/intervals.csv",
    "where": {
-    "metric": "leader_elam_minus_clock",
     "league": "nba",
+    "metric": "leader_elam_minus_clock",
     "season_type": "regular"
    },
    "column": "estimate",
@@ -253,7 +253,7 @@
   {
    "token": "1.0",
    "sign": "-",
-   "before": "fference # points, #% interval",
+   "before": " unrounded rates), #% interval",
    "nth": 0,
    "table": "output/intervals.csv",
    "where": {
@@ -268,12 +268,12 @@
   {
    "token": "0.7",
    "sign": "+",
-   "before": "nce # points, #% interval # to",
+   "before": "unded rates), #% interval # to",
    "nth": 0,
    "table": "output/intervals.csv",
    "where": {
-    "metric": "leader_elam_minus_clock",
     "league": "nba",
+    "metric": "leader_elam_minus_clock",
     "season_type": "regular"
    },
    "column": "hi",
@@ -963,14 +963,14 @@
    "abs": false
   },
   {
-   "token": "0.2",
+   "token": "0.16",
    "sign": "-",
    "before": "#% under Elam, a difference of",
    "nth": 0,
    "table": "output/intervals.csv",
    "where": {
-    "metric": "leader_elam_minus_clock",
     "league": "nba",
+    "metric": "leader_elam_minus_clock",
     "season_type": "regular"
    },
    "column": "estimate",
@@ -1841,6 +1841,58 @@
    "abs": false
   },
   {
+   "token": "82",
+   "sign": "",
+   "before": "here, and those two years hold",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "-",
+    "args": [
+     {
+      "table": "output/tbt_final_point_summary.csv",
+      "where": {
+       "source": "tbt",
+       "scope": "2017"
+      },
+      "column": "races"
+     },
+     {
+      "op": "*",
+      "args": [
+       {
+        "table": "output/tbt_final_point_summary.csv",
+        "where": {
+         "source": "tbt",
+         "scope": "2018"
+        },
+        "column": "races"
+       },
+       -1
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "token": "505",
+   "sign": "",
+   "before": " those two years hold # of the",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "all"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "142",
    "sign": "",
    "before": "# checks the catalogue. In all",
@@ -1933,6 +1985,7 @@
    "where": {},
    "column": "expr",
    "scale": 1,
+   "abs": false,
    "expr": {
     "op": "round",
     "args": [
@@ -1952,8 +2005,7 @@
      },
      0
     ]
-   },
-   "abs": false
+   }
   },
   {
    "token": "11.1%",
@@ -2352,6 +2404,7 @@
    "where": {},
    "column": "expr",
    "scale": 1,
+   "abs": false,
    "expr": {
     "agg": "sum",
     "table": "output/tbt_final_point_need.csv",
@@ -2359,8 +2412,7 @@
      "need": "1"
     },
     "column": "races"
-   },
-   "abs": false
+   }
   },
   {
    "token": "19.3%",
@@ -2371,6 +2423,7 @@
    "where": {},
    "column": "expr",
    "scale": 100,
+   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2391,8 +2444,7 @@
       "column": "races"
      }
     ]
-   },
-   "abs": false
+   }
   },
   {
    "token": "9",
@@ -2417,6 +2469,7 @@
    "where": {},
    "column": "expr",
    "scale": 1,
+   "abs": false,
    "expr": {
     "agg": "sum",
     "table": "output/tbt_final_point_need.csv",
@@ -2424,8 +2477,7 @@
      "need": "2"
     },
     "column": "races"
-   },
-   "abs": false
+   }
   },
   {
    "token": "16.4%",
@@ -2436,6 +2488,7 @@
    "where": {},
    "column": "expr",
    "scale": 100,
+   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2456,8 +2509,7 @@
       "column": "races"
      }
     ]
-   },
-   "abs": false
+   }
   },
   {
    "token": "2",
@@ -2482,6 +2534,7 @@
    "where": {},
    "column": "expr",
    "scale": 1,
+   "abs": false,
    "expr": {
     "agg": "sum",
     "table": "output/tbt_final_point_need.csv",
@@ -2489,8 +2542,7 @@
      "need": "3+"
     },
     "column": "races"
-   },
-   "abs": false
+   }
   },
   {
    "token": "6.7%",
@@ -2501,6 +2553,7 @@
    "where": {},
    "column": "expr",
    "scale": 100,
+   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2521,8 +2574,7 @@
       "column": "races"
      }
     ]
-   },
-   "abs": false
+   }
   },
   {
    "token": "21.7%",
@@ -2533,6 +2585,7 @@
    "where": {},
    "column": "expr",
    "scale": 100,
+   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2557,8 +2610,7 @@
       "column": "races"
      }
     ]
-   },
-   "abs": false
+   }
   },
   {
    "token": "15.4%",
@@ -2569,6 +2621,7 @@
    "where": {},
    "column": "expr",
    "scale": 100,
+   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2593,8 +2646,7 @@
       "column": "races"
      }
     ]
-   },
-   "abs": false
+   }
   },
   {
    "token": "14.2%",
@@ -2605,6 +2657,7 @@
    "where": {},
    "column": "expr",
    "scale": 100,
+   "abs": false,
    "expr": {
     "op": "/",
     "args": [
@@ -2629,8 +2682,7 @@
       "column": "races"
      }
     ]
-   },
-   "abs": false
+   }
   },
   {
    "token": "30.5%",

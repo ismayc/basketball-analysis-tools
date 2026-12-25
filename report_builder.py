@@ -258,7 +258,7 @@ def section_nav(body: str, short: dict[str, str] | None = None) -> tuple[str, st
 HUB_CARDS = {
     "jersey-height-study": (
         "46 seasons of rosters",
-        "Most of the “players are getting shorter” trend is one 2019-20 "
+        "Much of the “players are getting shorter” trend is one 2019-20 "
         "step that the same returning players show: ~75% of the net "
         "decline (95% interval 42% to 169%), timed with a league "
         "measurement rule. The jersey numbers really did shrink: the "
@@ -269,8 +269,8 @@ HUB_CARDS = {
         "The 2-for-1 adds a real possession at a small shot-quality "
         "cost, and ~+0.2 net points a quarter-end over three NBA "
         "seasons, an association rather than a controlled effect. "
-        "Holding for the last shot does not measurably lose once the "
-        "possession start is held fixed."),
+        "Whether holding for the last shot costs points is unsettled: "
+        "the answer flips sign on one thin group of possessions."),
     "tracking-study": (
         "686,381 frames of raw SportVU",
         "A 2.5–6 s per-game clock offset between tracking and "
@@ -338,18 +338,19 @@ NEW_CARDS = {
         "kicker": "4,866 games under a target-score ending",
         "headline": (
             "Under TBT settings the Elam Ending barely moves the odds of "
-            "the team ahead, and the clock-driven endings go away: a close NBA "
-            "game's last two minutes take a median of 10.2 real minutes. "
-            "How many winners it would change (about 3% in a replay), this "
-            "data cannot pin down."),
+            "the team ahead and turns off the clock that stretches a close NBA "
+            "game's last two minutes to a median of 10.2 real minutes (how long "
+            "an Elam ending would take is not measured). How many winners it "
+            "would change (about 3% in a replay), this data cannot pin down."),
     },
     "heliocentrism-study": {
         "kicker": "35,492 NBA and 6,469 WNBA games",
         "headline": (
             "NBA offenses did not become solar systems: the top creator's "
-            "per-game share went from 31.5% to 30.5% over 30 seasons, a "
-            "fall not distinguishable from zero. The WNBA was the more "
-            "concentrated league in 2026 alone."),
+            "per-game share went from 31.5% to 30.5% between the first and "
+            "last five seasons, a fall not distinguishable from zero. In 2026 "
+            "alone the WNBA's per-game share was higher, a gap that does not "
+            "hold after adjusting for 30 seasons."),
     },
     "safe-lead-study": {
         "kicker": "35,492 NBA and 6,469 WNBA games",

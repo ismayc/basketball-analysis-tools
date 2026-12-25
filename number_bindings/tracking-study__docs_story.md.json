@@ -199,6 +199,57 @@
    }
   },
   {
+   "token": "10%",
+   "sign": "",
+   "before": "m still miss some clock: up to",
+   "nth": 0,
+   "table": "output/frame_coverage.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "op": "1-",
+    "args": [
+     {
+      "op": "/",
+      "args": [
+       {
+        "agg": "sum",
+        "table": "output/frame_coverage.csv",
+        "column": "distinct",
+        "where": {
+         "game": "01.01.2016.NYK.at.CHI"
+        }
+       },
+       {
+        "agg": "sum",
+        "table": "output/frame_coverage.csv",
+        "column": "expected",
+        "where": {
+         "game": "01.01.2016.NYK.at.CHI"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "token": "23",
+   "sign": "",
+   "before": "of their game clock, and up to",
+   "nth": 0,
+   "table": "output/frame_coverage.csv",
+   "where": {
+    "game": "01.01.2016.NYK.at.CHI",
+    "period": 3
+   },
+   "column": "start_gap",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "24%",
    "sign": "",
    "before": "ssion-direction heuristic just",

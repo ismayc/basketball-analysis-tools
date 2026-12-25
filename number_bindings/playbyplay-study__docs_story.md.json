@@ -551,6 +551,34 @@
    "abs": false
   },
   {
+   "token": "0.01",
+   "sign": "+",
+   "before": "ames puts the ## interval at [",
+   "nth": 0,
+   "table": "output/window_sensitivity.csv",
+   "where": {
+    "group": "nba 2023-24",
+    "spec": "published 32-45 vs 20-32"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.47",
+   "sign": "+",
+   "before": "mes puts the ## interval at [#",
+   "nth": 0,
+   "table": "output/window_sensitivity.csv",
+   "where": {
+    "group": "nba 2023-24",
+    "spec": "published 32-45 vs 20-32"
+   },
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "0.19",
    "sign": "+",
    "before": " a gap of about the same size,",
@@ -743,7 +771,7 @@
   {
    "token": "85%",
    "sign": "",
-   "before": "team does. Sacramento leads at",
+   "before": "ento's share is the highest at",
    "nth": 0,
    "table": "output/team_2for1.csv",
    "where": {
@@ -756,7 +784,7 @@
   {
    "token": "73%",
    "sign": "",
-   "before": "ute windows, Chicago trails at",
+   "before": "at #%, Chicago's the lowest at",
    "nth": 0,
    "table": "output/team_2for1.csv",
    "where": {
@@ -851,7 +879,7 @@
   {
    "token": "78.4%",
    "sign": "",
-   "before": "not at all. The #-for# rate is",
+   "before": " shots at # or more seconds is",
    "nth": 0,
    "table": "output/quarter_2for1.csv",
    "where": {
@@ -864,7 +892,7 @@
   {
    "token": "78.0%",
    "sign": "",
-   "before": "te is #% in the first quarter,",
+   "before": "ds is #% in the first quarter,",
    "nth": 0,
    "table": "output/quarter_2for1.csv",
    "where": {

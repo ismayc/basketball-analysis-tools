@@ -43,3 +43,6 @@
 25 @ dashed outline holds the first  # the 25% guess drawn as 25 of 100 squares (dg4 caption)
 30 @ and in the last  # clock bin edge, the last 30 seconds of Q4
 1 @ ns the target was reached with  # 1:00 of Q4, the window split (fig5 caption)
+4 @ as reported by ESPN on March  # a date (ESPN article, March 4, 2020), a source citation
+4 @ change ESPN reported on March  # a date (ESPN article, March 4, 2020), a source citation
+7 @ ondary sources say it was plus  # UNVERIFIED: TBT target of leader + 7 in 2017 and 2018, per secondary sources (Wikipedia, Elam Ending); stated as unverified in the story and DATA_SOURCES.md

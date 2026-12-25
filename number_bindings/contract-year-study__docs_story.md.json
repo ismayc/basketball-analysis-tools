@@ -4,6 +4,7 @@
    "token": "0.21",
    "sign": "+",
    "before": "yers</div> <div class=\"value\">",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -18,6 +19,7 @@
    "token": "0.06",
    "sign": "+",
    "before": "n a contract year (#% interval",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -32,6 +34,7 @@
    "token": "0.36",
    "sign": "+",
    "before": "ontract year (#% interval # to",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -46,6 +49,7 @@
    "token": "0.25",
    "sign": "-",
    "before": "tars</div> <div class=\"value\">",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -60,6 +64,7 @@
    "token": "0.54",
    "sign": "-",
    "before": " boost. The interval runs from",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -74,6 +79,7 @@
    "token": "0.05",
    "sign": "+",
    "before": "t. The interval runs from # to",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -88,6 +94,7 @@
    "token": "2,921",
    "sign": "",
    "before": "ears</div> <div class=\"value\">",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -102,6 +109,7 @@
    "token": "3,185",
    "sign": "",
    "before": "sons</div> <div class=\"value\">",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -116,6 +124,7 @@
    "token": "0.21",
    "sign": "+",
    "before": "yers land above zero in both (",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -130,6 +139,7 @@
    "token": "0.37",
    "sign": "+",
    "before": "land above zero in both (# and",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -144,6 +154,7 @@
    "token": "0.25",
    "sign": "-",
    "before": "and at or below zero in both (",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -158,6 +169,7 @@
    "token": "0.34",
    "sign": "-",
    "before": "t or below zero in both (# and",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -172,6 +184,7 @@
    "token": "0.06",
    "sign": "-",
    "before": "it: the all-tier difference is",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -186,6 +199,7 @@
    "token": "0.15",
    "sign": "-",
    "before": "the all-tier difference is # (",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -200,6 +214,7 @@
    "token": "0.03",
    "sign": "+",
    "before": "all-tier difference is # (# to",
+   "nth": 0,
    "table": "output/effect_primary_python.csv",
    "where": {
     "spec": "strict",
@@ -214,6 +229,7 @@
    "token": "0.19",
    "sign": "+",
    "before": "ve zero in every version, from",
+   "nth": 0,
    "table": "output/effect_sensitivity_python.csv",
    "where": {
     "spec": "broad",
@@ -228,6 +244,7 @@
    "token": "0.29",
    "sign": "+",
    "before": "ro in every version, from # to",
+   "nth": 0,
    "table": "output/effect_sensitivity_python.csv",
    "where": {
     "spec": "strict_high_conf",
@@ -242,6 +259,7 @@
    "token": "0.39",
    "sign": "-",
    "before": "ned by honors fall further, to",
+   "nth": 0,
    "table": "output/effect_sensitivity_python.csv",
    "where": {
     "spec": "strict_honors_tier",
@@ -256,6 +274,7 @@
    "token": "0.71",
    "sign": "-",
    "before": "by honors fall further, to # (",
+   "nth": 0,
    "table": "output/effect_sensitivity_python.csv",
    "where": {
     "spec": "strict_honors_tier",
@@ -270,6 +289,7 @@
    "token": "0.08",
    "sign": "-",
    "before": "onors fall further, to # (# to",
+   "nth": 0,
    "table": "output/effect_sensitivity_python.csv",
    "where": {
     "spec": "strict_honors_tier",
@@ -283,7 +303,8 @@
   {
    "token": "1.73",
    "sign": "+",
-   "before": "s all tiers: players appear in",
+   "before": "re, contract-year players gain",
+   "nth": 0,
    "table": "output/effect_secondary_python.csv",
    "where": {
     "outcome": "games",
@@ -297,7 +318,8 @@
   {
    "token": "0.32",
    "sign": "+",
-   "before": "d their true shooting rises by",
+   "before": "n guaranteed-year players, and",
+   "nth": 0,
    "table": "output/effect_secondary_python.csv",
    "where": {
     "outcome": "ts_pct",
@@ -312,6 +334,7 @@
    "token": "20%",
    "sign": "",
    "before": "he contract-year role players,",
+   "nth": 0,
    "table": "output/effect_post_python.csv",
    "where": {
     "era": "2000-2026",
@@ -326,7 +349,8 @@
   {
    "token": "10%",
    "sign": "",
-   "before": "yed another NBA season (stars:",
+   "before": "he NBA the next season (stars:",
+   "nth": 0,
    "table": "output/effect_post_python.csv",
    "where": {
     "era": "2000-2026",
@@ -342,6 +366,7 @@
    "token": "0.02",
    "sign": "-",
    "before": "guaranteed year (role players:",
+   "nth": 0,
    "table": "output/effect_post_python.csv",
    "where": {
     "era": "2000-2026",
@@ -356,6 +381,7 @@
    "token": "0.11",
    "sign": "+",
    "before": " year (role players: # against",
+   "nth": 0,
    "table": "output/effect_post_python.csv",
    "where": {
     "era": "2000-2026",

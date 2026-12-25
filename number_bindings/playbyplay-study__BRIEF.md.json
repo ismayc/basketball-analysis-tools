@@ -323,7 +323,7 @@
   {
    "token": "0.49",
    "sign": "+",
-   "before": "th gaps survive it, own points",
+   "before": ". In ## own points survive it,",
    "nth": 0,
    "table": "output/bootstrap_restricted.csv",
    "where": {},
@@ -334,7 +334,7 @@
   {
    "token": "0.36",
    "sign": "+",
-   "before": "aps survive it, own points # [",
+   "before": " ## own points survive it, # [",
    "nth": 0,
    "table": "output/bootstrap_restricted.csv",
    "where": {},
@@ -345,7 +345,7 @@
   {
    "token": "0.64",
    "sign": "+",
-   "before": "ps survive it, own points # [#",
+   "before": "## own points survive it, # [#",
    "nth": 0,
    "table": "output/bootstrap_restricted.csv",
    "where": {},
@@ -356,7 +356,7 @@
   {
    "token": "0.24",
    "sign": "+",
-   "before": "it, own points # [# #] and net",
+   "before": "s survive it, # [# #], and net",
    "nth": 0,
    "table": "output/bootstrap_net_restricted.csv",
    "where": {},
@@ -367,7 +367,7 @@
   {
    "token": "0.03",
    "sign": "+",
-   "before": "own points # [# #] and net # [",
+   "before": "rvive it, # [# #], and net # [",
    "nth": 0,
    "table": "output/bootstrap_net_restricted.csv",
    "where": {},
@@ -378,10 +378,38 @@
   {
    "token": "0.44",
    "sign": "+",
-   "before": "wn points # [# #] and net # [#",
+   "before": "vive it, # [# #], and net # [#",
    "nth": 0,
    "table": "output/bootstrap_net_restricted.csv",
    "where": {},
+   "column": "ci_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.01",
+   "sign": "+",
+   "before": "ne once games are resampled ([",
+   "nth": 0,
+   "table": "output/window_sensitivity.csv",
+   "where": {
+    "group": "nba 2023-24",
+    "spec": "published 32-45 vs 20-32"
+   },
+   "column": "ci_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.47",
+   "sign": "+",
+   "before": "e once games are resampled ([#",
+   "nth": 0,
+   "table": "output/window_sensitivity.csv",
+   "where": {
+    "group": "nba 2023-24",
+    "spec": "published 32-45 vs 20-32"
+   },
    "column": "ci_hi",
    "scale": 1,
    "abs": false

@@ -1,3 +1,6 @@
 25  # SportVU frame rate (25 per second), a property of the source
 19 @ **Correction, October  # a date (the workload correction, October 19, 2026)
 2 @ y game, agreement stays within  # NEAR_BEST in 11_join_diagnostics.py: the 2-point band that defines a near-best lead, a setting
+85% @ y if its frames cover at least  # GAME_MIN in 09_frame_coverage.py: the whole-game clock coverage a game needs to stay in the workload, a setting
+75% @ e clock, every period at least  # PERIOD_MIN in 09_frame_coverage.py: the per-period clock coverage floor, a setting
+30 @ and every period starts within  # START_GAP_MAX in 09_frame_coverage.py: the largest allowed period-start gap in seconds, a setting

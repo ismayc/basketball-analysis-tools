@@ -124,7 +124,7 @@
   {
    "token": "25.5%",
    "sign": "",
-   "before": "s are #% of WNBA threes versus",
+   "before": " #% of WNBA threes in # versus",
    "nth": 0,
    "table": "output/wnba_league_structure.csv",
    "where": {

@@ -2,7 +2,6 @@
 25  # SportVU frame rate (25 Hz), the 25 ft/s glitch filter, and the subsample check, properties of the source or settings
 11  # tracked entities per frame (ten players and the ball), a property of the source
 29  # Hawk-Eye pose point count, an outside fact about a vendor feed
-60  # Hawk-Eye frame rate, an outside fact about a vendor feed
 636  # games in the GitHub mirror, an outside fact about the archive
 6  # approximate file size per game in the mirror (MB), an outside fact
 94  # court length in feet, a court dimension

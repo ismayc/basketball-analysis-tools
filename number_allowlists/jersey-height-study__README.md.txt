@@ -3,9 +3,6 @@
 55 @ players wearing a number above  # a jersey number named in the text, a label not a result
 6 @ t | | | Players wearing number  # a jersey number named in the text, a label not a result
 55 @ layers wearing number # | uses  # a jersey number named in the text, a label not a result
-0 @ convention is built on digits  # a jersey number named in the text, a label not a result
-5 @ nvention is built on digits #–  # a jersey number named in the text, a label not a result
-55 @ #–# which is why numbers above  # a jersey number named in the text, a label not a result
 6 @ ding**: the NBA retired number  # a jersey number named in the text, a label not a result
 55 @ entions loosened Numbers above  # a jersey number named in the text, a label not a result
 3 @ ce one of the three sits below  # a 3:1 color-contrast ratio, an accessibility setting

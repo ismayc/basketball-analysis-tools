@@ -414,7 +414,7 @@
   {
    "token": "10",
    "sign": "",
-   "before": "ata (nothing newer is public),",
+   "before": "nothing newer that is public),",
    "nth": 0,
    "table": "output/possession_validation.csv",
    "where": {},

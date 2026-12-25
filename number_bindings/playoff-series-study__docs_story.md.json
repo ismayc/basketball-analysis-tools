@@ -1184,6 +1184,36 @@
    "abs": false
   },
   {
+   "token": "1.32",
+   "sign": "-",
+   "before": "est it: their Game #s averaged",
+   "nth": 0,
+   "table": "output/break_summary.csv",
+   "where": {
+    "LEAGUE": 10,
+    "PANEL": "season_2020",
+    "METRIC": "G1_PF100"
+   },
+   "column": "MEAN",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "3",
+   "sign": "",
+   "before": " league's usual dip, from only",
+   "nth": 0,
+   "table": "output/break_summary.csv",
+   "where": {
+    "LEAGUE": 10,
+    "PANEL": "season_2020",
+    "METRIC": "G1_PF100"
+   },
+   "column": "N",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "1.55",
    "sign": "-",
    "before": "ry NBA five-season block, from",
