@@ -52,6 +52,18 @@ $PY -m pytest tests/python -q
 echo
 echo "=== cross-study identity tests (testthat) ==="
 Rscript tests/R/run_tests.R
+echo
+echo "=== player id crosswalk: table matches the snapshot and database ==="
+# The table's local checks depend on a database copy, so the check uses
+# STATS_DB or the newest ../.snapshots/stats-*.duckdb, and says SKIP
+# (never PASSED) when neither exists.
+STAT_PY=$HOME/repos/nba-statistician/.venv/bin/python
+CW_DB=${STATS_DB:-$(ls -t ../.snapshots/stats-*.duckdb 2>/dev/null | head -1)}
+if [ -n "$CW_DB" ] && [ -x "$STAT_PY" ]; then
+  STATS_DB=$CW_DB $STAT_PY -I crosswalk/player_ids.py --check
+else
+  echo "CROSSWALK SKIP: no STATS_DB, no ../.snapshots/stats-*.duckdb, or no $STAT_PY"
+fi
 
 echo
 echo "ALL FAMILY CHECKS PASS"
