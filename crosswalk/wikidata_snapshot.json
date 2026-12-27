@@ -27,7 +27,7 @@
 "bbref_id": "",
 "birth": "1996-04-15",
 "league": "wnba",
-"name": "",
+"name": "Gabrielle Ortiz",
 "player_id": "1628916",
 "qid": "Q81210384"
 },
@@ -51,7 +51,7 @@
 "bbref_id": "a/abdulka01",
 "birth": "1947-04-16",
 "league": "nba",
-"name": "",
+"name": "Kareem Abdul-Jabbar",
 "player_id": "76003",
 "qid": "Q179051"
 },
@@ -75,7 +75,7 @@
 "bbref_id": "a/abdulta01",
 "birth": "1974-11-03",
 "league": "nba",
-"name": "",
+"name": "Tariq Abdul-Wahad",
 "player_id": "1505",
 "qid": "Q1382444"
 },
@@ -315,7 +315,7 @@
 "bbref_id": "a/adebaba01",
 "birth": "1997-07-18",
 "league": "nba",
-"name": "",
+"name": "Bam Adebayo",
 "player_id": "1628389",
 "qid": "Q21620668"
 },
@@ -595,7 +595,7 @@
 "bbref_id": "a/aldrila01",
 "birth": "1985-07-19",
 "league": "nba",
-"name": "",
+"name": "LaMarcus Aldridge",
 "player_id": "200746",
 "qid": "Q316243"
 },
@@ -691,7 +691,7 @@
 "bbref_id": "a/alexatr01",
 "birth": "2003-05-02",
 "league": "nba",
-"name": "",
+"name": "Trey Alexander",
 "player_id": "1641725",
 "qid": "Q116848936"
 },
@@ -859,7 +859,7 @@
 "bbref_id": "a/allenra02",
 "birth": "1975-07-20",
 "league": "nba",
-"name": "",
+"name": "Ray Allen",
 "player_id": "951",
 "qid": "Q208623"
 },
@@ -883,7 +883,7 @@
 "bbref_id": "a/allento01",
 "birth": "1982-01-11",
 "league": "nba",
-"name": "",
+"name": "Tony Allen",
 "player_id": "2754",
 "qid": "Q443412"
 },
@@ -995,7 +995,7 @@
 "bbref_id": "a/alvarjo01",
 "birth": "1998-04-12",
 "league": "nba",
-"name": "",
+"name": "Jos\u00e9 Alvarado",
 "player_id": "1630631",
 "qid": "Q97185180"
 },
@@ -1427,7 +1427,7 @@
 "bbref_id": "a/antetgi01",
 "birth": "1994-12-06",
 "league": "nba",
-"name": "",
+"name": "Giannis Antetokounmpo",
 "player_id": "203507",
 "qid": "Q8991894"
 },
@@ -1451,7 +1451,7 @@
 "bbref_id": "a/anthoca01",
 "birth": "1984-05-29",
 "league": "nba",
-"name": "",
+"name": "Carmelo Anthony",
 "player_id": "2546",
 "qid": "Q129041"
 },
@@ -1491,7 +1491,7 @@
 "bbref_id": "a/anunoog01",
 "birth": "1997-07-17",
 "league": "nba",
-"name": "",
+"name": "OG Anunoby",
 "player_id": "1628384",
 "qid": "Q28054144"
 },
@@ -1571,7 +1571,7 @@
 "bbref_id": "a/arenagi01",
 "birth": "1982-01-06",
 "league": "nba",
-"name": "",
+"name": "Gilbert Arenas",
 "player_id": "2240",
 "qid": "Q310108"
 },
@@ -2435,7 +2435,7 @@
 "bbref_id": "b/ballla01",
 "birth": "2001-08-22",
 "league": "nba",
-"name": "",
+"name": "LaMelo Ball",
 "player_id": "1630163",
 "qid": "Q28741203"
 },
@@ -2443,7 +2443,7 @@
 "bbref_id": "b/ballli01",
 "birth": "1998-11-24",
 "league": "nba",
-"name": "",
+"name": "LiAngelo Ball",
 "player_id": "1629071",
 "qid": "Q28839762"
 },
@@ -2451,7 +2451,7 @@
 "bbref_id": "b/balllo01",
 "birth": "1997-10-27",
 "league": "nba",
-"name": "",
+"name": "Lonzo Ball",
 "player_id": "1628366",
 "qid": "Q23542695"
 },
@@ -2531,7 +2531,7 @@
 "bbref_id": "b/banksja02",
 "birth": "1998-01-16",
 "league": "nba",
-"name": "",
+"name": "James Banks III",
 "player_id": "1630791",
 "qid": "Q99574372"
 },
@@ -2659,7 +2659,7 @@
 "bbref_id": "b/barklch01",
 "birth": "1963-02-20",
 "league": "nba",
-"name": "",
+"name": "Charles Barkley",
 "player_id": "787",
 "qid": "Q192707"
 },
@@ -2723,7 +2723,7 @@
 "bbref_id": "b/barneha02",
 "birth": "1992-05-30",
 "league": "nba",
-"name": "",
+"name": "Harrison Barnes",
 "player_id": "203084",
 "qid": "Q222851"
 },
@@ -3179,7 +3179,7 @@
 "bbref_id": "b/baughda01",
 "birth": "2000-08-03",
 "league": "nba",
-"name": "",
+"name": "Damion Baugh",
 "player_id": "1641878",
 "qid": "Q100746620"
 },
@@ -3931,7 +3931,7 @@
 "bbref_id": "b/biasti01w",
 "birth": "1992-05-22",
 "league": "wnba",
-"name": "",
+"name": "Tiffany Bias",
 "player_id": "203839",
 "qid": "Q17708732"
 },
@@ -4067,7 +4067,7 @@
 "bbref_id": "b/binghma01",
 "birth": "2000-07-14",
 "league": "nba",
-"name": "",
+"name": "Marcus Bingham Jr.",
 "player_id": "1631234",
 "qid": "Q100751660"
 },
@@ -4107,7 +4107,7 @@
 "bbref_id": "b/birdla01",
 "birth": "1956-12-07",
 "league": "nba",
-"name": "",
+"name": "Larry Bird",
 "player_id": "1449",
 "qid": "Q190152"
 },
@@ -4419,7 +4419,7 @@
 "bbref_id": "b/blevike01",
 "birth": "1995-11-24",
 "league": "nba",
-"name": "",
+"name": "Keljin Blevins",
 "player_id": "1629833",
 "qid": "Q81914429"
 },
@@ -4531,7 +4531,7 @@
 "bbref_id": "b/boatwbe01",
 "birth": "1996-07-13",
 "league": "nba",
-"name": "",
+"name": "Bennie Boatwright",
 "player_id": "1629594",
 "qid": "Q73829306"
 },
@@ -5195,7 +5195,7 @@
 "bbref_id": "b/bowieta01w",
 "birth": "1981-06-03",
 "league": "wnba",
-"name": "",
+"name": "Tamara Bowie",
 "player_id": "100859",
 "qid": "Q28927733"
 },
@@ -5291,7 +5291,7 @@
 "bbref_id": "b/boyetim01w",
 "birth": "1994-10-11",
 "league": "wnba",
-"name": "",
+"name": "Imani McGee-Stafford",
 "player_id": "1627677",
 "qid": "Q23907449"
 },
@@ -5603,7 +5603,7 @@
 "bbref_id": "b/bravaci01w",
 "birth": "1989-10-14",
 "league": "wnba",
-"name": "",
+"name": "Cierra Bravard",
 "player_id": "203070",
 "qid": "Q24940698"
 },
@@ -5787,7 +5787,7 @@
 "bbref_id": "b/bridgbi01",
 "birth": "1939-04-04",
 "league": "nba",
-"name": "",
+"name": "Bill Bridges",
 "player_id": "76253",
 "qid": "Q2565064"
 },
@@ -5811,7 +5811,7 @@
 "bbref_id": "b/bridgmi01",
 "birth": "1996-08-30",
 "league": "nba",
-"name": "",
+"name": "Mikal Bridges",
 "player_id": "1628969",
 "qid": "Q23800231"
 },
@@ -6163,7 +6163,7 @@
 "bbref_id": "b/brownch02",
 "birth": "1997-02-02",
 "league": "nba",
-"name": "",
+"name": "Charlie Brown Jr.",
 "player_id": "1629718",
 "qid": "Q64985934"
 },
@@ -6331,7 +6331,7 @@
 "bbref_id": "b/brownja02",
 "birth": "1996-10-24",
 "league": "nba",
-"name": "",
+"name": "Jaylen Brown",
 "player_id": "1627759",
 "qid": "Q19664817"
 },
@@ -6675,7 +6675,7 @@
 "bbref_id": "b/brunnso01w",
 "birth": "1995-08-30",
 "league": "wnba",
-"name": "",
+"name": "Sophie Brunner",
 "player_id": "1628265",
 "qid": "Q43424036"
 },
@@ -6683,7 +6683,7 @@
 "bbref_id": "b/brunsja01",
 "birth": "1996-08-31",
 "league": "nba",
-"name": "",
+"name": "Jalen Brunson",
 "player_id": "1628973",
 "qid": "Q17305725"
 },
@@ -6755,7 +6755,7 @@
 "bbref_id": "b/bryanko01",
 "birth": "1978-08-23",
 "league": "nba",
-"name": "",
+"name": "Kobe Bryant",
 "player_id": "977",
 "qid": "Q25369"
 },
@@ -6907,7 +6907,7 @@
 "bbref_id": "b/buiebo01",
 "birth": "1999-12-07",
 "league": "nba",
-"name": "",
+"name": "Boo Buie III",
 "player_id": "1642486",
 "qid": "Q100764668"
 },
@@ -7275,7 +7275,7 @@
 "bbref_id": "b/butleal01",
 "birth": "1938-07-09",
 "league": "nba",
-"name": "",
+"name": "Al Butler",
 "player_id": "76319",
 "qid": "Q3607482"
 },
@@ -7307,7 +7307,7 @@
 "bbref_id": "b/butlehe01w",
 "birth": "1991-11-07",
 "league": "wnba",
-"name": "",
+"name": "Heather Butler",
 "player_id": "203874",
 "qid": "Q40451158"
 },
@@ -7331,7 +7331,7 @@
 "bbref_id": "b/butleji01",
 "birth": "1989-09-14",
 "league": "nba",
-"name": "",
+"name": "Jimmy Butler",
 "player_id": "202710",
 "qid": "Q498348"
 },
@@ -8291,7 +8291,7 @@
 "bbref_id": "c/cashco01",
 "birth": "1952-03-03",
 "league": "nba",
-"name": "",
+"name": "Cornelius Cash",
 "player_id": "76364",
 "qid": "Q5171327"
 },
@@ -8531,7 +8531,7 @@
 "bbref_id": "c/cechoem01w",
 "birth": "2004-07-12",
 "league": "wnba",
-"name": "",
+"name": "Emma \u010cechov\u00e1",
 "player_id": "1643488",
 "qid": "Q134731487"
 },
@@ -9235,7 +9235,7 @@
 "bbref_id": "c/clarkjo01",
 "birth": "1992-06-07",
 "league": "nba",
-"name": "",
+"name": "Jordan Clarkson",
 "player_id": "203903",
 "qid": "Q17302809"
 },
@@ -9539,7 +9539,7 @@
 "bbref_id": "c/cokermo01w",
 "birth": "1982-11-28",
 "league": "wnba",
-"name": "",
+"name": "Monique Coker",
 "player_id": "100958",
 "qid": "Q24577071"
 },
@@ -10699,7 +10699,7 @@
 "bbref_id": "c/crockda01w",
 "birth": "1981-02-11",
 "league": "wnba",
-"name": "",
+"name": "Danielle Crockrom",
 "player_id": "100730",
 "qid": "Q17180721"
 },
@@ -10947,7 +10947,7 @@
 "bbref_id": "c/cunnica01",
 "birth": "2001-09-25",
 "league": "nba",
-"name": "",
+"name": "Cade Cunningham",
 "player_id": "1630595",
 "qid": "Q65030944"
 },
@@ -11099,7 +11099,7 @@
 "bbref_id": "c/curryst01",
 "birth": "1988-03-14",
 "league": "nba",
-"name": "",
+"name": "Stephen Curry",
 "player_id": "201939",
 "qid": "Q352159"
 },
@@ -11459,7 +11459,7 @@
 "bbref_id": "d/davisan02",
 "birth": "1993-03-11",
 "league": "nba",
-"name": "",
+"name": "Anthony Davis",
 "player_id": "203076",
 "qid": "Q317008"
 },
@@ -13331,7 +13331,7 @@
 "bbref_id": "d/drumman01",
 "birth": "1993-08-10",
 "league": "nba",
-"name": "",
+"name": "Andre Drummond",
 "player_id": "203083",
 "qid": "Q493115"
 },
@@ -13523,7 +13523,7 @@
 "bbref_id": "d/duncati01",
 "birth": "1976-04-25",
 "league": "nba",
-"name": "",
+"name": "Tim Duncan",
 "player_id": "1495",
 "qid": "Q193020"
 },
@@ -13635,7 +13635,7 @@
 "bbref_id": "d/duranke01",
 "birth": "1988-09-29",
 "league": "nba",
-"name": "",
+"name": "Kevin Durant",
 "player_id": "201142",
 "qid": "Q29545"
 },
@@ -13731,7 +13731,7 @@
 "bbref_id": "d/dydekma01w",
 "birth": "1974-04-28",
 "league": "wnba",
-"name": "",
+"name": "Margo Dydek",
 "player_id": "100239",
 "qid": "Q2468364"
 },
@@ -13939,7 +13939,7 @@
 "bbref_id": "e/edgecvj01",
 "birth": "2005-07-30",
 "league": "nba",
-"name": "",
+"name": "VJ Edgecombe",
 "player_id": "1642845",
 "qid": "Q123533017"
 },
@@ -14163,7 +14163,7 @@
 "bbref_id": "e/eganjo01",
 "birth": "1939-01-31",
 "league": "nba",
-"name": "",
+"name": "Johnny Egan",
 "player_id": "76647",
 "qid": "Q3559659"
 },
@@ -14299,7 +14299,7 @@
 "bbref_id": "e/ellenaa01w",
 "birth": "1992-07-19",
 "league": "wnba",
-"name": "",
+"name": "Aaryn Ellenberg",
 "player_id": "203876",
 "qid": "Q28927769"
 },
@@ -14467,7 +14467,7 @@
 "bbref_id": "e/elsonfr01",
 "birth": "1976-02-28",
 "league": "nba",
-"name": "",
+"name": "Francisco Elson",
 "player_id": "1922",
 "qid": "Q739832"
 },
@@ -14651,7 +14651,7 @@
 "bbref_id": "e/eppsma01w",
 "birth": "1995-06-06",
 "league": "wnba",
-"name": "",
+"name": "Makayla Epps",
 "player_id": "1628300",
 "qid": "Q29937952"
 },
@@ -14707,7 +14707,7 @@
 "bbref_id": "e/ervinju01",
 "birth": "1950-02-22",
 "league": "nba",
-"name": "",
+"name": "Julius Erving",
 "player_id": "76681",
 "qid": "Q209921"
 },
@@ -14723,7 +14723,7 @@
 "bbref_id": "e/eschmev01",
 "birth": "1975-05-30",
 "league": "nba",
-"name": "",
+"name": "Evan Eschmeyer",
 "player_id": "1915",
 "qid": "Q3735165"
 },
@@ -14867,7 +14867,7 @@
 "bbref_id": "e/evansre01",
 "birth": "1980-05-18",
 "league": "nba",
-"name": "",
+"name": "Reggie Evans",
 "player_id": "2501",
 "qid": "Q2561832"
 },
@@ -15483,7 +15483,7 @@
 "bbref_id": "f/figuelj01",
 "birth": "1998-03-28",
 "league": "nba",
-"name": "",
+"name": "LJ Figueroa",
 "player_id": "1630835",
 "qid": "Q100788279"
 },
@@ -15971,7 +15971,7 @@
 "bbref_id": "f/fordst01w",
 "birth": "1969-01-14",
 "league": "wnba",
-"name": "",
+"name": "Stacey Ford",
 "player_id": "100599",
 "qid": "Q16608373"
 },
@@ -17075,7 +17075,7 @@
 "bbref_id": "g/garneke01",
 "birth": "1976-05-19",
 "league": "nba",
-"name": "",
+"name": "Kevin Garnett",
 "player_id": "708",
 "qid": "Q189240"
 },
@@ -17131,7 +17131,7 @@
 "bbref_id": "g/garrema01",
 "birth": "1998-11-09",
 "league": "nba",
-"name": "",
+"name": "Marcus Garrett",
 "player_id": "1630585",
 "qid": "Q58090075"
 },
@@ -17219,7 +17219,7 @@
 "bbref_id": "g/gasolpa01",
 "birth": "1980-07-06",
 "league": "nba",
-"name": "",
+"name": "Pau Gasol",
 "player_id": "2200",
 "qid": "Q193052"
 },
@@ -17291,7 +17291,7 @@
 "bbref_id": "g/gaydeco01w",
 "birth": "1971-05-11",
 "league": "wnba",
-"name": "",
+"name": "Cornelia Gayden",
 "player_id": "100515",
 "qid": "Q27835154"
 },
@@ -17459,7 +17459,7 @@
 "bbref_id": "g/gervige01",
 "birth": "1952-04-27",
 "league": "nba",
-"name": "",
+"name": "George Gervin",
 "player_id": "76804",
 "qid": "Q352110"
 },
@@ -17619,7 +17619,7 @@
 "bbref_id": "g/gilgesh01",
 "birth": "1998-07-12",
 "league": "nba",
-"name": "",
+"name": "Shai Gilgeous-Alexander",
 "player_id": "1628983",
 "qid": "Q32860369"
 },
@@ -17627,7 +17627,7 @@
 "bbref_id": "g/gillan01",
 "birth": "1992-10-17",
 "league": "nba",
-"name": "",
+"name": "Anthony Gill",
 "player_id": "1630264",
 "qid": "Q21621362"
 },
@@ -17659,7 +17659,7 @@
 "bbref_id": "g/gillefr01",
 "birth": "1997-06-14",
 "league": "nba",
-"name": "",
+"name": "Freddie Gillespie",
 "player_id": "1630273",
 "qid": "Q84598809"
 },
@@ -18163,7 +18163,7 @@
 "bbref_id": "g/gorecha01w",
 "birth": "1996-11-13",
 "league": "wnba",
-"name": "",
+"name": "Haley Gorecki",
 "player_id": "1630110",
 "qid": "Q90932426"
 },
@@ -18299,7 +18299,7 @@
 "bbref_id": "g/grahama01w",
 "birth": "1970-12-18",
 "league": "wnba",
-"name": "",
+"name": "Margo Graham",
 "player_id": "100289",
 "qid": "Q40451127"
 },
@@ -18403,7 +18403,7 @@
 "bbref_id": "g/granter01w",
 "birth": "1984-06-13",
 "league": "wnba",
-"name": "",
+"name": "Erin Grant",
 "player_id": "200709",
 "qid": "Q27553640"
 },
@@ -19419,7 +19419,7 @@
 "bbref_id": "g/guyky01",
 "birth": "1997-08-11",
 "league": "nba",
-"name": "",
+"name": "Kyle Guy",
 "player_id": "1629657",
 "qid": "Q27909430"
 },
@@ -19779,7 +19779,7 @@
 "bbref_id": "h/hamilda02",
 "birth": "1995-08-08",
 "league": "nba",
-"name": "",
+"name": "Daniel Hamilton",
 "player_id": "1627772",
 "qid": "Q25190434"
 },
@@ -19795,7 +19795,7 @@
 "bbref_id": "h/hamiljo02",
 "birth": "1990-10-06",
 "league": "nba",
-"name": "",
+"name": "Jordan Hamilton",
 "player_id": "202706",
 "qid": "Q1703620"
 },
@@ -20155,7 +20155,7 @@
 "bbref_id": "h/hardeja01",
 "birth": "1989-08-26",
 "league": "nba",
-"name": "",
+"name": "James Harden",
 "player_id": "201935",
 "qid": "Q136678"
 },
@@ -20163,7 +20163,7 @@
 "bbref_id": "h/hardili01w",
 "birth": "1984-06-12",
 "league": "wnba",
-"name": "",
+"name": "Lindsey Harding",
 "player_id": "201046",
 "qid": "Q275788"
 },
@@ -20523,7 +20523,7 @@
 "bbref_id": "h/harrijo01",
 "birth": "1991-09-06",
 "league": "nba",
-"name": "",
+"name": "Joe Harris",
 "player_id": "203925",
 "qid": "Q16227291"
 },
@@ -20947,7 +20947,7 @@
 "bbref_id": "h/hawkimi01",
 "birth": "1972-10-28",
 "league": "nba",
-"name": "",
+"name": "Michael Hawkins",
 "player_id": "1138",
 "qid": "Q2345897"
 },
@@ -21523,7 +21523,7 @@
 "bbref_id": "h/hernaju01",
 "birth": "1995-09-28",
 "league": "nba",
-"name": "",
+"name": "Juan Hernang\u00f3mez",
 "player_id": "1627823",
 "qid": "Q18644229"
 },
@@ -21531,7 +21531,7 @@
 "bbref_id": "h/hernawi01",
 "birth": "1994-05-27",
 "league": "nba",
-"name": "",
+"name": "Willy Hernang\u00f3mez",
 "player_id": "1626195",
 "qid": "Q1554023"
 },
@@ -21819,7 +21819,7 @@
 "bbref_id": "h/hillcl01",
 "birth": "1938-04-24",
 "league": "nba",
-"name": "",
+"name": "Cleo Hill",
 "player_id": "77025",
 "qid": "Q2919387"
 },
@@ -21827,7 +21827,7 @@
 "bbref_id": "h/hillcl01",
 "birth": "1938-05-24",
 "league": "nba",
-"name": "",
+"name": "Cleo Hill",
 "player_id": "77025",
 "qid": "Q2919387"
 },
@@ -21835,7 +21835,7 @@
 "bbref_id": "h/hillec01w",
 "birth": "1971-07-06",
 "league": "wnba",
-"name": "",
+"name": "E.C. Hill",
 "player_id": "100452",
 "qid": "Q40451170"
 },
@@ -22211,7 +22211,7 @@
 "bbref_id": "h/holidjr01",
 "birth": "1990-06-12",
 "league": "nba",
-"name": "",
+"name": "Jrue Holiday",
 "player_id": "201950",
 "qid": "Q622213"
 },
@@ -22323,7 +22323,7 @@
 "bbref_id": "h/holliro01",
 "birth": "1995-01-03",
 "league": "nba",
-"name": "",
+"name": "Rondae Hollis-Jefferson",
 "player_id": "1626178",
 "qid": "Q17306022"
 },
@@ -22635,7 +22635,7 @@
 "bbref_id": "h/horfoal01",
 "birth": "1986-06-03",
 "league": "nba",
-"name": "",
+"name": "Al Horford",
 "player_id": "201143",
 "qid": "Q521931"
 },
@@ -22683,7 +22683,7 @@
 "bbref_id": "h/hornro01",
 "birth": "1938-05-24",
 "league": "nba",
-"name": "",
+"name": "Ron Horn",
 "player_id": "77058",
 "qid": "Q3940970"
 },
@@ -22827,7 +22827,7 @@
 "bbref_id": "h/howardw01",
 "birth": "1985-12-08",
 "league": "nba",
-"name": "",
+"name": "Dwight Howard",
 "player_id": "2730",
 "qid": "Q25278"
 },
@@ -22955,7 +22955,7 @@
 "bbref_id": "h/hsuab01w",
 "birth": "2001-03-22",
 "league": "wnba",
-"name": "",
+"name": "Abbey Hsu",
 "player_id": "1642314",
 "qid": "Q119558017"
 },
@@ -23019,7 +23019,7 @@
 "bbref_id": "h/huertma01",
 "birth": "1983-05-25",
 "league": "nba",
-"name": "",
+"name": "Marcelinho Huertas",
 "player_id": "1626273",
 "qid": "Q716480"
 },
@@ -23227,7 +23227,7 @@
 "bbref_id": "h/huntech03",
 "birth": "2001-04-08",
 "league": "nba",
-"name": "",
+"name": "Chase Hunter",
 "player_id": "1642936",
 "qid": "Q100806683"
 },
@@ -23595,7 +23595,7 @@
 "bbref_id": "i/iuzzomi01",
 "birth": "1968-01-22",
 "league": "nba",
-"name": "",
+"name": "Mike Iuzzolino",
 "player_id": "77098",
 "qid": "Q3857412"
 },
@@ -23611,7 +23611,7 @@
 "bbref_id": "i/iversal01",
 "birth": "1975-06-07",
 "league": "nba",
-"name": "",
+"name": "Allen Iverson",
 "player_id": "947",
 "qid": "Q190094"
 },
@@ -23651,7 +23651,7 @@
 "bbref_id": "i/iwundwe01",
 "birth": "1994-12-20",
 "league": "nba",
-"name": "",
+"name": "Wes Iwundu",
 "player_id": "1628411",
 "qid": "Q30128275"
 },
@@ -24363,7 +24363,7 @@
 "bbref_id": "j/jeannbu01",
 "birth": "1917-09-15",
 "league": "nba",
-"name": "",
+"name": "Buddy Jeannette",
 "player_id": "77125",
 "qid": "Q282290"
 },
@@ -25003,7 +25003,7 @@
 "bbref_id": "j/johnsge01",
 "birth": "1947-06-19",
 "league": "nba",
-"name": "",
+"name": "George E. Johnson",
 "player_id": "77147",
 "qid": "Q373964"
 },
@@ -25555,7 +25555,7 @@
 "bbref_id": "j/jokicni01",
 "birth": "1995-02-19",
 "league": "nba",
-"name": "",
+"name": "Nikola Joki\u0107",
 "player_id": "203999",
 "qid": "Q17281073"
 },
@@ -26163,7 +26163,7 @@
 "bbref_id": "j/jonesst01w",
 "birth": "1998-07-10",
 "league": "wnba",
-"name": "",
+"name": "Stephanie Jones",
 "player_id": "1630120",
 "qid": "Q107012615"
 },
@@ -26531,7 +26531,7 @@
 "bbref_id": "k/kanteen01",
 "birth": "1992-05-20",
 "league": "nba",
-"name": "",
+"name": "Enes Kanter Freedom",
 "player_id": "202683",
 "qid": "Q715618"
 },
@@ -26803,7 +26803,7 @@
 "bbref_id": "k/kellymi02",
 "birth": "2003-01-26",
 "league": "nba",
-"name": "",
+"name": "Miles Kelly",
 "player_id": "1642939",
 "qid": "Q133189745"
 },
@@ -26955,7 +26955,7 @@
 "bbref_id": "k/kerrst01",
 "birth": "1965-09-27",
 "league": "nba",
-"name": "",
+"name": "Steve Kerr",
 "player_id": "70",
 "qid": "Q523630"
 },
@@ -26995,7 +26995,7 @@
 "bbref_id": "k/keybr01",
 "birth": "1997-02-14",
 "league": "nba",
-"name": "",
+"name": "Braxton Key",
 "player_id": "1630296",
 "qid": "Q63069483"
 },
@@ -27043,7 +27043,7 @@
 "bbref_id": "k/kiddja01",
 "birth": "1973-03-23",
 "league": "nba",
-"name": "",
+"name": "Jason Kidd",
 "player_id": "467",
 "qid": "Q221341"
 },
@@ -27051,7 +27051,7 @@
 "bbref_id": "k/kiddst01",
 "birth": "1992-03-18",
 "league": "nba",
-"name": "",
+"name": "Stanton Kidd",
 "player_id": "1629742",
 "qid": "Q36293640"
 },
@@ -27083,7 +27083,7 @@
 "bbref_id": "k/kileyja01",
 "birth": "1929-01-05",
 "league": "nba",
-"name": "",
+"name": "Jack Kiley",
 "player_id": "77256",
 "qid": "Q3805605"
 },
@@ -27179,7 +27179,7 @@
 "bbref_id": "k/kingbsu01w",
 "birth": "1981-07-27",
 "league": "wnba",
-"name": "",
+"name": "Susan King Borchardt",
 "player_id": "101078",
 "qid": "Q13562612"
 },
@@ -27267,7 +27267,7 @@
 "bbref_id": "k/kinglo02",
 "birth": "1999-04-06",
 "league": "nba",
-"name": "",
+"name": "Louis King",
 "player_id": "1629663",
 "qid": "Q56282101"
 },
@@ -27387,7 +27387,7 @@
 "bbref_id": "k/kistldo01",
 "birth": "1938-03-21",
 "league": "nba",
-"name": "",
+"name": "Doug Kistler",
 "player_id": "77279",
 "qid": "Q5300636"
 },
@@ -27435,7 +27435,7 @@
 "bbref_id": "k/klebima01",
 "birth": "1992-01-29",
 "league": "nba",
-"name": "",
+"name": "Maxi Kleber",
 "player_id": "1628467",
 "qid": "Q1476337"
 },
@@ -27667,7 +27667,7 @@
 "bbref_id": "k/kojisdo01",
 "birth": "1939-01-15",
 "league": "nba",
-"name": "",
+"name": "Don Kojis",
 "player_id": "77295",
 "qid": "Q2330697"
 },
@@ -27675,7 +27675,7 @@
 "bbref_id": "k/kojisdo01",
 "birth": "1939-07-15",
 "league": "nba",
-"name": "",
+"name": "Don Kojis",
 "player_id": "77295",
 "qid": "Q2330697"
 },
@@ -28051,7 +28051,7 @@
 "bbref_id": "k/kubikni01w",
 "birth": "1978-03-01",
 "league": "wnba",
-"name": "",
+"name": "Nicole Kubik",
 "player_id": "100477",
 "qid": "Q19561103"
 },
@@ -28195,7 +28195,7 @@
 "bbref_id": "k/kuzmaky01",
 "birth": "1995-07-24",
 "league": "nba",
-"name": "",
+"name": "Kyle Kuzma",
 "player_id": "1628398",
 "qid": "Q30063347"
 },
@@ -28643,7 +28643,7 @@
 "bbref_id": "l/laresyo01",
 "birth": "1938-07-18",
 "league": "nba",
-"name": "",
+"name": "York Larese",
 "player_id": "77339",
 "qid": "Q4022896"
 },
@@ -29067,7 +29067,7 @@
 "bbref_id": "l/leehy01",
 "birth": "2000-10-23",
 "league": "nba",
-"name": "",
+"name": "Lee Hyun-jung",
 "player_id": "1643876",
 "qid": "Q104416379"
 },
@@ -29203,7 +29203,7 @@
 "bbref_id": "l/lendeya01",
 "birth": "2002-09-30",
 "league": "nba",
-"name": "",
+"name": "Yaxel Lendeborg",
 "player_id": "1642865",
 "qid": "Q131991030"
 },
@@ -29587,7 +29587,7 @@
 "bbref_id": "l/lillada01",
 "birth": "1990-07-15",
 "league": "nba",
-"name": "",
+"name": "Damian Lillard",
 "player_id": "203081",
 "qid": "Q622308"
 },
@@ -29835,7 +29835,7 @@
 "bbref_id": "l/loftoke01",
 "birth": "2002-08-14",
 "league": "nba",
-"name": "",
+"name": "Kenneth Lofton Jr.",
 "player_id": "1631254",
 "qid": "Q107178269"
 },
@@ -29931,7 +29931,7 @@
 "bbref_id": "l/lopezbr01",
 "birth": "1988-04-01",
 "league": "nba",
-"name": "",
+"name": "Brook Lopez",
 "player_id": "201572",
 "qid": "Q460131"
 },
@@ -30075,7 +30075,7 @@
 "bbref_id": "l/lovest01",
 "birth": "1949-04-09",
 "league": "nba",
-"name": "",
+"name": "Stan Love",
 "player_id": "77413",
 "qid": "Q3968108"
 },
@@ -30195,7 +30195,7 @@
 "bbref_id": "l/luckepa01w",
 "birth": "1975-05-14",
 "league": "wnba",
-"name": "",
+"name": "Pat Luckey",
 "player_id": "100675",
 "qid": "Q16587525"
 },
@@ -30235,7 +30235,7 @@
 "bbref_id": "l/luisrj01",
 "birth": "2002-11-27",
 "league": "nba",
-"name": "",
+"name": "RJ Luis Jr.",
 "player_id": "1642961",
 "qid": "Q132889073"
 },
@@ -30843,7 +30843,7 @@
 "bbref_id": "m/malonka01",
 "birth": "1963-07-24",
 "league": "nba",
-"name": "",
+"name": "Karl Malone",
 "player_id": "252",
 "qid": "Q199896"
 },
@@ -30859,7 +30859,7 @@
 "bbref_id": "m/malonmo01",
 "birth": "1955-03-23",
 "league": "nba",
-"name": "",
+"name": "Moses Malone",
 "player_id": "77449",
 "qid": "Q316179"
 },
@@ -30963,7 +30963,7 @@
 "bbref_id": "m/mannini01",
 "birth": "2001-03-14",
 "league": "nba",
-"name": "",
+"name": "Nico Mannion",
 "player_id": "1630185",
 "qid": "Q28839789"
 },
@@ -31803,7 +31803,7 @@
 "bbref_id": "m/maxeyty01",
 "birth": "2000-11-04",
 "league": "nba",
-"name": "",
+"name": "Tyrese Maxey",
 "player_id": "1630178",
 "qid": "Q62860683"
 },
@@ -32043,7 +32043,7 @@
 "bbref_id": "m/mcbrimi01",
 "birth": "2000-09-08",
 "league": "nba",
-"name": "",
+"name": "Miles McBride",
 "player_id": "1630540",
 "qid": "Q100881311"
 },
@@ -32315,7 +32315,7 @@
 "bbref_id": "m/mcconjo01",
 "birth": "1930-04-09",
 "league": "nba",
-"name": "",
+"name": "John McConathy",
 "player_id": "77513",
 "qid": "Q4266611"
 },
@@ -32547,7 +32547,7 @@
 "bbref_id": "m/mcderdo01",
 "birth": "1992-01-03",
 "league": "nba",
-"name": "",
+"name": "Doug McDermott",
 "player_id": "203926",
 "qid": "Q732350"
 },
@@ -32643,7 +32643,7 @@
 "bbref_id": "m/mcgeeja01",
 "birth": "1988-01-19",
 "league": "nba",
-"name": "",
+"name": "JaVale McGee",
 "player_id": "201580",
 "qid": "Q553512"
 },
@@ -32659,7 +32659,7 @@
 "bbref_id": "m/mcgeepa01w",
 "birth": "1962-12-01",
 "league": "wnba",
-"name": "",
+"name": "Pamela McGee",
 "player_id": "100020",
 "qid": "Q2475483"
 },
@@ -32723,7 +32723,7 @@
 "bbref_id": "m/mcgratr01",
 "birth": "1979-05-24",
 "league": "nba",
-"name": "",
+"name": "Tracy McGrady",
 "player_id": "1503",
 "qid": "Q202295"
 },
@@ -32739,7 +32739,7 @@
 "bbref_id": "m/mcgrica01",
 "birth": "1997-09-30",
 "league": "nba",
-"name": "",
+"name": "Cam McGriff",
 "player_id": "1630787",
 "qid": "Q96361372"
 },
@@ -33531,7 +33531,7 @@
 "bbref_id": "m/middlkh01",
 "birth": "1991-08-12",
 "league": "nba",
-"name": "",
+"name": "Khris Middleton",
 "player_id": "203114",
 "qid": "Q558663"
 },
@@ -33747,7 +33747,7 @@
 "bbref_id": "m/millebo03",
 "birth": "2003-05-01",
 "league": "nba",
-"name": "",
+"name": "Kevin Miller Jr.",
 "player_id": "1643634",
 "qid": "Q137893068"
 },
@@ -33915,7 +33915,7 @@
 "bbref_id": "m/millere01",
 "birth": "1965-08-24",
 "league": "nba",
-"name": "",
+"name": "Reggie Miller",
 "player_id": "397",
 "qid": "Q270966"
 },
@@ -33931,7 +33931,7 @@
 "bbref_id": "m/millnse01",
 "birth": "2000-06-29",
 "league": "nba",
-"name": "",
+"name": "Setric Millner Jr.",
 "player_id": "1641982",
 "qid": "Q100884561"
 },
@@ -34147,7 +34147,7 @@
 "bbref_id": "m/mitchda01",
 "birth": "1998-09-05",
 "league": "nba",
-"name": "",
+"name": "Davion Mitchell",
 "player_id": "1630558",
 "qid": "Q100885338"
 },
@@ -34163,7 +34163,7 @@
 "bbref_id": "m/mitchdo01",
 "birth": "1996-09-07",
 "league": "nba",
-"name": "",
+"name": "Donovan Mitchell",
 "player_id": "1628378",
 "qid": "Q30122104"
 },
@@ -34883,7 +34883,7 @@
 "bbref_id": "m/moranja01",
 "birth": "1999-08-10",
 "league": "nba",
-"name": "",
+"name": "Ja Morant",
 "player_id": "1629630",
 "qid": "Q59656031"
 },
@@ -35211,7 +35211,7 @@
 "bbref_id": "m/motlejo01",
 "birth": "1995-05-04",
 "league": "nba",
-"name": "",
+"name": "Johnathan Motley",
 "player_id": "1628405",
 "qid": "Q27978936"
 },
@@ -35307,7 +35307,7 @@
 "bbref_id": "m/muldrte01w",
 "birth": "1995-12-16",
 "league": "wnba",
-"name": "",
+"name": "Teana Muldrow",
 "player_id": "1628911",
 "qid": "Q107213686"
 },
@@ -35347,7 +35347,7 @@
 "bbref_id": "m/mulleby01",
 "birth": "1989-02-14",
 "league": "nba",
-"name": "",
+"name": "Byron Mullens",
 "player_id": "201957",
 "qid": "Q926337"
 },
@@ -35883,7 +35883,7 @@
 "bbref_id": "n/nashst01",
 "birth": "1974-02-07",
 "league": "nba",
-"name": "",
+"name": "Steve Nash",
 "player_id": "959",
 "qid": "Q192955"
 },
@@ -36371,7 +36371,7 @@
 "bbref_id": "n/ngoyna01",
 "birth": "2004-07-13",
 "league": "nba",
-"name": "",
+"name": "Narcisse Ngoy",
 "player_id": "1643712",
 "qid": "Q135244552"
 },
@@ -36683,7 +36683,7 @@
 "bbref_id": "n/nollela01",
 "birth": "2000-03-05",
 "league": "nba",
-"name": "",
+"name": "Landers Nolley II",
 "player_id": "1641805",
 "qid": "Q78170396"
 },
@@ -36843,7 +36843,7 @@
 "bbref_id": "n/nowitdi01",
 "birth": "1978-06-19",
 "league": "nba",
-"name": "",
+"name": "Dirk Nowitzki",
 "player_id": "1717",
 "qid": "Q44068"
 },
@@ -36883,7 +36883,7 @@
 "bbref_id": "n/nunnke01",
 "birth": "1995-08-03",
 "league": "nba",
-"name": "",
+"name": "Kendrick Nunn",
 "player_id": "1629134",
 "qid": "Q16228709"
 },
@@ -37323,7 +37323,7 @@
 "bbref_id": "o/okonkam01w",
 "birth": "1996-08-26",
 "league": "wnba",
-"name": "",
+"name": "Amy Okonkwo",
 "player_id": "1629539",
 "qid": "Q107567861"
 },
@@ -37403,7 +37403,7 @@
 "bbref_id": "o/olajuha01",
 "birth": "1963-01-21",
 "league": "nba",
-"name": "",
+"name": "Hakeem Olajuwon",
 "player_id": "165",
 "qid": "Q273256"
 },
@@ -37603,7 +37603,7 @@
 "bbref_id": "o/onealsh01",
 "birth": "1972-03-06",
 "league": "nba",
-"name": "",
+"name": "Shaquille O'Neal",
 "player_id": "406",
 "qid": "Q169452"
 },
@@ -37787,7 +37787,7 @@
 "bbref_id": "o/osborch01",
 "birth": "1939-01-21",
 "league": "nba",
-"name": "",
+"name": "Chuck Osborne",
 "player_id": "77772",
 "qid": "Q5768412"
 },
@@ -38595,7 +38595,7 @@
 "bbref_id": "p/paulch01",
 "birth": "1985-05-06",
 "league": "nba",
-"name": "",
+"name": "Chris Paul",
 "player_id": "101108",
 "qid": "Q46040"
 },
@@ -38723,7 +38723,7 @@
 "bbref_id": "p/paytoga01",
 "birth": "1968-07-23",
 "league": "nba",
-"name": "",
+"name": "Gary Payton",
 "player_id": "56",
 "qid": "Q309872"
 },
@@ -38731,7 +38731,7 @@
 "bbref_id": "p/paytoga02",
 "birth": "1992-12-01",
 "league": "nba",
-"name": "",
+"name": "Gary Payton II",
 "player_id": "1627780",
 "qid": "Q19979256"
 },
@@ -38739,7 +38739,7 @@
 "bbref_id": "p/paytome01",
 "birth": "1926-07-16",
 "league": "nba",
-"name": "",
+"name": "Mel Payton",
 "player_id": "77824",
 "qid": "Q3854073"
 },
@@ -39099,7 +39099,7 @@
 "bbref_id": "p/peteral01w",
 "birth": "1995-06-20",
 "league": "wnba",
-"name": "",
+"name": "Alexis Peterson",
 "player_id": "1628284",
 "qid": "Q43424212"
 },
@@ -39355,7 +39355,7 @@
 "bbref_id": "p/phillga01",
 "birth": "1939-12-07",
 "league": "nba",
-"name": "",
+"name": "Gary Phillips",
 "player_id": "77855",
 "qid": "Q1747218"
 },
@@ -39419,7 +39419,7 @@
 "bbref_id": "p/pickeja01",
 "birth": "1997-12-24",
 "league": "nba",
-"name": "",
+"name": "Jamorko Pickett",
 "player_id": "1630691",
 "qid": "Q100900865"
 },
@@ -39435,7 +39435,7 @@
 "bbref_id": "p/piercpa01",
 "birth": "1977-10-13",
 "league": "nba",
-"name": "",
+"name": "Paul Pierce",
 "player_id": "1718",
 "qid": "Q121647"
 },
@@ -39659,7 +39659,7 @@
 "bbref_id": "p/plumlma01",
 "birth": "1990-03-05",
 "league": "nba",
-"name": "",
+"name": "Mason Plumlee",
 "player_id": "203486",
 "qid": "Q6783608"
 },
@@ -39707,7 +39707,7 @@
 "bbref_id": "p/podzibr01",
 "birth": "2003-02-25",
 "league": "nba",
-"name": "",
+"name": "Brandin Podziemski",
 "player_id": "1641764",
 "qid": "Q116360316"
 },
@@ -39971,7 +39971,7 @@
 "bbref_id": "p/porteke02",
 "birth": "2000-05-04",
 "league": "nba",
-"name": "",
+"name": "Kevin Porter Jr.",
 "player_id": "1629645",
 "qid": "Q58974788"
 },
@@ -40003,7 +40003,7 @@
 "bbref_id": "p/portibo01",
 "birth": "1995-02-10",
 "league": "nba",
-"name": "",
+"name": "Bobby Portis",
 "player_id": "1626171",
 "qid": "Q19667582"
 },
@@ -40019,7 +40019,7 @@
 "bbref_id": "p/porzikr01",
 "birth": "1995-08-02",
 "league": "nba",
-"name": "",
+"name": "Kristaps Porzi\u0146\u0123is",
 "player_id": "204001",
 "qid": "Q14834367"
 },
@@ -40131,7 +40131,7 @@
 "bbref_id": "p/poweljo01",
 "birth": "1983-01-25",
 "league": "nba",
-"name": "",
+"name": "Josh Powell",
 "player_id": "2694",
 "qid": "Q204285"
 },
@@ -40171,7 +40171,7 @@
 "bbref_id": "p/powelno01",
 "birth": "1993-05-25",
 "league": "nba",
-"name": "",
+"name": "Norman Powell",
 "player_id": "1626181",
 "qid": "Q16661017"
 },
@@ -40699,7 +40699,7 @@
 "bbref_id": "q/quinejj01w",
 "birth": "2002-10-24",
 "league": "wnba",
-"name": "",
+"name": "JJ Quinerly",
 "player_id": "1642808",
 "qid": "Q119560878"
 },
@@ -40795,7 +40795,7 @@
 "bbref_id": "r/radjadi01",
 "birth": "1967-04-24",
 "league": "nba",
-"name": "",
+"name": "Dino Ra\u0111a",
 "player_id": "129",
 "qid": "Q142214"
 },
@@ -41067,7 +41067,7 @@
 "bbref_id": "r/ranzisa01",
 "birth": "1927-06-21",
 "league": "nba",
-"name": "",
+"name": "Sam Ranzino",
 "player_id": "77912",
 "qid": "Q3946349"
 },
@@ -41907,7 +41907,7 @@
 "bbref_id": "r/richawi02",
 "birth": "2002-12-24",
 "league": "nba",
-"name": "",
+"name": "Will Richard",
 "player_id": "1642954",
 "qid": "Q133189753"
 },
@@ -41955,7 +41955,7 @@
 "bbref_id": "r/rideris01",
 "birth": "1971-03-12",
 "league": "nba",
-"name": "",
+"name": "Isaiah Rider",
 "player_id": "375",
 "qid": "Q2561495"
 },
@@ -42043,7 +42043,7 @@
 "bbref_id": "r/rileypa01",
 "birth": "1945-03-20",
 "league": "nba",
-"name": "",
+"name": "Pat Riley",
 "player_id": "77962",
 "qid": "Q335762"
 },
@@ -42155,7 +42155,7 @@
 "bbref_id": "r/riverdo01",
 "birth": "1961-10-13",
 "league": "nba",
-"name": "",
+"name": "Doc Rivers",
 "player_id": "470",
 "qid": "Q352093"
 },
@@ -42283,7 +42283,7 @@
 "bbref_id": "r/roberos01",
 "birth": "1938-11-24",
 "league": "nba",
-"name": "",
+"name": "Oscar Robertson",
 "player_id": "600015",
 "qid": "Q17717"
 },
@@ -42419,7 +42419,7 @@
 "bbref_id": "r/robinda01",
 "birth": "1965-08-06",
 "league": "nba",
-"name": "",
+"name": "David Robinson",
 "player_id": "764",
 "qid": "Q211876"
 },
@@ -42435,7 +42435,7 @@
 "bbref_id": "r/robinde01",
 "birth": "1995-03-07",
 "league": "nba",
-"name": "",
+"name": "Devin Robinson",
 "player_id": "1628421",
 "qid": "Q30066308"
 },
@@ -42723,7 +42723,7 @@
 "bbref_id": "r/rodmade01",
 "birth": "1961-05-13",
 "league": "nba",
-"name": "",
+"name": "Dennis Rodman",
 "player_id": "23",
 "qid": "Q201608"
 },
@@ -43139,7 +43139,7 @@
 "bbref_id": "r/rubiori01",
 "birth": "1990-10-21",
 "league": "nba",
-"name": "",
+"name": "Ricky Rubio",
 "player_id": "201937",
 "qid": "Q212421"
 },
@@ -43915,7 +43915,7 @@
 "bbref_id": "s/saundja01w",
 "birth": "1979-08-21",
 "league": "wnba",
-"name": "",
+"name": "Jaynetta Saunders",
 "player_id": "100635",
 "qid": "Q19663408"
 },
@@ -43939,7 +43939,7 @@
 "bbref_id": "s/savagdo01",
 "birth": "1928-04-09",
 "league": "nba",
-"name": "",
+"name": "Don Savage",
 "player_id": "78066",
 "qid": "Q3713595"
 },
@@ -44355,7 +44355,7 @@
 "bbref_id": "s/scottde01",
 "birth": "1968-09-05",
 "league": "nba",
-"name": "",
+"name": "Dennis Scott",
 "player_id": "192",
 "qid": "Q1189516"
 },
@@ -44771,7 +44771,7 @@
 "bbref_id": "s/shamela01",
 "birth": "1997-03-13",
 "league": "nba",
-"name": "",
+"name": "Landry Shamet",
 "player_id": "1629013",
 "qid": "Q44968365"
 },
@@ -45611,7 +45611,7 @@
 "bbref_id": "s/sinicze01",
 "birth": "1929-01-25",
 "league": "nba",
-"name": "",
+"name": "Zeke Sinicola",
 "player_id": "78163",
 "qid": "Q3784258"
 },
@@ -45707,7 +45707,7 @@
 "bbref_id": "s/skoogwh01",
 "birth": "1926-11-02",
 "league": "nba",
-"name": "",
+"name": "Myer Skoog",
 "player_id": "78169",
 "qid": "Q2330320"
 },
@@ -45803,7 +45803,7 @@
 "bbref_id": "s/sloanje01",
 "birth": "1942-03-28",
 "league": "nba",
-"name": "",
+"name": "Jerry Sloan",
 "player_id": "78173",
 "qid": "Q388134"
 },
@@ -45875,7 +45875,7 @@
 "bbref_id": "s/smartma01",
 "birth": "1994-03-06",
 "league": "nba",
-"name": "",
+"name": "Marcus Smart",
 "player_id": "203935",
 "qid": "Q6758454"
 },
@@ -45995,7 +45995,7 @@
 "bbref_id": "s/smithch03",
 "birth": "1970-05-17",
 "league": "nba",
-"name": "",
+"name": "Chris Smith",
 "player_id": "1814",
 "qid": "Q1626495"
 },
@@ -46027,7 +46027,7 @@
 "bbref_id": "s/smithch05",
 "birth": "1987-10-13",
 "league": "nba",
-"name": "",
+"name": "Chris Smith",
 "player_id": "203147",
 "qid": "Q5108090"
 },
@@ -46035,7 +46035,7 @@
 "bbref_id": "s/smithch07",
 "birth": "1999-12-24",
 "league": "nba",
-"name": "",
+"name": "Chris Smith",
 "player_id": "1630607",
 "qid": "Q88520726"
 },
@@ -46267,7 +46267,7 @@
 "bbref_id": "s/smithjr01",
 "birth": "1985-09-09",
 "league": "nba",
-"name": "",
+"name": "J. R. Smith",
 "player_id": "2747",
 "qid": "Q669334"
 },
@@ -46539,7 +46539,7 @@
 "bbref_id": "s/smithty01w",
 "birth": "1985-04-21",
 "league": "wnba",
-"name": "",
+"name": "Tyresa Smith",
 "player_id": "201068",
 "qid": "Q7861502"
 },
@@ -46643,7 +46643,7 @@
 "bbref_id": "s/snower01",
 "birth": "1973-04-24",
 "league": "nba",
-"name": "",
+"name": "Eric Snow",
 "player_id": "727",
 "qid": "Q930445"
 },
@@ -47379,7 +47379,7 @@
 "bbref_id": "s/stewadj01",
 "birth": "2001-10-02",
 "league": "nba",
-"name": "",
+"name": "DJ Steward",
 "player_id": "1630569",
 "qid": "Q97155821"
 },
@@ -47387,7 +47387,7 @@
 "bbref_id": "s/stewadj02",
 "birth": "1999-07-28",
 "league": "nba",
-"name": "",
+"name": "D.J. Stewart Jr.",
 "player_id": "1630597",
 "qid": "Q100927626"
 },
@@ -47523,7 +47523,7 @@
 "bbref_id": "s/stithto01",
 "birth": "1939-01-21",
 "league": "nba",
-"name": "",
+"name": "Tom Stith",
 "player_id": "78260",
 "qid": "Q3992530"
 },
@@ -47923,7 +47923,7 @@
 "bbref_id": "s/sundedo01",
 "birth": "1929-12-20",
 "league": "nba",
-"name": "",
+"name": "Don Sunderlage",
 "player_id": "78278",
 "qid": "Q1606682"
 },
@@ -48075,7 +48075,7 @@
 "bbref_id": "s/sweetmi01",
 "birth": "1982-10-25",
 "league": "nba",
-"name": "",
+"name": "Michael Sweetney",
 "player_id": "2552",
 "qid": "Q2464807"
 },
@@ -48307,7 +48307,7 @@
 "bbref_id": "t/tatumja01",
 "birth": "1998-03-03",
 "league": "nba",
-"name": "",
+"name": "Jayson Tatum",
 "player_id": "1628369",
 "qid": "Q21623063"
 },
@@ -48923,7 +48923,7 @@
 "bbref_id": "t/thomaji01",
 "birth": "1960-10-19",
 "league": "nba",
-"name": "",
+"name": "Jim Thomas",
 "player_id": "78320",
 "qid": "Q3808382"
 },
@@ -49131,7 +49131,7 @@
 "bbref_id": "t/thompda01",
 "birth": "1954-07-13",
 "league": "nba",
-"name": "",
+"name": "David Thompson",
 "player_id": "78326",
 "qid": "Q718669"
 },
@@ -49195,7 +49195,7 @@
 "bbref_id": "t/thompkl01",
 "birth": "1990-02-08",
 "league": "nba",
-"name": "",
+"name": "Klay Thompson",
 "player_id": "202691",
 "qid": "Q29342"
 },
@@ -49883,7 +49883,7 @@
 "bbref_id": "t/townska01",
 "birth": "1995-11-15",
 "league": "nba",
-"name": "",
+"name": "Karl-Anthony Towns",
 "player_id": "1626157",
 "qid": "Q6372315"
 },
@@ -50275,7 +50275,7 @@
 "bbref_id": "t/turneja02",
 "birth": "1939-06-05",
 "league": "nba",
-"name": "",
+"name": "Jack Turner",
 "player_id": "78382",
 "qid": "Q3805671"
 },
@@ -50299,7 +50299,7 @@
 "bbref_id": "t/turnemy01",
 "birth": "1996-03-24",
 "league": "nba",
-"name": "",
+"name": "Myles Turner",
 "player_id": "1626167",
 "qid": "Q17403499"
 },
@@ -50795,7 +50795,7 @@
 "bbref_id": "v/vanlino01",
 "birth": "1947-04-01",
 "league": "nba",
-"name": "",
+"name": "Norm Van Lier",
 "player_id": "78406",
 "qid": "Q2563053"
 },
@@ -50923,7 +50923,7 @@
 "bbref_id": "v/vaughkr01w",
 "birth": "1986-09-08",
 "league": "wnba",
-"name": "",
+"name": "Krystal Vaughn",
 "player_id": "201520",
 "qid": "Q40451137"
 },
@@ -51283,7 +51283,7 @@
 "bbref_id": "w/wadedw01",
 "birth": "1982-01-17",
 "league": "nba",
-"name": "",
+"name": "Dwyane Wade",
 "player_id": "2548",
 "qid": "Q31683"
 },
@@ -51547,7 +51547,7 @@
 "bbref_id": "w/walkeke02",
 "birth": "1990-05-08",
 "league": "nba",
-"name": "",
+"name": "Kemba Walker",
 "player_id": "202689",
 "qid": "Q166871"
 },
@@ -52587,7 +52587,7 @@
 "bbref_id": "w/welshth01",
 "birth": "1996-02-03",
 "league": "nba",
-"name": "",
+"name": "Thomas Welsh",
 "player_id": "1629118",
 "qid": "Q20652410"
 },
@@ -52691,7 +52691,7 @@
 "bbref_id": "w/westbru01",
 "birth": "1988-11-12",
 "league": "nba",
-"name": "",
+"name": "Russell Westbrook",
 "player_id": "201566",
 "qid": "Q196185"
 },
@@ -52883,7 +52883,7 @@
 "bbref_id": "w/whitede01",
 "birth": "1994-07-02",
 "league": "nba",
-"name": "",
+"name": "Derrick White",
 "player_id": "1628401",
 "qid": "Q30122669"
 },
@@ -52891,7 +52891,7 @@
 "bbref_id": "w/whitede01w",
 "birth": "1980-04-03",
 "league": "wnba",
-"name": "",
+"name": "DeTrina White",
 "player_id": "100849",
 "qid": "Q28927723"
 },
@@ -52979,7 +52979,7 @@
 "bbref_id": "w/whiteja02",
 "birth": "1982-10-21",
 "league": "nba",
-"name": "",
+"name": "James White",
 "player_id": "200778",
 "qid": "Q926014"
 },
@@ -53275,7 +53275,7 @@
 "bbref_id": "w/wiggian01",
 "birth": "1995-02-23",
 "league": "nba",
-"name": "",
+"name": "Andrew Wiggins",
 "player_id": "203952",
 "qid": "Q4758911"
 },
@@ -53451,7 +53451,7 @@
 "bbref_id": "w/wilkido01",
 "birth": "1960-01-12",
 "league": "nba",
-"name": "",
+"name": "Dominique Wilkins",
 "player_id": "1122",
 "qid": "Q311533"
 },
@@ -53523,7 +53523,7 @@
 "bbref_id": "w/willial06",
 "birth": "1999-06-19",
 "league": "nba",
-"name": "",
+"name": "Alondes Williams",
 "player_id": "1631214",
 "qid": "Q100956580"
 },
@@ -54555,7 +54555,7 @@
 "bbref_id": "w/wilsoca01",
 "birth": "2006-07-18",
 "league": "nba",
-"name": "",
+"name": "Caleb Wilson",
 "player_id": "1643410",
 "qid": "Q132067715"
 },
@@ -54795,7 +54795,7 @@
 "bbref_id": "w/wisemja01",
 "birth": "2001-03-31",
 "league": "nba",
-"name": "",
+"name": "James Wiseman",
 "player_id": "1630164",
 "qid": "Q55614905"
 },
@@ -54987,7 +54987,7 @@
 "bbref_id": "w/woodmo01",
 "birth": "1999-05-03",
 "league": "nba",
-"name": "",
+"name": "Moses Wood",
 "player_id": "1642473",
 "qid": "Q100961607"
 },
@@ -55411,7 +55411,7 @@
 "bbref_id": "y/yateswa01",
 "birth": "1937-11-07",
 "league": "nba",
-"name": "",
+"name": "Wayne Yates",
 "player_id": "78630",
 "qid": "Q4018618"
 },

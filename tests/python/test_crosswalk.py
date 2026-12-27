@@ -24,6 +24,35 @@ def test_norm_name_drops_accents_suffixes_and_punctuation():
     assert pi.norm_name("Gary Payton II") == "gary payton"
 
 
+def test_pick_label_prefers_en_then_mul():
+    v = lambda s: {"value": s}
+    assert pi.pick_label({"label": v("Byron Scott"), "mullabel": v("B. Scott")}) == "Byron Scott"
+    assert pi.pick_label({"mullabel": v("Dennis Rodman")}) == "Dennis Rodman"
+    assert pi.pick_label({"label": v(""), "mullabel": v("Gary Payton")}) == "Gary Payton"
+    assert pi.pick_label({}) == ""
+    assert "mullabel" in pi.QUERY and 'lang(?mullabel) = "mul"' in pi.QUERY
+
+
+def test_fetch_uses_mul_label_without_network(monkeypatch):
+    import io
+    import json
+
+    def binding(qid, pid, **labels):
+        b = {"item": {"value": f"http://www.wikidata.org/entity/{qid}"}, "pid": {"value": pid}}
+        b.update({k: {"value": v} for k, v in labels.items()})
+        return b
+
+    answer = json.dumps({"results": {"bindings": [
+        binding("Q201608", "23", mullabel="Dennis Rodman"),
+        binding("Q538009", "2", label="Byron Scott", mullabel="Byron Scott"),
+    ]}}).encode()
+    monkeypatch.setattr(pi.urllib.request, "urlopen", lambda *a, **k: io.BytesIO(answer))
+    monkeypatch.setattr(pi.time, "sleep", lambda s: None)
+    names = {(r["league"], r["qid"]): r["name"] for r in pi.fetch()}
+    assert names[("nba", "Q201608")] == "Dennis Rodman"
+    assert names[("wnba", "Q538009")] == "Byron Scott"
+
+
 def test_name_check_matches_initials_with_or_without_spaces():
     assert pi.name_check("P. J. Brown", "P.J. Brown") == "match"
     assert pi.name_check("Penny Hardaway", "Anfernee Hardaway") == "differs"
@@ -117,6 +146,9 @@ def test_committed_table_shape():
         assert r["league"] in ("nba", "wnba") and r["player_id"].isdigit()
         for b in filter(None, r["bbref_id"].split("|")):
             assert bb.match(b), b
+    # 220 names were blank before the "mul" label fallback (December 26, 2026).
+    blank = [k for k, r in zip(keys, rows) if not r["wikidata_name"]]
+    assert not blank, f"{len(blank)} rows with no en or mul label: {blank[:5]}"
     with (REPO / "crosswalk" / "overrides.csv").open(newline="") as f:
         for o in csv.DictReader(f):
             assert (o["league"], o["player_id"]) not in set(keys)

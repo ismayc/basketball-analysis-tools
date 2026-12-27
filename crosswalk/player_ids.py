@@ -51,16 +51,29 @@ ENDPOINT = "https://query.wikidata.org/sparql"
 DEFAULT_DB = Path.home() / "repos" / "nba-statistician" / "data" / "stats.duckdb"
 
 LEAGUES = {"nba": ("P3647", "P2685"), "wnba": ("P3588", "P4561")}
-QUERY = """SELECT ?item ?label ?pid ?bbref ?birth WHERE {{
+# Many items keep their name only under the "mul" (all languages) label
+# and have no "en" label (220 blank names before December 26, 2026), so
+# both are fetched and pick_label() prefers "en".
+QUERY = """SELECT ?item ?label ?mullabel ?pid ?bbref ?birth WHERE {{
   ?item wdt:{pid_prop} ?pid .
   OPTIONAL {{ ?item wdt:{bbref_prop} ?bbref . }}
   OPTIONAL {{ ?item wdt:P569 ?birth . }}
   OPTIONAL {{ ?item rdfs:label ?label . FILTER(lang(?label) = "en") }}
+  OPTIONAL {{ ?item rdfs:label ?mullabel . FILTER(lang(?mullabel) = "mul") }}
 }}"""
 TABLE_COLS = ["league", "player_id", "wikidata_qid", "bbref_id", "wikidata_name",
               "wikidata_birth_date", "in_local", "birth_check", "birth_gap_days",
               "name_check", "conflict"]
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
+
+
+def pick_label(binding: dict) -> str:
+    """The English label if the item has one, else its "mul" label, else ""."""
+    for key in ("label", "mullabel"):
+        v = binding.get(key, {}).get("value", "")
+        if v:
+            return v
+    return ""
 
 
 def fetch() -> list[dict]:
@@ -79,7 +92,7 @@ def fetch() -> list[dict]:
                 "qid": b["item"]["value"].rsplit("/", 1)[1],
                 "player_id": b["pid"]["value"],
                 "bbref_id": b.get("bbref", {}).get("value", ""),
-                "name": b.get("label", {}).get("value", ""),
+                "name": pick_label(b),
                 "birth": b.get("birth", {}).get("value", "")[:10],
             })
         time.sleep(2)
