@@ -33,9 +33,6 @@
 4 @ and overtime (last  # 4:00, the Elam trigger window
 25% @ he guess going in was at least  # Chester's prior, the 25% guess (final-point section)
 25% @ eague's mid-game races and the  # the 25% guess, a reference line (fig6 caption)
-25% @ . TBT's real endings sit below  # the 25% guess, compared against
-25% @ the all-years share and the  # the 25% guess, a reference line (fig7 caption)
-2026 @ TBT's catalogue, and the # to  # a year (TBT play-by-play years, fig5 caption)
 2026 @ play-by-play counts, and five  # a year (TBT 2026)
 25% @ with #% intervals, against the  # the 25% guess, a reference line (fig5 caption)
 100 @ Every race to the target as  # the waffle unit, 100 squares (dg4 caption)
@@ -46,3 +43,11 @@
 4 @ as reported by ESPN on March  # a date (ESPN article, March 4, 2020), a source citation
 4 @ change ESPN reported on March  # a date (ESPN article, March 4, 2020), a source citation
 7 @ ondary sources say it was plus  # UNVERIFIED: TBT target of leader + 7 in 2017 and 2018, per secondary sources (Wikipedia, Elam Ending); stated as unverified in the story and DATA_SOURCES.md
+25% @ real endings since # sit below  # the 25% guess, compared against
+25% @ bonus-foul rule began) and the  # the 25% guess, a reference line (fig7 caption)
+2026 @ endings: the catalogue's # to  # a year (TBT rule period 2020 to 2026, fig5 caption)
+2019 @ ent bonus-foul rule), its # to  # a year (TBT rule period 2017 to 2019, fig5 caption)
+2026 @ he earlier rule), and the # to  # a year (TBT play-by-play years, fig5 caption)
+27 @ o told this study, on December  # a date (TBT's email of December 27, 2026)
+27 @ rule to this study on December  # a date (TBT's email of December 27, 2026)
+100 @ # times in # close to the # in  # the waffle unit, 100 squares (dg4 caption)

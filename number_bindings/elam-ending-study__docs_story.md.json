@@ -57,28 +57,28 @@
    "abs": false
   },
   {
-   "token": "18.4%",
+   "token": "16.7%",
    "sign": "",
    "before": " would seldom be a free throw:",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "ft_share",
    "scale": 100,
    "abs": false
   },
   {
-   "token": "505",
+   "token": "360",
    "sign": "",
    "before": "dom be a free throw: #% of the",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "races",
    "scale": 1,
@@ -87,7 +87,7 @@
   {
    "token": "18.0%",
    "sign": "",
-   "before": "e # ended on one, close to the",
+   "before": "le, ended on one, close to the",
    "nth": 0,
    "table": "output/final_point_summary.csv",
    "where": {
@@ -1743,101 +1743,210 @@
    "abs": false
   },
   {
-   "token": "505",
+   "token": "360",
    "sign": "",
-   "before": "ared it for this study. Across",
+   "before": "d only go back to # Across the",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "races",
    "scale": 1,
    "abs": false
   },
   {
-   "token": "93",
+   "token": "60",
    "sign": "",
    "before": "ning point was a free throw in",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "ft",
    "scale": 1,
    "abs": false
   },
   {
-   "token": "18.4%",
+   "token": "16.7%",
    "sign": "",
    "before": "point was a free throw in # or",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "ft_share",
    "scale": 100,
    "abs": false
   },
   {
-   "token": "15.3%",
+   "token": "13.2%",
    "sign": "",
    "before": " throw in # or #% (#% interval",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "ft_lo",
    "scale": 100,
    "abs": false
   },
   {
-   "token": "22.0%",
+   "token": "20.9%",
    "sign": "",
    "before": " in # or #% (#% interval #% to",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "ft_hi",
    "scale": 100,
    "abs": false
   },
   {
-   "token": "251",
+   "token": "184",
    "sign": "",
    "before": "o #%). Two-point baskets ended",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "two",
    "scale": 1,
    "abs": false
   },
   {
-   "token": "161",
+   "token": "116",
    "sign": "",
    "before": "skets ended # games and threes",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2020-2026"
    },
    "column": "three",
    "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "22.8%",
+   "sign": "",
+   "before": "ier rule, # to # the share was",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2017-2019"
+   },
+   "column": "ft_share",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "33",
+   "sign": "",
+   "before": "ule, # to # the share was #% (",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2017-2019"
+   },
+   "column": "ft",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "145",
+   "sign": "",
+   "before": " # to # the share was #% (# of",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2017-2019"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "16.7%",
+   "sign": "",
+   "before": "to # the share was #% (# of #;",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2017-2019"
+   },
+   "column": "ft_lo",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "30.2%",
+   "sign": "",
+   "before": "he share was #% (# of #; #% to",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2017-2019"
+   },
+   "column": "ft_hi",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "6.1",
+   "sign": "",
+   "before": " #% to #%). The later share is",
+   "nth": 0,
+   "table": "output/tbt_rule_difference.csv",
+   "where": {
+    "later": "2020-2026"
+   },
+   "column": "diff",
+   "scale": 100,
+   "abs": true
+  },
+  {
+   "token": "14.3",
+   "sign": "",
+   "before": "l for the difference runs from",
+   "nth": 0,
+   "table": "output/tbt_rule_difference.csv",
+   "where": {
+    "later": "2020-2026"
+   },
+   "column": "diff_lo",
+   "scale": 100,
+   "abs": true
+  },
+  {
+   "token": "1.3",
+   "sign": "",
+   "before": "ce runs from # points lower to",
+   "nth": 0,
+   "table": "output/tbt_rule_difference.csv",
+   "where": {
+    "later": "2020-2026"
+   },
+   "column": "diff_hi",
+   "scale": 100,
    "abs": false
   },
   {
@@ -1879,14 +1988,14 @@
    }
   },
   {
-   "token": "505",
+   "token": "145",
    "sign": "",
    "before": " those two years hold # of the",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
     "source": "tbt",
-    "scope": "all"
+    "scope": "2017-2019"
    },
    "column": "races",
    "scale": 1,
@@ -1977,9 +2086,9 @@
    "abs": false
   },
   {
-   "token": "18",
+   "token": "17",
    "sign": "",
-   "before": "am endings end on a free throw",
+   "before": "rom # to # end on a free throw",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {},
@@ -1996,7 +2105,40 @@
         "table": "output/tbt_final_point_summary.csv",
         "where": {
          "source": "tbt",
-         "scope": "all"
+         "scope": "2020-2026"
+        },
+        "column": "ft_share"
+       },
+       100
+      ]
+     },
+     0
+    ]
+   }
+  },
+  {
+   "token": "18",
+   "sign": "",
+   "before": "hrow # times in # close to the",
+   "nth": 0,
+   "table": "output/final_point_summary.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "round",
+    "args": [
+     {
+      "op": "*",
+      "args": [
+       {
+        "table": "output/final_point_summary.csv",
+        "where": {
+         "source": "mid_game",
+         "league": "both",
+         "season_type": "all",
+         "window": "all"
         },
         "column": "ft_share"
        },
@@ -2010,7 +2152,7 @@
   {
    "token": "11.1%",
    "sign": "",
-   "before": "rom year to year. It runs from",
+   "before": "within each rule. It runs from",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
@@ -2024,7 +2166,7 @@
   {
    "token": "27.0%",
    "sign": "",
-   "before": " year. It runs from #% in # to",
+   "before": " rule. It runs from #% in # to",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
@@ -2038,7 +2180,7 @@
   {
    "token": "11",
    "sign": "",
-   "before": "d lines). # is TBT's Jamboree,",
+   "before": "ed line). # is TBT's Jamboree,",
    "nth": 0,
    "table": "output/tbt_final_point_summary.csv",
    "where": {
@@ -2687,7 +2829,7 @@
   {
    "token": "30.5%",
    "sign": "",
-   "before": "nute or more left its share is",
+   "before": "th a minute or more left gives",
    "nth": 0,
    "table": "output/final_point_summary.csv",
    "where": {
@@ -2703,7 +2845,7 @@
   {
    "token": "24.8%",
    "sign": "",
-   "before": "re is #%, though the interval,",
+   "before": "gives #%, though the interval,",
    "nth": 0,
    "table": "output/final_point_summary.csv",
    "where": {
@@ -2746,6 +2888,34 @@
    },
    "column": "races",
    "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "145",
+   "sign": "",
+   "before": "mes. TBT's # to # interval, on",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2017-2019"
+   },
+   "column": "races",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "30.2%",
+   "sign": "",
+   "before": " interval, on # games, reaches",
+   "nth": 0,
+   "table": "output/tbt_final_point_summary.csv",
+   "where": {
+    "source": "tbt",
+    "scope": "2017-2019"
+   },
+   "column": "ft_hi",
+   "scale": 100,
    "abs": false
   }
  ]
